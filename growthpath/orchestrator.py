@@ -206,7 +206,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.replay:
         try:
             run = store.load_run(contact["contactid"])
-        except FileNotFoundError as exc:
+        except (FileNotFoundError, ValueError) as exc:
             print(exc)
             return 2
     else:

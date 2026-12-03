@@ -42,3 +42,49 @@ def test_save_without_idp(out):
 def test_replay_missing_run():
     with pytest.raises(FileNotFoundError, match="run live first"):
         store.load_run("nobody")
+
+
+def _raw(out, cid, mutate):
+    store.save_run(_run())
+    p = out / "runs" / f"{cid}.json"
+    d = json.loads(p.read_text(encoding="utf-8"))
+    mutate(d)
+    p.write_text(json.dumps(d), encoding="utf-8")
+
+
+def test_load_ignores_unknown_keys(out):
+    def m(d):
+        d["new_field"] = 1
+        d["stages"]["pdp-composer"]["extra"] = 2
+    _raw(out, "cid-1", m)
+    assert store.load_run("cid-1").stages["pdp-composer"].tokens == 7
+
+
+def test_load_missing_optional_keys_use_defaults(out):
+    def m(d):
+        del d["trace_id"], d["validation_errors"]
+        del d["stages"]["pdp-composer"]["tokens"]
+    _raw(out, "cid-1", m)
+    r = store.load_run("cid-1")
+    assert r.trace_id is None and r.validation_errors == []
+    assert r.stages["pdp-composer"].tokens == 0
+
+
+def test_load_corrupt_json_clear_error(out):
+    (out / "runs").mkdir()
+    (out / "runs" / "cid-1.json").write_text("{not json", encoding="utf-8")
+    with pytest.raises(ValueError, match="run live again"):
+        store.load_run("cid-1")
+
+
+def test_load_wrong_shape_clear_error(out):
+    _raw(out, "cid-1", lambda d: d.pop("contact_id"))
+    with pytest.raises(ValueError, match="unreadable"):
+        store.load_run("cid-1")
+
+
+def test_hint_uses_slug():
+    from growthpath.tools import resolve_contact
+    cid = resolve_contact("maya-chen")["contactid"]
+    with pytest.raises(FileNotFoundError, match="--employee maya-chen"):
+        store.load_run(cid)

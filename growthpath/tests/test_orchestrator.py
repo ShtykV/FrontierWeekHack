@@ -172,3 +172,13 @@ def test_cli_stdout_reconfigured_utf8(monkeypatch, tmp_path):
     import sys
     sys.stdout.flush()
     assert "a\u202fb".encode("utf-8") in raw.getvalue()
+
+
+def test_cli_replay_corrupt_run_exit_2(monkeypatch, tmp_path, capsys):
+    from growthpath import config
+    monkeypatch.setattr(config, "OUTPUT_DIR", tmp_path)
+    cid = resolve_contact("maya-chen")["contactid"]
+    (tmp_path / "runs").mkdir()
+    (tmp_path / "runs" / f"{cid}.json").write_text("{bad", encoding="utf-8")
+    assert orchestrator.main(["--employee", "maya-chen", "--replay"]) == 2
+    assert "run live again" in capsys.readouterr().out
