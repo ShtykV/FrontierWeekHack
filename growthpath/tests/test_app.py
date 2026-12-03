@@ -18,3 +18,8 @@ def test_app_renders_replay_for_maya():
     at.button(key="generate").click().run()
     assert not at.exception
     assert at.tabs
+    from growthpath.store import load_run
+    plan = load_run(CID).markdown
+    assert plan and any(plan[:40] in m.value for m in at.markdown), "Plan markdown should render"
+    assert at.button(key="run_watch").disabled
+

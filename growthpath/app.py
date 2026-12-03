@@ -19,9 +19,18 @@ def _employees() -> dict[str, dict]:
     return {c["fullname"]: c for c in _load("contact")}
 
 
+@st.cache_resource
+def _tracing() -> bool:
+    """Configure Azure tracing once per server process. Only called for live actions."""
+    from growthpath.tracing import setup_tracing
+    setup_tracing()
+    return True
+
+
 def _generate_live(employee: str, target: str | None):
     from growthpath.orchestrator import generate_pdp
     from growthpath.store import save_run
+    _tracing()
     with st.spinner("Running 5 agents (" + " → ".join(STAGE_ORDER) + "). This takes 1-2 minutes..."):
         run = generate_pdp(employee, target)
     save_run(run)
@@ -78,7 +87,11 @@ def _agents_tab(run) -> None:
                     st.caption("No citations.")
 
 
-def _watch_tab() -> None:
+WATCH_HELP = ("Switch to Live to run the certificate watch "
+              "(calls Azure, ~3-5 min, updates saved plans)")
+
+
+def _watch_tab(live: bool) -> None:
     try:
         from growthpath import cert_watch
     except Exception as exc:  # cert_watch may not exist yet
@@ -94,9 +107,12 @@ def _watch_tab() -> None:
         st.dataframe(rows, width="stretch")
     else:
         st.success("No expiring or expired certificates.")
-    if st.button("Run watch", key="run_watch", disabled=not rows):
+    if not live:
+        st.caption(WATCH_HELP)
+    if st.button("Run watch", key="run_watch", disabled=not rows or not live, help=WATCH_HELP):
         with st.spinner("Updating IDPs for affected employees..."):
             try:
+                _tracing()
                 from growthpath.store import save_run
                 runs = cert_watch.watch()
                 for r in runs:
@@ -118,6 +134,8 @@ def main() -> None:
         name = st.selectbox("Employee", list(emps), format_func=lambda n: f"{n} ({emps[n]['jobtitle']})")
         target_name = st.selectbox("Target job profile", ["(none)"] + list(profiles))
         mode = st.radio("Mode", ["Replay", "Live"], help="Replay opens a saved run. Live calls Azure.")
+        if mode == "Replay":
+            st.caption("Replay shows the saved run. The target profile is ignored.")
         go = st.button("Generate IDP", type="primary", key="generate", width="stretch")
 
     cid = emps[name]["contactid"]
@@ -161,7 +179,7 @@ def main() -> None:
         if run is not None:
             _agents_tab(run)
     with tab_watch:
-        _watch_tab()
+        _watch_tab(mode == "Live")
 
 
 main()
