@@ -154,21 +154,27 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
     return run
 
 
-def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(prog="python -m growthpath.orchestrator")
-    ap.add_argument("--employee", required=True)
-    ap.add_argument("--target")
-    ap.add_argument("--sequential", action="store_true")
-    args = ap.parse_args(argv)
-    try:
-        resolve_contact(args.employee)
-    except LookupError as exc:
-        print(exc)
-        return 2
-    setup_tracing()
-    run = generate_pdp(args.employee, args.target, parallel=not args.sequential)
+def _sources(run: PdpRun) -> list[str]:
+    """Unique curator citations as 'filename (template <id from file name>)'."""
+    curator = run.stages.get(CURATOR)
+    seen: list[str] = []
+    for c in (curator.citations if curator else []):
+        name = c.get("filename")
+        if name:
+            label = f"{name} (template {name.rsplit('.', 1)[0]})"
+            if label not in seen:
+                seen.append(label)
+    return seen
+
+
+def _print_run(run: PdpRun) -> None:
     if run.markdown:
         print(run.markdown)
+    sources = _sources(run)
+    if sources:
+        print("\nSources:")
+        for s in sources:
+            print(f"- {s}")
     for name, err in run.errors.items():
         print(f"ERROR {name}: {err}")
     if run.idp is None:
@@ -180,6 +186,34 @@ def main(argv: list[str] | None = None) -> int:
     else:
         print("Validation: OK")
     print(f"Trace ID: {run.trace_id}")
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="python -m growthpath.orchestrator")
+    ap.add_argument("--employee", required=True)
+    ap.add_argument("--target")
+    ap.add_argument("--sequential", action="store_true")
+    ap.add_argument("--replay", action="store_true", help="show the saved run, no Azure calls")
+    args = ap.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):  # Windows consoles (cp1251) cannot print U+202F etc.
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    from growthpath import store  # late import: store imports PdpRun from this module
+    try:
+        contact = resolve_contact(args.employee)
+    except LookupError as exc:
+        print(exc)
+        return 2
+    if args.replay:
+        try:
+            run = store.load_run(contact["contactid"])
+        except FileNotFoundError as exc:
+            print(exc)
+            return 2
+    else:
+        setup_tracing()
+        run = generate_pdp(args.employee, args.target, parallel=not args.sequential)
+        store.save_run(run)
+    _print_run(run)
     return 0 if run.idp is not None else 1
 
 

@@ -132,3 +132,43 @@ def test_stage_span_names(monkeypatch):
     names = {s.name for s in exporter.get_finished_spans()}
     assert names == {"pdp.generate", "pdp.gap_analysis", "pdp.curation", "pdp.mentor_match",
                      "pdp.cert_check", "pdp.compose"}
+
+
+def test_cli_replay_no_azure_and_sources(monkeypatch, tmp_path, capsys):
+    from growthpath import config, store
+    monkeypatch.setattr(config, "OUTPUT_DIR", tmp_path)
+    cid = resolve_contact("maya-chen")["contactid"]
+    cur = AgentRun("learning-curator", "t", {}, citations=[
+        {"file_id": "f", "filename": "abc-123.md", "quote": "q"},
+        {"file_id": "f", "filename": "abc-123.md", "quote": "q2"}])
+    store.save_run(orchestrator.PdpRun(cid, None, stages={"learning-curator": cur},
+                                       idp={"items": []}, markdown="# Plan\u202fok", trace_id="t1"))
+    monkeypatch.setattr(orchestrator, "generate_pdp",
+                        lambda *a, **k: pytest.fail("live call in replay"))
+    monkeypatch.setattr(orchestrator, "_openai_client",
+                        lambda: pytest.fail("client created in replay"))
+    assert orchestrator.main(["--employee", "maya-chen", "--replay"]) == 0
+    out = capsys.readouterr().out
+    assert "Sources:" in out and out.count("abc-123.md (template abc-123)") == 1
+    assert "Validation: OK" in out and "Trace ID: t1" in out
+
+
+def test_cli_replay_missing_run(monkeypatch, tmp_path, capsys):
+    from growthpath import config
+    monkeypatch.setattr(config, "OUTPUT_DIR", tmp_path)
+    assert orchestrator.main(["--employee", "maya-chen", "--replay"]) == 2
+    assert "run live first" in capsys.readouterr().out
+
+
+def test_cli_stdout_reconfigured_utf8(monkeypatch, tmp_path):
+    import io
+    from growthpath import config, store
+    monkeypatch.setattr(config, "OUTPUT_DIR", tmp_path)
+    cid = resolve_contact("maya-chen")["contactid"]
+    store.save_run(orchestrator.PdpRun(cid, None, idp={}, markdown="a\u202fb"))
+    raw = io.BytesIO()
+    monkeypatch.setattr("sys.stdout", io.TextIOWrapper(raw, encoding="cp1251"))
+    assert orchestrator.main(["--employee", "maya-chen", "--replay"]) == 0
+    import sys
+    sys.stdout.flush()
+    assert "a\u202fb".encode("utf-8") in raw.getvalue()
