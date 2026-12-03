@@ -4,7 +4,7 @@
   "stages": {
     "skills-gap-analyst": {
       "agent": "skills-gap-analyst",
-      "text": "```json\n{\n  \"employee_id\": \"1c8edd8a-fca3-56fe-baa4-8c25164d19d8\",\n  \"employee_name\": \"Maya Chen\",\n  \"current_role\": \"Middle Backend Engineer\",\n  \"target_role\": \"Senior Backend Engineer\",\n  \"target_job_profile_id\": \"1b095a24-27e7-54c8-95e5-6be36b7611b7\",\n  \"current_job_profile_id\": \"a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa\",\n  \"gaps\": [\n    {\n      \"skill\": \"observability\",\n      \"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\",\n      \"current_level\": 0,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 0 but required level is 3.\"\n    },\n    {\n      \"skill\": \"distributed-systems\",\n      \"skill_id\": \"620bbeb8-a1fa-5809-9293-ff6023ffc459\",\n      \"current_level\": 2,\n      \"required_level\": 4,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 2 but required level is 4.\"\n    },\n    {\n      \"skill\": \"mentoring\",\n      \"skill_id\": \"323954c7-80d2-5e4f-916b-7a267bcd192e\",\n      \"current_level\": 1,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 1 but required level is 3.\"\n    },\n    {\n      \"skill\": \"system-design\",\n      \"skill_id\": \"cf58c44b-e546-5778-9951-c88d9234d632\",\n      \"current_level\": 2,\n      \"required_level\": 4,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 2 but required level is 4.\"\n    },\n    {\n      \"skill\": \"api-design\",\n      \"skill_id\": \"36081fc0-9eed-548a-83ee-2aa3dd9c5505\",\n      \"current_level\": 3,\n      \"required_level\": 4,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level is 3 but required level is 4.\"\n    },\n    {\n      \"skill\": \"code-review\",\n      \"skill_id\": \"7aab2370-5532-59bb-ae1d-2cbe234c43a4\",\n      \"current_level\": 3,\n      \"required_level\": 4,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level is 3 but required level is 4.\"\n    },\n    {\n      \"skill\": \"communication\",\n      \"skill_id\": \"a85e4e8b-81bd-5269-bf1f-78d3c2bd7848\",\n      \"current_level\": 3,\n      \"required_level\": 4,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level is 3 but required level is 4.\"\n    }\n  ]\n}\n```",
+      "text": "```json\n{\n  \"employee_id\": \"1c8edd8a-fca3-56fe-baa4-8c25164d19d8\",\n  \"employee_name\": \"Maya Chen\",\n  \"current_role\": \"Middle Backend Engineer\",\n  \"target_role\": \"Senior Backend Engineer\",\n  \"target_job_profile_id\": \"1b095a24-27e7-54c8-95e5-6be36b7611b7\",\n  \"current_job_profile_id\": \"a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa\",\n  \"gaps\": [\n    {\n      \"skill\": \"observability\",\n      \"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\",\n      \"current_level\": 0,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 0, required level 3.\"\n    },\n    {\n      \"skill\": \"distributed-systems\",\n      \"skill_id\": \"620bbeb8-a1fa-5809-9293-ff6023ffc459\",\n      \"current_level\": 2,\n      \"required_level\": 4,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 2, required level 4.\"\n    },\n    {\n      \"skill\": \"mentoring\",\n      \"skill_id\": \"323954c7-80d2-5e4f-916b-7a267bcd192e\",\n      \"current_level\": 1,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 1, required level 3.\"\n    },\n    {\n      \"skill\": \"system-design\",\n      \"skill_id\": \"cf58c44b-e546-5778-9951-c88d9234d632\",\n      \"current_level\": 2,\n      \"required_level\": 4,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 2, required level 4.\"\n    },\n    {\n      \"skill\": \"api-design\",\n      \"skill_id\": \"36081fc0-9eed-548a-83ee-2aa3dd9c5505\",\n      \"current_level\": 3,\n      \"required_level\": 4,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level 3, required level 4.\"\n    },\n    {\n      \"skill\": \"code-review\",\n      \"skill_id\": \"7aab2370-5532-59bb-ae1d-2cbe234c43a4\",\n      \"current_level\": 3,\n      \"required_level\": 4,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level 3, required level 4.\"\n    },\n    {\n      \"skill\": \"communication\",\n      \"skill_id\": \"a85e4e8b-81bd-5269-bf1f-78d3c2bd7848\",\n      \"current_level\": 3,\n      \"required_level\": 4,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level 3, required level 4.\"\n    }\n  ]\n}\n```",
       "data": {
         "employee_id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
         "employee_name": "Maya Chen",
@@ -19,7 +19,7 @@
             "current_level": 0,
             "required_level": 3,
             "priority": "high",
-            "evidence": "Current level is 0 but required level is 3."
+            "evidence": "Current level 0, required level 3."
           },
           {
             "skill": "distributed-systems",
@@ -27,7 +27,7 @@
             "current_level": 2,
             "required_level": 4,
             "priority": "high",
-            "evidence": "Current level is 2 but required level is 4."
+            "evidence": "Current level 2, required level 4."
           },
           {
             "skill": "mentoring",
@@ -35,7 +35,7 @@
             "current_level": 1,
             "required_level": 3,
             "priority": "high",
-            "evidence": "Current level is 1 but required level is 3."
+            "evidence": "Current level 1, required level 3."
           },
           {
             "skill": "system-design",
@@ -43,7 +43,7 @@
             "current_level": 2,
             "required_level": 4,
             "priority": "high",
-            "evidence": "Current level is 2 but required level is 4."
+            "evidence": "Current level 2, required level 4."
           },
           {
             "skill": "api-design",
@@ -51,7 +51,7 @@
             "current_level": 3,
             "required_level": 4,
             "priority": "medium",
-            "evidence": "Current level is 3 but required level is 4."
+            "evidence": "Current level 3, required level 4."
           },
           {
             "skill": "code-review",
@@ -59,7 +59,7 @@
             "current_level": 3,
             "required_level": 4,
             "priority": "medium",
-            "evidence": "Current level is 3 but required level is 4."
+            "evidence": "Current level 3, required level 4."
           },
           {
             "skill": "communication",
@@ -67,7 +67,7 @@
             "current_level": 3,
             "required_level": 4,
             "priority": "medium",
-            "evidence": "Current level is 3 but required level is 4."
+            "evidence": "Current level 3, required level 4."
           }
         ]
       },
@@ -83,28 +83,28 @@
           "name": "get_skill_gaps",
           "arguments": {
             "employee": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
-            "target_job_profile_id": "1b095a24-27e7-54c8-95e5-6be36b7611b7"
+            "target_job_profile_id": "senior-backend-engineer"
           },
           "output": "{\"employee\": \"maya-chen\", \"job_profile_id\": \"1b095a24-27e7-54c8-95e5-6be36b7611b7\", \"job_profile\": \"Senior Backend Engineer\", \"gaps\": [{\"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\", \"skill_slug\": \"observability\", \"skill\": \"Observability\", \"current_level\": 0, \"required_level\": 3, \"delta\": 3}, {\"skill_id\": \"620bbeb8-a1fa-5809-9293-ff6023ffc459\", \"skill_slug\": \"distributed-systems\", \"skill\": \"Distributed Systems\", \"current_level\": 2, \"required_level\": 4, \"delta\": 2}, {\"skill_id\": \"323954c7-80d2-5e4f-916b-7a267bcd192e\", \"skill_slug\": \"mentoring\", \"skill\": \"Mentoring\", \"current_level\": 1, \"required_level\": 3, \"delta\": 2}, {\"skill_id\": \"cf58c44b-e546-5778-9951-c88d9234d632\", \"skill_slug\": \"system-design\", \"skill\": \"System Design\", \"current_level\": 2, \"required_level\": 4, \"delta\": 2}, {\"skill_id\": \"36081fc0-9eed-548a-83ee-2aa3dd9c5505\", \"skill_slug\": \"api-design\", \"skill\": \"API Design\", \"current_level\": 3, \"required_level\": 4, \"delta\": 1}, {\"skill_id\": \"7aab2370-5532-59bb-ae1d-2cbe234c43a4\", \"skill_slug\": \"code-review\", \"skill\": \"Code Review\", \"current_level\": 3, \"required_level\": 4, \"delta\": 1}, {\"skill_id\": \"a85e4e8b-81bd-5269-bf1f-78d3c2bd7848\", \"skill_slug\": \"communication\", \"skill\": \"Communication\", \"current_level\": 3, \"required_level\": 4, \"delta\": 1}]}"
         }
       ],
       "citations": [],
-      "latency_ms": 13095,
-      "tokens": 5373,
+      "latency_ms": 13972,
+      "tokens": 3658,
       "json_retry": false
     },
     "learning-curator": {
       "agent": "learning-curator",
-      "text": "```json\n{\n  \"items\": [\n    {\n      \"gap_skill\": \"observability\",\n      \"source\": \"internal\",\n      \"item_id\": \"12d18ab0-f4af-5e53-a18c-2873066cc6d4\",\n      \"title\": \"DevOps Reliability Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 48,\n      \"source_file\": \"2efd694f-4631-59f5-aa67-0b61f010ab62.md\",\n      \"citation\": \"Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"distributed-systems\",\n      \"source\": \"internal\",\n      \"item_id\": \"cb52cb8d-f9e3-5d84-8408-ca73ea129822\",\n      \"title\": \"Backend Architecture Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 36,\n      \"source_file\": \"05af5f52-c22a-5d15-80ea-4a9ed2476b5e.md\",\n      \"citation\": \"Distributed Systems Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Distributed Systems and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"mentoring\",\n      \"source\": \"internal\",\n      \"item_id\": \"5f8510c3-7d73-547f-8399-ed3415ca74c7\",\n      \"title\": \"Mentoring Skills\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 8,\n      \"source_file\": \"5f8510c3-7d73-547f-8399-ed3415ca74c7.md\",\n      \"citation\": \"Mentoring Skills is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Mentoring and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"system-design\",\n      \"source\": \"internal\",\n      \"item_id\": \"cb52cb8d-f9e3-5d84-8408-ca73ea129822\",\n      \"title\": \"Backend Architecture Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 36,\n      \"source_file\": \"8c61c04d-5f43-507e-a3a5-c325324413f0.md\",\n      \"citation\": \"System Design Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches System Design and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"api-design\",\n      \"source\": \"internal\",\n      \"item_id\": \"cb52cb8d-f9e3-5d84-8408-ca73ea129822\",\n      \"title\": \"Backend Architecture Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 36,\n      \"source_file\": \"2b8e5d1d-d785-5825-8e7d-687de3a95df6.md\",\n      \"citation\": \"REST API Design is an internal Contoso course for experienced engineers who are preparing for a senior role or a lead role on their team. It teaches API Design and takes you to level 4 on the Contoso proficiency scale (advanced proficiency).\"\n    },\n    {\n      \"gap_skill\": \"code-review\",\n      \"source\": \"internal\",\n      \"item_id\": \"4fd0dd95-d966-5f05-8840-11f2d8c9122c\",\n      \"title\": \"Code Review Practices\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 6,\n      \"source_file\": \"4fd0dd95-d966-5f05-8840-11f2d8c9122c.md\",\n      \"citation\": \"Code Review Practices is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Code Review and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    }\n  ]\n}\n```\nThese recommendations prioritize internal learning paths and courses that cover multiple gaps efficiently, such as the Backend Architecture Path for distributed systems, system design, and API design. The DevOps Reliability Path covers observability comprehensively. Separate courses are recommended for mentoring and code review skills. All courses fit into a manageable weekly learning time budget and are suitable for Maya Chen's current proficiency and target levels.",
+      "text": "```json\n{\n  \"items\": [\n    {\n      \"gap_skill\": \"observability\",\n      \"source\": \"internal\",\n      \"item_id\": \"2efd694f-4631-59f5-aa67-0b61f010ab62\",\n      \"title\": \"Observability with OpenTelemetry\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 10,\n      \"source_file\": \"2efd694f-4631-59f5-aa67-0b61f010ab62.md\",\n      \"citation\": \"Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"distributed-systems\",\n      \"source\": \"internal\",\n      \"item_id\": \"cb52cb8d-f9e3-5d84-8408-ca73ea129822\",\n      \"title\": \"Backend Architecture Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 36,\n      \"source_file\": \"\",\n      \"citation\": \"\"\n    },\n    {\n      \"gap_skill\": \"mentoring\",\n      \"source\": \"internal\",\n      \"item_id\": \"5f8510c3-7d73-547f-8399-ed3415ca74c7\",\n      \"title\": \"Mentoring Skills\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 8,\n      \"source_file\": \"5f8510c3-7d73-547f-8399-ed3415ca74c7.md\",\n      \"citation\": \"Mentoring Skills is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Mentoring and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"system-design\",\n      \"source\": \"internal\",\n      \"item_id\": \"cb52cb8d-f9e3-5d84-8408-ca73ea129822\",\n      \"title\": \"Backend Architecture Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 36,\n      \"source_file\": \"\",\n      \"citation\": \"\"\n    },\n    {\n      \"gap_skill\": \"api-design\",\n      \"source\": \"internal\",\n      \"item_id\": \"cb52cb8d-f9e3-5d84-8408-ca73ea129822\",\n      \"title\": \"Backend Architecture Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 36,\n      \"source_file\": \"\",\n      \"citation\": \"\"\n    },\n    {\n      \"gap_skill\": \"code-review\",\n      \"source\": \"internal\",\n      \"item_id\": \"4fd0dd95-d966-5f05-8840-11f2d8c9122c\",\n      \"title\": \"Code Review Practices\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 6,\n      \"source_file\": \"4fd0dd95-d966-5f05-8840-11f2d8c9122c.md\",\n      \"citation\": \"Code Review Practices is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Code Review and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"communication\",\n      \"source\": \"external\",\n      \"item_id\": \"f24fea7e-05ad-51d8-a526-2eb4cfcf4672\",\n      \"title\": \"Communication for Engineers\",\n      \"provider\": \"Northwind Academy\",\n      \"duration_hours\": 8,\n      \"source_file\": \"\",\n      \"citation\": \"\"\n    }\n  ]\n}\n```",
       "data": {
         "items": [
           {
             "gap_skill": "observability",
             "source": "internal",
-            "item_id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
-            "title": "DevOps Reliability Path",
+            "item_id": "2efd694f-4631-59f5-aa67-0b61f010ab62",
+            "title": "Observability with OpenTelemetry",
             "provider": "Contoso",
-            "duration_hours": 48,
+            "duration_hours": 10,
             "source_file": "2efd694f-4631-59f5-aa67-0b61f010ab62.md",
             "citation": "Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
           },
@@ -115,8 +115,8 @@
             "title": "Backend Architecture Path",
             "provider": "Contoso",
             "duration_hours": 36,
-            "source_file": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e.md",
-            "citation": "Distributed Systems Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Distributed Systems and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+            "source_file": "",
+            "citation": ""
           },
           {
             "gap_skill": "mentoring",
@@ -135,8 +135,8 @@
             "title": "Backend Architecture Path",
             "provider": "Contoso",
             "duration_hours": 36,
-            "source_file": "8c61c04d-5f43-507e-a3a5-c325324413f0.md",
-            "citation": "System Design Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches System Design and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+            "source_file": "",
+            "citation": ""
           },
           {
             "gap_skill": "api-design",
@@ -145,8 +145,8 @@
             "title": "Backend Architecture Path",
             "provider": "Contoso",
             "duration_hours": 36,
-            "source_file": "2b8e5d1d-d785-5825-8e7d-687de3a95df6.md",
-            "citation": "REST API Design is an internal Contoso course for experienced engineers who are preparing for a senior role or a lead role on their team. It teaches API Design and takes you to level 4 on the Contoso proficiency scale (advanced proficiency)."
+            "source_file": "",
+            "citation": ""
           },
           {
             "gap_skill": "code-review",
@@ -157,6 +157,16 @@
             "duration_hours": 6,
             "source_file": "4fd0dd95-d966-5f05-8840-11f2d8c9122c.md",
             "citation": "Code Review Practices is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Code Review and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+          },
+          {
+            "gap_skill": "communication",
+            "source": "external",
+            "item_id": "f24fea7e-05ad-51d8-a526-2eb4cfcf4672",
+            "title": "Communication for Engineers",
+            "provider": "Northwind Academy",
+            "duration_hours": 8,
+            "source_file": "",
+            "citation": ""
           }
         ]
       },
@@ -249,7 +259,7 @@
             {
               "file_id": "assistant-9PeSBCeWirtWS5tdmWtt3h",
               "filename": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5.md",
-              "score": 0.0315,
+              "score": 0.0312,
               "text": "---\ncourse_template_id: 81acf913-4ecf-5199-ae0d-6c6d210cb3c5\nname: Data Quality Testing\npath: none\nskills: Data Quality\nduration: 8 hours\n---\n\n# Data Quality Testing\n\n## Why take it\n\nData Quality Testing is an internal Contoso course for engineers who already know the basics and want to work without"
             },
             {
@@ -313,38 +323,32 @@
               "text": "---\ncourse_template_id: a6b01618-12c9-54e7-96be-54c29f5a282c\nname: Advanced SQL Performance\npath: Data Engineering Path\nskills: SQL\nduration: 12 hours\n---\n\n# Advanced SQL Performance\n\n## Why take it\n\nAdvanced SQL Performance is an internal Contoso course for experienced engineers who are preparing f"
             }
           ]
+        },
+        {
+          "name": "search_external_catalog",
+          "arguments": {
+            "skill_slugs": [
+              "communication"
+            ]
+          },
+          "output": "{\"results\": [{\"id\": \"f24fea7e-05ad-51d8-a526-2eb4cfcf4672\", \"slug\": \"ext-communication-1\", \"title\": \"Communication for Engineers\", \"provider\": \"Northwind Academy\", \"skills\": [\"communication\"], \"level\": 3, \"duration_hours\": 8, \"cost_usd\": 299, \"url\": \"https://example.com/catalog/communication-1\"}, {\"id\": \"3486384c-673d-5a6f-9b8b-8601611b5139\", \"slug\": \"ext-communication-2\", \"title\": \"Influence Without Authority\", \"provider\": \"Fabrikam Learning\", \"skills\": [\"communication\"], \"level\": 4, \"duration_hours\": 16, \"cost_usd\": 449, \"url\": \"https://example.com/catalog/communication-2\"}]}"
         }
       ],
       "citations": [
         {
           "file_id": "assistant-MoaRhNNasdXak5f1KeFqcn",
           "filename": "8c61c04d-5f43-507e-a3a5-c325324413f0.md",
-          "quote": null
-        },
-        {
-          "file_id": "assistant-U9U7rbzyzdXzmn19wSCtY4",
-          "filename": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e.md",
-          "quote": null
-        },
-        {
-          "file_id": "assistant-RvaNNpmm3JCn83RFyYHBzo",
-          "filename": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1.md",
-          "quote": null
-        },
-        {
-          "file_id": "assistant-8uVMxH54L7tSsrzw9Picu2",
-          "filename": "2efd694f-4631-59f5-aa67-0b61f010ab62.md",
-          "quote": null
+          "quote": "---\ncourse_template_id: 8c61c04d-5f43-507e-a3a5-c325324413f0\nname: System Design Basics\npath: Backend Architecture Path\nskills: System Design\nduration: 14 hours\n---\n\n# System Design Basics\n\n## Why tak"
         },
         {
           "file_id": "assistant-MPgC1LoWZQ4xEZNna4R55F",
           "filename": "4fd0dd95-d966-5f05-8840-11f2d8c9122c.md",
-          "quote": null
+          "quote": "---\ncourse_template_id: 4fd0dd95-d966-5f05-8840-11f2d8c9122c\nname: Code Review Practices\npath: none\nskills: Code Review\nduration: 6 hours\n---\n\n# Code Review Practices\n\n## Why take it\n\nCode Review Prac"
         },
         {
-          "file_id": "assistant-Fjc49dbzhFh9qzJtkjaKKr",
-          "filename": "2b8e5d1d-d785-5825-8e7d-687de3a95df6.md",
-          "quote": null
+          "file_id": "assistant-U9U7rbzyzdXzmn19wSCtY4",
+          "filename": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e.md",
+          "quote": "---\ncourse_template_id: 05af5f52-c22a-5d15-80ea-4a9ed2476b5e\nname: Distributed Systems Fundamentals\npath: Backend Architecture Path\nskills: Distributed Systems\nduration: 12 hours\n---\n\n# Distributed Sy"
         },
         {
           "file_id": "assistant-Uv9KnUViQLkogQFZgMEmow",
@@ -355,6 +359,21 @@
           "file_id": "assistant-HkvK9G4b3RhGLjeigC2k9V",
           "filename": "860611c8-14ea-58b4-b51d-fa534bfc20e7.md",
           "quote": "---\ncourse_template_id: 860611c8-14ea-58b4-b51d-fa534bfc20e7\nname: Kubernetes Administration\npath: DevOps Reliability Path\nskills: Kubernetes\nduration: 20 hours\n---\n\n# Kubernetes Administration\n\n## Wh"
+        },
+        {
+          "file_id": "assistant-RvaNNpmm3JCn83RFyYHBzo",
+          "filename": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1.md",
+          "quote": "---\ncourse_template_id: bde4e47e-1926-5429-9fe3-6fd889ff3ea1\nname: CI/CD Pipelines\npath: DevOps Reliability Path\nskills: CI/CD\nduration: 10 hours\n---\n\n# CI/CD Pipelines\n\n## Why take it\n\nCI/CD Pipeline"
+        },
+        {
+          "file_id": "assistant-Fjc49dbzhFh9qzJtkjaKKr",
+          "filename": "2b8e5d1d-d785-5825-8e7d-687de3a95df6.md",
+          "quote": "---\ncourse_template_id: 2b8e5d1d-d785-5825-8e7d-687de3a95df6\nname: REST API Design\npath: Backend Architecture Path\nskills: API Design\nduration: 10 hours\n---\n\n# REST API Design\n\n## Why take it\n\nREST AP"
+        },
+        {
+          "file_id": "assistant-8uVMxH54L7tSsrzw9Picu2",
+          "filename": "2efd694f-4631-59f5-aa67-0b61f010ab62.md",
+          "quote": "---\ncourse_template_id: 2efd694f-4631-59f5-aa67-0b61f010ab62\nname: Observability with OpenTelemetry\npath: DevOps Reliability Path\nskills: Observability\nduration: 10 hours\n---\n\n# Observability with Ope"
         },
         {
           "file_id": "assistant-HQMcs3UYWjvv58MCEsQsG6",
@@ -417,13 +436,13 @@
           "quote": "---\ncourse_template_id: a6b01618-12c9-54e7-96be-54c29f5a282c\nname: Advanced SQL Performance\npath: Data Engineering Path\nskills: SQL\nduration: 12 hours\n---\n\n# Advanced SQL Performance\n\n## Why take it\n\n"
         }
       ],
-      "latency_ms": 17911,
-      "tokens": 16784,
+      "latency_ms": 26173,
+      "tokens": 30840,
       "json_retry": false
     },
     "mentor-matcher": {
       "agent": "mentor-matcher",
-      "text": "```json\n{\n  \"matches\": [\n    {\n      \"mentor_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\",\n      \"name\": \"Omar Haddad\",\n      \"skills\": [\n        \"distributed-systems\",\n        \"system-design\",\n        \"api-design\",\n        \"code-review\",\n        \"communication\",\n        \"mentoring\"\n      ],\n      \"reason\": \"Higher skill level and same timezone with spare capacity\"\n    },\n    {\n      \"mentor_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\",\n      \"name\": \"Elena Rossi\",\n      \"skills\": [\n        \"distributed-systems\",\n        \"mentoring\",\n        \"system-design\",\n        \"api-design\",\n        \"code-review\",\n        \"communication\",\n        \"observability\"\n      ],\n      \"reason\": \"Higher skill level and spare capacity\"\n    },\n    {\n      \"mentor_id\": \"aa419f53-5183-503e-9314-f107f4921896\",\n      \"name\": \"Kenji Sato\",\n      \"skills\": [\n        \"observability\"\n      ],\n      \"reason\": \"Higher skill level and spare capacity\"\n    }\n  ]\n}\n```",
+      "text": "```json\n{\n  \"matches\": [\n    {\n      \"mentor_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\",\n      \"name\": \"Omar Haddad\",\n      \"skills\": [\n        \"distributed-systems\",\n        \"system-design\",\n        \"api-design\",\n        \"code-review\",\n        \"communication\",\n        \"mentoring\"\n      ],\n      \"reason\": \"Higher skill levels and same timezone with spare capacity.\"\n    },\n    {\n      \"mentor_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\",\n      \"name\": \"Elena Rossi\",\n      \"skills\": [\n        \"distributed-systems\",\n        \"mentoring\",\n        \"system-design\",\n        \"api-design\",\n        \"code-review\",\n        \"communication\",\n        \"observability\"\n      ],\n      \"reason\": \"Higher skill levels and spare capacity, different timezone.\"\n    },\n    {\n      \"mentor_id\": \"aa419f53-5183-503e-9314-f107f4921896\",\n      \"name\": \"Kenji Sato\",\n      \"skills\": [\n        \"observability\"\n      ],\n      \"reason\": \"Required skill level and spare capacity, different timezone.\"\n    }\n  ]\n}\n```",
       "data": {
         "matches": [
           {
@@ -437,7 +456,7 @@
               "communication",
               "mentoring"
             ],
-            "reason": "Higher skill level and same timezone with spare capacity"
+            "reason": "Higher skill levels and same timezone with spare capacity."
           },
           {
             "mentor_id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
@@ -451,7 +470,7 @@
               "communication",
               "observability"
             ],
-            "reason": "Higher skill level and spare capacity"
+            "reason": "Higher skill levels and spare capacity, different timezone."
           },
           {
             "mentor_id": "aa419f53-5183-503e-9314-f107f4921896",
@@ -459,7 +478,7 @@
             "skills": [
               "observability"
             ],
-            "reason": "Higher skill level and spare capacity"
+            "reason": "Required skill level and spare capacity, different timezone."
           }
         ]
       },
@@ -476,14 +495,15 @@
               "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
               "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
               "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848"
-            ]
+            ],
+            "target_job_profile_id": "1b095a24-27e7-54c8-95e5-6be36b7611b7"
           },
           "output": "{\"mentors\": [{\"contact_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\", \"slug\": \"omar-haddad\", \"name\": \"Omar Haddad\", \"jobtitle\": \"Senior Backend Engineer\", \"skill_id\": \"620bbeb8-a1fa-5809-9293-ff6023ffc459\", \"skill_slug\": \"distributed-systems\", \"skill\": \"Distributed Systems\", \"level\": 4, \"required_level\": 4, \"capacity\": 1, \"timezone\": \"Europe/Warsaw\", \"same_timezone\": true}, {\"contact_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\", \"slug\": \"omar-haddad\", \"name\": \"Omar Haddad\", \"jobtitle\": \"Senior Backend Engineer\", \"skill_id\": \"cf58c44b-e546-5778-9951-c88d9234d632\", \"skill_slug\": \"system-design\", \"skill\": \"System Design\", \"level\": 4, \"required_level\": 4, \"capacity\": 1, \"timezone\": \"Europe/Warsaw\", \"same_timezone\": true}, {\"contact_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\", \"slug\": \"omar-haddad\", \"name\": \"Omar Haddad\", \"jobtitle\": \"Senior Backend Engineer\", \"skill_id\": \"36081fc0-9eed-548a-83ee-2aa3dd9c5505\", \"skill_slug\": \"api-design\", \"skill\": \"API Design\", \"level\": 4, \"required_level\": 4, \"capacity\": 1, \"timezone\": \"Europe/Warsaw\", \"same_timezone\": true}, {\"contact_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\", \"slug\": \"omar-haddad\", \"name\": \"Omar Haddad\", \"jobtitle\": \"Senior Backend Engineer\", \"skill_id\": \"7aab2370-5532-59bb-ae1d-2cbe234c43a4\", \"skill_slug\": \"code-review\", \"skill\": \"Code Review\", \"level\": 4, \"required_level\": 4, \"capacity\": 1, \"timezone\": \"Europe/Warsaw\", \"same_timezone\": true}, {\"contact_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\", \"slug\": \"omar-haddad\", \"name\": \"Omar Haddad\", \"jobtitle\": \"Senior Backend Engineer\", \"skill_id\": \"a85e4e8b-81bd-5269-bf1f-78d3c2bd7848\", \"skill_slug\": \"communication\", \"skill\": \"Communication\", \"level\": 4, \"required_level\": 4, \"capacity\": 1, \"timezone\": \"Europe/Warsaw\", \"same_timezone\": true}, {\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"620bbeb8-a1fa-5809-9293-ff6023ffc459\", \"skill_slug\": \"distributed-systems\", \"skill\": \"Distributed Systems\", \"level\": 4, \"required_level\": 4, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"323954c7-80d2-5e4f-916b-7a267bcd192e\", \"skill_slug\": \"mentoring\", \"skill\": \"Mentoring\", \"level\": 4, \"required_level\": 3, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"cf58c44b-e546-5778-9951-c88d9234d632\", \"skill_slug\": \"system-design\", \"skill\": \"System Design\", \"level\": 4, \"required_level\": 4, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"36081fc0-9eed-548a-83ee-2aa3dd9c5505\", \"skill_slug\": \"api-design\", \"skill\": \"API Design\", \"level\": 4, \"required_level\": 4, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"7aab2370-5532-59bb-ae1d-2cbe234c43a4\", \"skill_slug\": \"code-review\", \"skill\": \"Code Review\", \"level\": 4, \"required_level\": 4, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"a85e4e8b-81bd-5269-bf1f-78d3c2bd7848\", \"skill_slug\": \"communication\", \"skill\": \"Communication\", \"level\": 4, \"required_level\": 4, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\", \"slug\": \"omar-haddad\", \"name\": \"Omar Haddad\", \"jobtitle\": \"Senior Backend Engineer\", \"skill_id\": \"323954c7-80d2-5e4f-916b-7a267bcd192e\", \"skill_slug\": \"mentoring\", \"skill\": \"Mentoring\", \"level\": 3, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Europe/Warsaw\", \"same_timezone\": true}, {\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\", \"skill_slug\": \"observability\", \"skill\": \"Observability\", \"level\": 3, \"required_level\": 3, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"aa419f53-5183-503e-9314-f107f4921896\", \"slug\": \"kenji-sato\", \"name\": \"Kenji Sato\", \"jobtitle\": \"DevOps Team Lead\", \"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\", \"skill_slug\": \"observability\", \"skill\": \"Observability\", \"level\": 3, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Asia/Tokyo\", \"same_timezone\": false}]}"
         }
       ],
       "citations": [],
-      "latency_ms": 5975,
-      "tokens": 4744,
+      "latency_ms": 5216,
+      "tokens": 4794,
       "json_retry": false
     },
     "certification-guardian": {
@@ -517,16 +537,16 @@
         }
       ],
       "citations": [],
-      "latency_ms": 4647,
-      "tokens": 2963,
+      "latency_ms": 4530,
+      "tokens": 3001,
       "json_retry": false
     },
     "pdp-composer": {
       "agent": "pdp-composer",
-      "text": "```json\n{\n  \"sb_individualdevelopmentplan\": {\n    \"sb_individualdevelopmentplanid\": \"9f1c2d3e-4b5a-6c7d-8e9f-0a1b2c3d4e5f\",\n    \"sb_name\": \"Development Plan for Maya Chen\",\n    \"sb_contactid\": {\n      \"id\": \"1c8edd8a-fca3-56fe-baa4-8c25164d19d8\",\n      \"logicalname\": \"contact\",\n      \"name\": \"Maya Chen\"\n    },\n    \"sb_idptemplateid\": {\n      \"id\": \"edb25701-7dde-5504-9888-4e604213002b\",\n      \"logicalname\": \"sb_individualdevelopmentplantemplate\",\n      \"name\": \"Middle Backend Engineer development plan\"\n    },\n    \"sb_idpobjectiveid\": {\n      \"id\": \"2c46086a-5b5e-5830-8824-5701e7073294\",\n      \"logicalname\": \"sb_idpobjective\",\n      \"name\": \"Promotion\"\n    },\n    \"statuscode\": 1,\n    \"sb_startdate\": \"2026-12-03\",\n    \"sb_enddate\": \"2027-03-02\",\n    \"sb_description\": \"Plan to close high‑priority gaps in observability, mentoring, distributed‑systems, system‑design, API design, code‑review and communication. Uses an internal course, mentoring sessions, on‑the‑job projects and certification enrollment. Citations: Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  },\n  \"items\": [\n    {\n      \"sb_individualdevelopmentplanitemid\": \"a1111111-1111-1111-1111-111111111111\",\n      \"sb_name\": \"Quarterly development check-in with manager\",\n      \"sb_description\": \"Quarterly development check‑in with manager to review progress and adjust the plan.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-03-02\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"b1717e6d-ab6f-5723-a262-27db9f01109e\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"b2222222-2222-2222-2222-222222222222\",\n      \"sb_name\": \"Lead one design review for a team service\",\n      \"sb_description\": \"Lead a design review for a team service to develop leadership and design skills.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2027-01-02\",\n      \"sb_enddate\": \"2027-01-31\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"1a497daa-7c85-5f65-b58c-a5cf036b3c9e\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"c3333333-3333-3333-3333-333333333333\",\n      \"sb_name\": \"DevOps Reliability Path\",\n      \"sb_description\": \"Observability training via internal course DevOps Reliability Path (item ID 12d18ab0-f4af-5e53-a18c-2873066cc6d4).\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"e321a8b4-cc8e-5c14-bb9f-b260d8a44f25\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Internal course\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-02-24\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": null,\n      \"x_learningcoursetemplateid\": \"12d18ab0-f4af-5e53-a18c-2873066cc6d4\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"d4444444-4444-4444-4444-444444444444\",\n      \"sb_name\": \"Mentoring with Omar Haddad\",\n      \"sb_description\": \"Mentoring sessions with Omar Haddad to develop mentoring, distributed‑systems, system‑design, API design, code‑review and communication skills.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"a6d4a7d3-fea0-5806-b063-4405536c8cb1\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Mentoring\"\n      },\n      \"sb_startdate\": \"2027-02-27\",\n      \"sb_enddate\": \"2027-03-02\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": null,\n      \"x_mentorid\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"e5555555-5555-5555-5555-555555555555\",\n      \"sb_name\": \"Enroll in System Design Professional certification\",\n      \"sb_description\": \"Enrollment for System Design Professional certification to address missing certification.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2027-02-20\",\n      \"sb_enddate\": \"2027-02-20\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": null,\n      \"x_certificatetemplateid\": \"de8f4bea-c63e-54c7-9d7c-6a0fe314a87b\"\n    }\n  ],\n  \"citations\": [\n    \"Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  ],\n  \"total_hours\": 48\n}\n```\n\n**Individual Development Plan – Maya Chen**  \n*Target Role: Senior Backend Engineer*  \n\n| # | Item | Method | Start | End | Required? | Hours |\n|---|------|--------|-------|-----|-----------|-------|\n| 1 | Quarterly development check‑in with manager | On‑the‑job project | 2026‑12‑03 | 2027‑03‑02 | Yes | – |\n| 2 | Lead one design review for a team service | On‑the‑job project | 2027‑01‑02 | 2027‑01‑31 | No | – |\n| 3 | DevOps Reliability Path (observability) | Internal course | 2026‑12‑03 | 2027‑02‑24 | Yes | **48** |\n| 4 | Mentoring with Omar Haddad | Mentoring | 2027‑02‑27 | 2027‑03‑02 | Yes | – |\n| 5 | Enroll in System Design Professional certification | Certification | 2027‑02‑20 | 2027‑02‑20 | Yes | – |\n\n**Learning budget** – 48 h used of the 52 h weekly‑budget allowance (4 h / wk × 13 wk).  \n\n**Open Risks**  \n* The original learning set exceeded the 52 h budget; the internal mentoring course was dropped and replaced by a mentoring relationship to stay within budget.  \n* No dedicated learning items remain for the *distributed‑systems* and *system‑design* gaps; they are addressed through the mentoring relationship with Omar Haddad.  \n\n*No stage errors were reported.*",
+      "text": "```json\n{\n  \"sb_individualdevelopmentplan\": {\n    \"sb_individualdevelopmentplanid\": \"d1a0c2f5-9c3e-4b7a-8a33-2f5d9e6b0c1e\",\n    \"sb_name\": \"Development Plan for Maya Chen\",\n    \"sb_contactid\": {\n      \"id\": \"1c8edd8a-fca3-56fe-baa4-8c25164d19d8\",\n      \"logicalname\": \"contact\",\n      \"name\": \"Maya Chen\"\n    },\n    \"sb_idptemplateid\": {\n      \"id\": \"edb25701-7dde-5504-9888-4e604213002b\",\n      \"logicalname\": \"sb_individualdevelopmentplantemplate\",\n      \"name\": \"Middle Backend Engineer development plan\"\n    },\n    \"statuscode\": 1,\n    \"sb_startdate\": \"2026-12-03\",\n    \"sb_enddate\": \"2027-03-03\",\n    \"sb_description\": \"A 90‑day plan for Maya Chen to close high‑priority gaps (observability, distributed‑systems, mentoring, system‑design) and prepare for promotion to Senior Backend Engineer. Includes internal courses, a mentoring relationship, on‑the‑job project work and enrollment in the System Design Professional certification. Citations: Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  },\n  \"items\": [\n    {\n      \"sb_individualdevelopmentplanitemid\": \"a2b3c4d5-e6f7-4890-abcd-1234567890ab\",\n      \"sb_name\": \"Quarterly development check-in with manager\",\n      \"sb_description\": \"Regular check‑in to review progress toward promotion.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"b1717e6d-ab6f-5723-a262-27db9f01109e\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"b3c4d5e6-f7a8-4901-bcde-2345678901bc\",\n      \"sb_name\": \"Lead one design review for a team service\",\n      \"sb_description\": \"Take ownership of a design review to build system‑design experience.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2027-01-02\",\n      \"sb_enddate\": \"2027-02-01\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"1a497daa-7c85-5f65-b58c-a5cf036b3c9e\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"c4d5e6f7-a8b9-4012-cdef-3456789012cd\",\n      \"sb_name\": \"Observability with OpenTelemetry\",\n      \"sb_description\": \"Internal Contoso course to raise observability skill to level 3. Source: 2efd694f-4631-59f5-aa67-0b61f010ab62.md\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"e321a8b4-cc8e-5c14-bb9f-b260d8a44f25\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Internal course\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2026-12-24\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": null,\n      \"x_learningcoursetemplateid\": \"2efd694f-4631-59f5-aa67-0b61f010ab62\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"d5e6f7a8-b9c0-4123-def0-4567890123de\",\n      \"sb_name\": \"Backend Architecture Path\",\n      \"sb_description\": \"Internal Contoso learning path to raise distributed‑systems skill to level 3. Source: cb52cb8d-f9e3-5d84-8408-ca73ea129822.md\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f75599dd-1d2a-5e1a-983a-8f0c5e91094a\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Learning path\"\n      },\n      \"sb_startdate\": \"2026-12-25\",\n      \"sb_enddate\": \"2027-02-26\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": null,\n      \"x_learningcoursetemplateid\": \"cb52cb8d-f9e3-5d84-8408-ca73ea129822\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"e6f7a8b9-c0d1-5234-ef01-5678901234ef\",\n      \"sb_name\": \"Mentoring with Omar Haddad\",\n      \"sb_description\": \"Four‑hour Mentoring session to improve mentoring skill (gap). Sources: Omar Haddad\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"a6d4a7d3-fea0-5806-b063-4405536c8cb1\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Mentoring\"\n      },\n      \"sb_startdate\": \"2027-02-27\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": null,\n      \"x_mentorid\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"f7a8b9c0-d1e2-6345-f012-6789012345f0\",\n      \"sb_name\": \"Enroll in System Design Professional certification\",\n      \"sb_description\": \"Enrollment to obtain System Design Professional certification required for senior role.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2027-02-27\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": null,\n      \"x_certificatetemplateid\": \"de8f4bea-c63e-54c7-9d7c-6a0fe314a87b\"\n    }\n  ],\n  \"citations\": [\n    \"Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  ],\n  \"total_hours\": 46\n}\n```\n\n## Development Plan Summary for Maya Chen  \n\n**Target role:** Senior Backend Engineer  \n\n### Planned Activities (2026‑12‑03 → 2027‑03‑03)\n\n| Week | Item | Method | Start | End | Hours | Notes |\n|------|------|--------|-------|-----|-------|-------|\n| 1‑3 | Observability with OpenTelemetry | Internal course | 2026‑12‑03 | 2026‑12‑24 | 10 | Sources: 2efd694f‑4631‑59f5‑aa67‑0b61f010ab62.md |\n| 4‑12 | Backend Architecture Path | Learning path | 2026‑12‑25 | 2027‑02‑26 | 36 | Sources: cb52cb8d‑f9e3‑5d84‑8408‑ca73ea129822.md |\n| 13 | Mentoring with Omar Haddad | Mentoring | 2027‑02‑27 | 2027‑03‑03 | 4 (estimated) | Sources: Omar Haddad |\n| 13 | Enroll in System Design Professional certification | Certification | 2027‑02‑27 | 2027‑03‑03 | – | – |\n| 0‑13 | Quarterly development check‑in with manager | On‑the‑job project | 2026‑12‑03 | 2027‑03‑03 | – | Required |\n| 5‑9 | Lead one design review for a team service | On‑the‑job project | 2027‑01‑02 | 2027‑02‑01 | – | Optional |\n\n**Total learning hours:** 46 h (within the 52 h budget).  \n\n### Open Risks & Next‑Cycle Items\n| Risk | Reason |\n|------|--------|\n| System‑design gap | No learning material was selected this cycle; will be addressed next cycle. |\n| API‑design gap | No learning material was selected this cycle; will be addressed next cycle. |\n| Code‑review gap | No learning material was selected this cycle; will be addressed next cycle. |\n| Communication gap | No learning material was selected this cycle; will be addressed next cycle. |\n| Over‑budget flag from Guardrail | Initial learning list exceeded budget (54 h). The internal “Mentoring Skills” course (8 h) was trimmed and replaced with a focused mentoring session, bringing the plan to 46 h and satisfying the budget. |\n\n### Sources\n- **Observability with OpenTelemetry** – internal Contoso course (file `2efd694f-4631-59f5-aa67-0b61f010ab62.md`).  \n- **Backend Architecture Path** – internal Contoso learning path (file `cb52cb8d-f9e3-5d84-8408-ca73ea129822.md`).  \n- **Mentoring** – session with Omar Haddad.  \n\n*All dates are ISO‑formatted and fall within the 90‑day horizon. Required template items are included once as stipulated.*",
       "data": {
         "sb_individualdevelopmentplan": {
-          "sb_individualdevelopmentplanid": "9f1c2d3e-4b5a-6c7d-8e9f-0a1b2c3d4e5f",
+          "sb_individualdevelopmentplanid": "d1a0c2f5-9c3e-4b7a-8a33-2f5d9e6b0c1e",
           "sb_name": "Development Plan for Maya Chen",
           "sb_contactid": {
             "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
@@ -538,90 +558,101 @@
             "logicalname": "sb_individualdevelopmentplantemplate",
             "name": "Middle Backend Engineer development plan"
           },
-          "sb_idpobjectiveid": {
-            "id": "2c46086a-5b5e-5830-8824-5701e7073294",
-            "logicalname": "sb_idpobjective",
-            "name": "Promotion"
-          },
           "statuscode": 1,
           "sb_startdate": "2026-12-03",
-          "sb_enddate": "2027-03-02",
-          "sb_description": "Plan to close high‑priority gaps in observability, mentoring, distributed‑systems, system‑design, API design, code‑review and communication. Uses an internal course, mentoring sessions, on‑the‑job projects and certification enrollment. Citations: Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+          "sb_enddate": "2027-03-03",
+          "sb_description": "A 90‑day plan for Maya Chen to close high‑priority gaps (observability, distributed‑systems, mentoring, system‑design) and prepare for promotion to Senior Backend Engineer. Includes internal courses, a mentoring relationship, on‑the‑job project work and enrollment in the System Design Professional certification. Citations: Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
         },
         "items": [
           {
-            "sb_individualdevelopmentplanitemid": "a1111111-1111-1111-1111-111111111111",
+            "sb_individualdevelopmentplanitemid": "a2b3c4d5-e6f7-4890-abcd-1234567890ab",
             "sb_name": "Quarterly development check-in with manager",
-            "sb_description": "Quarterly development check‑in with manager to review progress and adjust the plan.",
+            "sb_description": "Regular check‑in to review progress toward promotion.",
             "sb_developmentmethodid": {
               "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
               "logicalname": "sb_developmentmethod",
               "name": "On-the-job project"
             },
             "sb_startdate": "2026-12-03",
-            "sb_enddate": "2027-03-02",
+            "sb_enddate": "2027-03-03",
             "sb_isrequired": true,
             "statuscode": 1,
             "x_itemtemplateid": "b1717e6d-ab6f-5723-a262-27db9f01109e"
           },
           {
-            "sb_individualdevelopmentplanitemid": "b2222222-2222-2222-2222-222222222222",
+            "sb_individualdevelopmentplanitemid": "b3c4d5e6-f7a8-4901-bcde-2345678901bc",
             "sb_name": "Lead one design review for a team service",
-            "sb_description": "Lead a design review for a team service to develop leadership and design skills.",
+            "sb_description": "Take ownership of a design review to build system‑design experience.",
             "sb_developmentmethodid": {
               "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
               "logicalname": "sb_developmentmethod",
               "name": "On-the-job project"
             },
             "sb_startdate": "2027-01-02",
-            "sb_enddate": "2027-01-31",
+            "sb_enddate": "2027-02-01",
             "sb_isrequired": false,
             "statuscode": 1,
             "x_itemtemplateid": "1a497daa-7c85-5f65-b58c-a5cf036b3c9e"
           },
           {
-            "sb_individualdevelopmentplanitemid": "c3333333-3333-3333-3333-333333333333",
-            "sb_name": "DevOps Reliability Path",
-            "sb_description": "Observability training via internal course DevOps Reliability Path (item ID 12d18ab0-f4af-5e53-a18c-2873066cc6d4).",
+            "sb_individualdevelopmentplanitemid": "c4d5e6f7-a8b9-4012-cdef-3456789012cd",
+            "sb_name": "Observability with OpenTelemetry",
+            "sb_description": "Internal Contoso course to raise observability skill to level 3. Source: 2efd694f-4631-59f5-aa67-0b61f010ab62.md",
             "sb_developmentmethodid": {
               "id": "e321a8b4-cc8e-5c14-bb9f-b260d8a44f25",
               "logicalname": "sb_developmentmethod",
               "name": "Internal course"
             },
             "sb_startdate": "2026-12-03",
-            "sb_enddate": "2027-02-24",
+            "sb_enddate": "2026-12-24",
             "sb_isrequired": true,
             "statuscode": 1,
             "x_itemtemplateid": null,
-            "x_learningcoursetemplateid": "12d18ab0-f4af-5e53-a18c-2873066cc6d4"
+            "x_learningcoursetemplateid": "2efd694f-4631-59f5-aa67-0b61f010ab62"
           },
           {
-            "sb_individualdevelopmentplanitemid": "d4444444-4444-4444-4444-444444444444",
+            "sb_individualdevelopmentplanitemid": "d5e6f7a8-b9c0-4123-def0-4567890123de",
+            "sb_name": "Backend Architecture Path",
+            "sb_description": "Internal Contoso learning path to raise distributed‑systems skill to level 3. Source: cb52cb8d-f9e3-5d84-8408-ca73ea129822.md",
+            "sb_developmentmethodid": {
+              "id": "f75599dd-1d2a-5e1a-983a-8f0c5e91094a",
+              "logicalname": "sb_developmentmethod",
+              "name": "Learning path"
+            },
+            "sb_startdate": "2026-12-25",
+            "sb_enddate": "2027-02-26",
+            "sb_isrequired": true,
+            "statuscode": 1,
+            "x_itemtemplateid": null,
+            "x_learningcoursetemplateid": "cb52cb8d-f9e3-5d84-8408-ca73ea129822"
+          },
+          {
+            "sb_individualdevelopmentplanitemid": "e6f7a8b9-c0d1-5234-ef01-5678901234ef",
             "sb_name": "Mentoring with Omar Haddad",
-            "sb_description": "Mentoring sessions with Omar Haddad to develop mentoring, distributed‑systems, system‑design, API design, code‑review and communication skills.",
+            "sb_description": "Four‑hour Mentoring session to improve mentoring skill (gap). Sources: Omar Haddad",
             "sb_developmentmethodid": {
               "id": "a6d4a7d3-fea0-5806-b063-4405536c8cb1",
               "logicalname": "sb_developmentmethod",
               "name": "Mentoring"
             },
             "sb_startdate": "2027-02-27",
-            "sb_enddate": "2027-03-02",
+            "sb_enddate": "2027-03-03",
             "sb_isrequired": true,
             "statuscode": 1,
             "x_itemtemplateid": null,
             "x_mentorid": "ae56907e-7c2a-55d3-ab8d-e463179043bd"
           },
           {
-            "sb_individualdevelopmentplanitemid": "e5555555-5555-5555-5555-555555555555",
+            "sb_individualdevelopmentplanitemid": "f7a8b9c0-d1e2-6345-f012-6789012345f0",
             "sb_name": "Enroll in System Design Professional certification",
-            "sb_description": "Enrollment for System Design Professional certification to address missing certification.",
+            "sb_description": "Enrollment to obtain System Design Professional certification required for senior role.",
             "sb_developmentmethodid": {
               "id": "c9a2b7cd-4b74-5972-a252-02cf658f1fc4",
               "logicalname": "sb_developmentmethod",
               "name": "Certification"
             },
-            "sb_startdate": "2027-02-20",
-            "sb_enddate": "2027-02-20",
+            "sb_startdate": "2027-02-27",
+            "sb_enddate": "2027-03-03",
             "sb_isrequired": true,
             "statuscode": 1,
             "x_itemtemplateid": null,
@@ -631,19 +662,19 @@
         "citations": [
           "Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
         ],
-        "total_hours": 48
+        "total_hours": 46
       },
       "tool_calls": [],
       "citations": [],
-      "latency_ms": 28919,
-      "tokens": 8618,
+      "latency_ms": 321146,
+      "tokens": 8540,
       "json_retry": false
     }
   },
   "errors": {},
   "idp": {
     "sb_individualdevelopmentplan": {
-      "sb_individualdevelopmentplanid": "9f1c2d3e-4b5a-6c7d-8e9f-0a1b2c3d4e5f",
+      "sb_individualdevelopmentplanid": "d1a0c2f5-9c3e-4b7a-8a33-2f5d9e6b0c1e",
       "sb_name": "Development Plan for Maya Chen",
       "sb_contactid": {
         "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
@@ -655,90 +686,101 @@
         "logicalname": "sb_individualdevelopmentplantemplate",
         "name": "Middle Backend Engineer development plan"
       },
-      "sb_idpobjectiveid": {
-        "id": "2c46086a-5b5e-5830-8824-5701e7073294",
-        "logicalname": "sb_idpobjective",
-        "name": "Promotion"
-      },
       "statuscode": 1,
       "sb_startdate": "2026-12-03",
       "sb_enddate": "2027-03-03",
-      "sb_description": "Plan to close high‑priority gaps in observability, mentoring, distributed‑systems, system‑design, API design, code‑review and communication. Uses an internal course, mentoring sessions, on‑the‑job projects and certification enrollment. Citations: Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+      "sb_description": "A 90‑day plan for Maya Chen to close high‑priority gaps (observability, distributed‑systems, mentoring, system‑design) and prepare for promotion to Senior Backend Engineer. Includes internal courses, a mentoring relationship, on‑the‑job project work and enrollment in the System Design Professional certification. Citations: Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
     },
     "items": [
       {
-        "sb_individualdevelopmentplanitemid": "a1111111-1111-1111-1111-111111111111",
+        "sb_individualdevelopmentplanitemid": "a2b3c4d5-e6f7-4890-abcd-1234567890ab",
         "sb_name": "Quarterly development check-in with manager",
-        "sb_description": "Quarterly development check‑in with manager to review progress and adjust the plan.",
+        "sb_description": "Regular check‑in to review progress toward promotion.",
         "sb_developmentmethodid": {
           "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
           "logicalname": "sb_developmentmethod",
           "name": "On-the-job project"
         },
         "sb_startdate": "2026-12-03",
-        "sb_enddate": "2027-03-02",
+        "sb_enddate": "2027-03-03",
         "sb_isrequired": true,
         "statuscode": 1,
         "x_itemtemplateid": "b1717e6d-ab6f-5723-a262-27db9f01109e"
       },
       {
-        "sb_individualdevelopmentplanitemid": "b2222222-2222-2222-2222-222222222222",
+        "sb_individualdevelopmentplanitemid": "b3c4d5e6-f7a8-4901-bcde-2345678901bc",
         "sb_name": "Lead one design review for a team service",
-        "sb_description": "Lead a design review for a team service to develop leadership and design skills.",
+        "sb_description": "Take ownership of a design review to build system‑design experience.",
         "sb_developmentmethodid": {
           "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
           "logicalname": "sb_developmentmethod",
           "name": "On-the-job project"
         },
         "sb_startdate": "2027-01-02",
-        "sb_enddate": "2027-01-31",
+        "sb_enddate": "2027-02-01",
         "sb_isrequired": false,
         "statuscode": 1,
         "x_itemtemplateid": "1a497daa-7c85-5f65-b58c-a5cf036b3c9e"
       },
       {
-        "sb_individualdevelopmentplanitemid": "c3333333-3333-3333-3333-333333333333",
-        "sb_name": "DevOps Reliability Path",
-        "sb_description": "Observability training via internal course DevOps Reliability Path (item ID 12d18ab0-f4af-5e53-a18c-2873066cc6d4).",
+        "sb_individualdevelopmentplanitemid": "c4d5e6f7-a8b9-4012-cdef-3456789012cd",
+        "sb_name": "Observability with OpenTelemetry",
+        "sb_description": "Internal Contoso course to raise observability skill to level 3. Source: 2efd694f-4631-59f5-aa67-0b61f010ab62.md",
         "sb_developmentmethodid": {
           "id": "e321a8b4-cc8e-5c14-bb9f-b260d8a44f25",
           "logicalname": "sb_developmentmethod",
           "name": "Internal course"
         },
         "sb_startdate": "2026-12-03",
-        "sb_enddate": "2027-02-24",
+        "sb_enddate": "2026-12-24",
         "sb_isrequired": true,
         "statuscode": 1,
         "x_itemtemplateid": null,
-        "x_learningcoursetemplateid": "12d18ab0-f4af-5e53-a18c-2873066cc6d4"
+        "x_learningcoursetemplateid": "2efd694f-4631-59f5-aa67-0b61f010ab62"
       },
       {
-        "sb_individualdevelopmentplanitemid": "d4444444-4444-4444-4444-444444444444",
+        "sb_individualdevelopmentplanitemid": "d5e6f7a8-b9c0-4123-def0-4567890123de",
+        "sb_name": "Backend Architecture Path",
+        "sb_description": "Internal Contoso learning path to raise distributed‑systems skill to level 3. Source: cb52cb8d-f9e3-5d84-8408-ca73ea129822.md",
+        "sb_developmentmethodid": {
+          "id": "f75599dd-1d2a-5e1a-983a-8f0c5e91094a",
+          "logicalname": "sb_developmentmethod",
+          "name": "Learning path"
+        },
+        "sb_startdate": "2026-12-25",
+        "sb_enddate": "2027-02-26",
+        "sb_isrequired": true,
+        "statuscode": 1,
+        "x_itemtemplateid": null,
+        "x_learningcoursetemplateid": "cb52cb8d-f9e3-5d84-8408-ca73ea129822"
+      },
+      {
+        "sb_individualdevelopmentplanitemid": "e6f7a8b9-c0d1-5234-ef01-5678901234ef",
         "sb_name": "Mentoring with Omar Haddad",
-        "sb_description": "Mentoring sessions with Omar Haddad to develop mentoring, distributed‑systems, system‑design, API design, code‑review and communication skills.",
+        "sb_description": "Four‑hour Mentoring session to improve mentoring skill (gap). Sources: Omar Haddad",
         "sb_developmentmethodid": {
           "id": "a6d4a7d3-fea0-5806-b063-4405536c8cb1",
           "logicalname": "sb_developmentmethod",
           "name": "Mentoring"
         },
         "sb_startdate": "2027-02-27",
-        "sb_enddate": "2027-03-02",
+        "sb_enddate": "2027-03-03",
         "sb_isrequired": true,
         "statuscode": 1,
         "x_itemtemplateid": null,
         "x_mentorid": "ae56907e-7c2a-55d3-ab8d-e463179043bd"
       },
       {
-        "sb_individualdevelopmentplanitemid": "e5555555-5555-5555-5555-555555555555",
+        "sb_individualdevelopmentplanitemid": "f7a8b9c0-d1e2-6345-f012-6789012345f0",
         "sb_name": "Enroll in System Design Professional certification",
-        "sb_description": "Enrollment for System Design Professional certification to address missing certification.",
+        "sb_description": "Enrollment to obtain System Design Professional certification required for senior role.",
         "sb_developmentmethodid": {
           "id": "c9a2b7cd-4b74-5972-a252-02cf658f1fc4",
           "logicalname": "sb_developmentmethod",
           "name": "Certification"
         },
-        "sb_startdate": "2027-02-20",
-        "sb_enddate": "2027-02-20",
+        "sb_startdate": "2027-02-27",
+        "sb_enddate": "2027-03-03",
         "sb_isrequired": true,
         "statuscode": 1,
         "x_itemtemplateid": null,
@@ -748,10 +790,10 @@
     "citations": [
       "Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
     ],
-    "total_hours": 48
+    "total_hours": 46
   },
-  "markdown": "**Individual Development Plan – Maya Chen**  \n*Target Role: Senior Backend Engineer*  \n\n| # | Item | Method | Start | End | Required? | Hours |\n|---|------|--------|-------|-----|-----------|-------|\n| 1 | Quarterly development check‑in with manager | On‑the‑job project | 2026‑12‑03 | 2027‑03‑02 | Yes | – |\n| 2 | Lead one design review for a team service | On‑the‑job project | 2027‑01‑02 | 2027‑01‑31 | No | – |\n| 3 | DevOps Reliability Path (observability) | Internal course | 2026‑12‑03 | 2027‑02‑24 | Yes | **48** |\n| 4 | Mentoring with Omar Haddad | Mentoring | 2027‑02‑27 | 2027‑03‑02 | Yes | – |\n| 5 | Enroll in System Design Professional certification | Certification | 2027‑02‑20 | 2027‑02‑20 | Yes | – |\n\n**Learning budget** – 48 h used of the 52 h weekly‑budget allowance (4 h / wk × 13 wk).  \n\n**Open Risks**  \n* The original learning set exceeded the 52 h budget; the internal mentoring course was dropped and replaced by a mentoring relationship to stay within budget.  \n* No dedicated learning items remain for the *distributed‑systems* and *system‑design* gaps; they are addressed through the mentoring relationship with Omar Haddad.  \n\n*No stage errors were reported.*",
+  "markdown": "## Development Plan Summary for Maya Chen  \n\n**Target role:** Senior Backend Engineer  \n\n### Planned Activities (2026‑12‑03 → 2027‑03‑03)\n\n| Week | Item | Method | Start | End | Hours | Notes |\n|------|------|--------|-------|-----|-------|-------|\n| 1‑3 | Observability with OpenTelemetry | Internal course | 2026‑12‑03 | 2026‑12‑24 | 10 | Sources: 2efd694f‑4631‑59f5‑aa67‑0b61f010ab62.md |\n| 4‑12 | Backend Architecture Path | Learning path | 2026‑12‑25 | 2027‑02‑26 | 36 | Sources: cb52cb8d‑f9e3‑5d84‑8408‑ca73ea129822.md |\n| 13 | Mentoring with Omar Haddad | Mentoring | 2027‑02‑27 | 2027‑03‑03 | 4 (estimated) | Sources: Omar Haddad |\n| 13 | Enroll in System Design Professional certification | Certification | 2027‑02‑27 | 2027‑03‑03 | – | – |\n| 0‑13 | Quarterly development check‑in with manager | On‑the‑job project | 2026‑12‑03 | 2027‑03‑03 | – | Required |\n| 5‑9 | Lead one design review for a team service | On‑the‑job project | 2027‑01‑02 | 2027‑02‑01 | – | Optional |\n\n**Total learning hours:** 46 h (within the 52 h budget).  \n\n### Open Risks & Next‑Cycle Items\n| Risk | Reason |\n|------|--------|\n| System‑design gap | No learning material was selected this cycle; will be addressed next cycle. |\n| API‑design gap | No learning material was selected this cycle; will be addressed next cycle. |\n| Code‑review gap | No learning material was selected this cycle; will be addressed next cycle. |\n| Communication gap | No learning material was selected this cycle; will be addressed next cycle. |\n| Over‑budget flag from Guardrail | Initial learning list exceeded budget (54 h). The internal “Mentoring Skills” course (8 h) was trimmed and replaced with a focused mentoring session, bringing the plan to 46 h and satisfying the budget. |\n\n### Sources\n- **Observability with OpenTelemetry** – internal Contoso course (file `2efd694f-4631-59f5-aa67-0b61f010ab62.md`).  \n- **Backend Architecture Path** – internal Contoso learning path (file `cb52cb8d-f9e3-5d84-8408-ca73ea129822.md`).  \n- **Mentoring** – session with Omar Haddad.  \n\n*All dates are ISO‑formatted and fall within the 90‑day horizon. Required template items are included once as stipulated.*",
   "validation_errors": [],
-  "trace_id": "8fe7bc211b6e00cc72585a892489c694",
-  "created_at": "2026-12-03T12:27:30.512799+00:00"
+  "trace_id": "874e1842bee01ba61f4c63b935f677ac",
+  "created_at": "2026-12-03T12:58:09.605031+00:00"
 }

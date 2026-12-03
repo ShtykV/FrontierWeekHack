@@ -2,418 +2,9 @@
   "contact_id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
   "target_job_profile_id": null,
   "stages": {
-    "skills-gap-analyst": {
-      "agent": "skills-gap-analyst",
-      "text": "```json\n{\n  \"employee_id\": \"25d5da69-9ba8-50db-b1ef-98eb5acd819a\",\n  \"employee_name\": \"Sofia Novak\",\n  \"current_role\": \"DevOps Engineer\",\n  \"target_role\": \"DevOps Engineer\",\n  \"target_job_profile_id\": \"b5dc9bbd-83b0-59ab-89a6-578776680f65\",\n  \"current_job_profile_id\": \"b5dc9bbd-83b0-59ab-89a6-578776680f65\",\n  \"gaps\": [\n    {\n      \"skill\": \"cloud-security\",\n      \"skill_id\": \"2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed\",\n      \"current_level\": 2,\n      \"required_level\": 3,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level 2, required level 3 for Cloud Security.\"\n    },\n    {\n      \"skill\": \"kubernetes\",\n      \"skill_id\": \"f0c700f9-7b9d-5720-9beb-bfcf21cb8589\",\n      \"current_level\": 3,\n      \"required_level\": 4,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level 3, required level 4 for Kubernetes.\"\n    },\n    {\n      \"skill\": \"observability\",\n      \"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\",\n      \"current_level\": 2,\n      \"required_level\": 3,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level 2, required level 3 for Observability.\"\n    }\n  ]\n}\n```",
-      "data": {
-        "employee_id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
-        "employee_name": "Sofia Novak",
-        "current_role": "DevOps Engineer",
-        "target_role": "DevOps Engineer",
-        "target_job_profile_id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
-        "current_job_profile_id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
-        "gaps": [
-          {
-            "skill": "cloud-security",
-            "skill_id": "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
-            "current_level": 2,
-            "required_level": 3,
-            "priority": "medium",
-            "evidence": "Current level 2, required level 3 for Cloud Security."
-          },
-          {
-            "skill": "kubernetes",
-            "skill_id": "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
-            "current_level": 3,
-            "required_level": 4,
-            "priority": "medium",
-            "evidence": "Current level 3, required level 4 for Kubernetes."
-          },
-          {
-            "skill": "observability",
-            "skill_id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
-            "current_level": 2,
-            "required_level": 3,
-            "priority": "medium",
-            "evidence": "Current level 2, required level 3 for Observability."
-          }
-        ]
-      },
-      "tool_calls": [
-        {
-          "name": "get_employee_profile",
-          "arguments": {
-            "employee": "25d5da69-9ba8-50db-b1ef-98eb5acd819a"
-          },
-          "output": "{\"contact\": {\"id\": \"25d5da69-9ba8-50db-b1ef-98eb5acd819a\", \"slug\": \"sofia-novak\", \"fullname\": \"Sofia Novak\", \"jobtitle\": \"DevOps Engineer\", \"years\": 5, \"timezone\": \"Europe/Prague\", \"mentor_capacity\": 0, \"manager\": {\"id\": \"aa419f53-5183-503e-9314-f107f4921896\", \"slug\": \"kenji-sato\", \"name\": \"Kenji Sato\"}}, \"current_job_profile\": {\"id\": \"b5dc9bbd-83b0-59ab-89a6-578776680f65\", \"slug\": \"devops-engineer\", \"name\": \"DevOps Engineer\"}, \"target_job_profile\": null, \"skills\": [{\"skill_id\": \"a58569d2-2074-59fa-a076-ce616d935d07\", \"skill_slug\": \"docker\", \"skill\": \"Docker\", \"level\": 4}, {\"skill_id\": \"f0c700f9-7b9d-5720-9beb-bfcf21cb8589\", \"skill_slug\": \"kubernetes\", \"skill\": \"Kubernetes\", \"level\": 3}, {\"skill_id\": \"ce8d3f8c-4ac2-5b59-9033-f85b37eb338c\", \"skill_slug\": \"terraform\", \"skill\": \"Terraform\", \"level\": 3}, {\"skill_id\": \"8bb15ba0-760b-5779-bc64-88ebeb572738\", \"skill_slug\": \"ci-cd\", \"skill\": \"CI/CD\", \"level\": 4}, {\"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\", \"skill_slug\": \"observability\", \"skill\": \"Observability\", \"level\": 2}, {\"skill_id\": \"1d3c2bd7-3052-59e3-89f4-73bae43f6938\", \"skill_slug\": \"cloud-azure\", \"skill\": \"Azure Cloud\", \"level\": 3}, {\"skill_id\": \"2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed\", \"skill_slug\": \"cloud-security\", \"skill\": \"Cloud Security\", \"level\": 2}, {\"skill_id\": \"8506b1f5-1adc-57a0-86ad-8547a5829909\", \"skill_slug\": \"incident-response\", \"skill\": \"Incident Response\", \"level\": 3}, {\"skill_id\": \"f5bf59c6-10bd-566e-a722-b1085b5133fd\", \"skill_slug\": \"secrets-management\", \"skill\": \"Secrets Management\", \"level\": 2}], \"learning_history\": [{\"template_id\": \"63b39e29-784a-59bd-b592-0ff60e70f3f0\", \"template_slug\": \"docker-essentials\", \"kind\": \"course\", \"name\": \"Docker Essentials\", \"status\": \"Completed\", \"progress\": 100, \"completion_date\": \"2026-01-22\", \"deadline\": \"2026-03-01\", \"overdue\": false}, {\"template_id\": \"860611c8-14ea-58b4-b51d-fa534bfc20e7\", \"template_slug\": \"kubernetes-administration\", \"kind\": \"course\", \"name\": \"Kubernetes Administration\", \"status\": \"Completed\", \"progress\": 100, \"completion_date\": \"2024-10-01\", \"deadline\": \"2024-11-30\", \"overdue\": false}, {\"template_id\": \"aab5b457-07cc-5c3c-b6fa-1bd1e1976235\", \"template_slug\": \"cloud-security-basics\", \"kind\": \"course\", \"name\": \"Cloud Security Basics\", \"status\": \"Completed\", \"progress\": 100, \"completion_date\": \"2024-12-10\", \"deadline\": \"2025-01-15\", \"overdue\": false}, {\"template_id\": \"2efd694f-4631-59f5-aa67-0b61f010ab62\", \"template_slug\": \"observability-with-opentelemetry\", \"kind\": \"course\", \"name\": \"Observability with OpenTelemetry\", \"status\": \"In Progress\", \"progress\": 60, \"completion_date\": null, \"deadline\": \"2027-01-15\", \"overdue\": false}], \"mentor\": null}"
-        },
-        {
-          "name": "get_skill_gaps",
-          "arguments": {
-            "employee": "25d5da69-9ba8-50db-b1ef-98eb5acd819a"
-          },
-          "output": "{\"employee\": \"sofia-novak\", \"job_profile_id\": \"b5dc9bbd-83b0-59ab-89a6-578776680f65\", \"job_profile\": \"DevOps Engineer\", \"gaps\": [{\"skill_id\": \"2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed\", \"skill_slug\": \"cloud-security\", \"skill\": \"Cloud Security\", \"current_level\": 2, \"required_level\": 3, \"delta\": 1}, {\"skill_id\": \"f0c700f9-7b9d-5720-9beb-bfcf21cb8589\", \"skill_slug\": \"kubernetes\", \"skill\": \"Kubernetes\", \"current_level\": 3, \"required_level\": 4, \"delta\": 1}, {\"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\", \"skill_slug\": \"observability\", \"skill\": \"Observability\", \"current_level\": 2, \"required_level\": 3, \"delta\": 1}]}"
-        }
-      ],
-      "citations": [],
-      "latency_ms": 9412,
-      "tokens": 3044,
-      "json_retry": false
-    },
-    "learning-curator": {
-      "agent": "learning-curator",
-      "text": "```json\n{\n  \"items\": [\n    {\n      \"gap_skill\": \"cloud-security\",\n      \"source\": \"internal\",\n      \"item_id\": \"32a586ea-7a17-5687-8e50-372d7f0833ca\",\n      \"title\": \"Cloud Security Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 24,\n      \"source_file\": \"aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md\",\n      \"citation\": \"Cloud Security Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Cloud Security and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"kubernetes\",\n      \"source\": \"internal\",\n      \"item_id\": \"12d18ab0-f4af-5e53-a18c-2873066cc6d4\",\n      \"title\": \"DevOps Reliability Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 48,\n      \"source_file\": \"860611c8-14ea-58b4-b51d-fa534bfc20e7.md\",\n      \"citation\": \"Kubernetes Administration is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Kubernetes and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"observability\",\n      \"source\": \"internal\",\n      \"item_id\": \"12d18ab0-f4af-5e53-a18c-2873066cc6d4\",\n      \"title\": \"DevOps Reliability Path\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 48,\n      \"source_file\": \"2efd694f-4631-59f5-aa67-0b61f010ab62.md\",\n      \"citation\": \"Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    }\n  ]\n}\n```\nThe \"DevOps Reliability Path\" covers both Kubernetes and Observability skills together, so it is recommended as a path for these two gaps. The \"Cloud Security Path\" is recommended for the Cloud Security gap. All are internal Contoso learning items with good coverage and appropriate proficiency levels for the gaps identified.",
-      "data": {
-        "items": [
-          {
-            "gap_skill": "cloud-security",
-            "source": "internal",
-            "item_id": "32a586ea-7a17-5687-8e50-372d7f0833ca",
-            "title": "Cloud Security Path",
-            "provider": "Contoso",
-            "duration_hours": 24,
-            "source_file": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md",
-            "citation": "Cloud Security Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Cloud Security and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
-          },
-          {
-            "gap_skill": "kubernetes",
-            "source": "internal",
-            "item_id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
-            "title": "DevOps Reliability Path",
-            "provider": "Contoso",
-            "duration_hours": 48,
-            "source_file": "860611c8-14ea-58b4-b51d-fa534bfc20e7.md",
-            "citation": "Kubernetes Administration is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Kubernetes and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
-          },
-          {
-            "gap_skill": "observability",
-            "source": "internal",
-            "item_id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
-            "title": "DevOps Reliability Path",
-            "provider": "Contoso",
-            "duration_hours": 48,
-            "source_file": "2efd694f-4631-59f5-aa67-0b61f010ab62.md",
-            "citation": "Observability with OpenTelemetry is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Observability and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
-          }
-        ]
-      },
-      "tool_calls": [
-        {
-          "name": "find_internal_learning",
-          "arguments": {
-            "employee": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
-            "skill_ids": [
-              "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
-              "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
-              "e6e0932d-f76e-5d83-a674-76a4cba55842"
-            ]
-          },
-          "output": "{\"items\": [{\"template_id\": \"12d18ab0-f4af-5e53-a18c-2873066cc6d4\", \"slug\": \"devops-reliability-path\", \"kind\": \"path\", \"name\": \"DevOps Reliability Path\", \"skills_covered\": [\"kubernetes\", \"observability\"], \"skill_ids\": [\"e6e0932d-f76e-5d83-a674-76a4cba55842\", \"f0c700f9-7b9d-5720-9beb-bfcf21cb8589\"], \"levels_reached\": {\"kubernetes\": 3, \"observability\": 3}, \"duration\": 2880, \"duration_hours\": 48.0, \"history_status\": null, \"progress\": null, \"exclude\": false}, {\"template_id\": \"32a586ea-7a17-5687-8e50-372d7f0833ca\", \"slug\": \"cloud-security-path\", \"kind\": \"path\", \"name\": \"Cloud Security Path\", \"skills_covered\": [\"cloud-security\"], \"skill_ids\": [\"2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed\"], \"levels_reached\": {\"cloud-security\": 3}, \"duration\": 1440, \"duration_hours\": 24.0, \"history_status\": null, \"progress\": null, \"exclude\": false}, {\"template_id\": \"aab5b457-07cc-5c3c-b6fa-1bd1e1976235\", \"slug\": \"cloud-security-basics\", \"kind\": \"course\", \"name\": \"Cloud Security Basics\", \"skills_covered\": [\"cloud-security\"], \"skill_ids\": [\"2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed\"], \"levels_reached\": {\"cloud-security\": 3}, \"duration\": 600, \"duration_hours\": 10.0, \"history_status\": \"Completed\", \"progress\": 100, \"exclude\": true}, {\"template_id\": \"860611c8-14ea-58b4-b51d-fa534bfc20e7\", \"slug\": \"kubernetes-administration\", \"kind\": \"course\", \"name\": \"Kubernetes Administration\", \"skills_covered\": [\"kubernetes\"], \"skill_ids\": [\"f0c700f9-7b9d-5720-9beb-bfcf21cb8589\"], \"levels_reached\": {\"kubernetes\": 3}, \"duration\": 1200, \"duration_hours\": 20.0, \"history_status\": \"Completed\", \"progress\": 100, \"exclude\": true}, {\"template_id\": \"2efd694f-4631-59f5-aa67-0b61f010ab62\", \"slug\": \"observability-with-opentelemetry\", \"kind\": \"course\", \"name\": \"Observability with OpenTelemetry\", \"skills_covered\": [\"observability\"], \"skill_ids\": [\"e6e0932d-f76e-5d83-a674-76a4cba55842\"], \"levels_reached\": {\"observability\": 3}, \"duration\": 600, \"duration_hours\": 10.0, \"history_status\": \"In Progress\", \"progress\": 60, \"exclude\": false}]}"
-        },
-        {
-          "name": "file_search",
-          "arguments": {
-            "queries": [
-              "DevOps Reliability Path",
-              "Cloud Security Path",
-              "Observability with OpenTelemetry"
-            ]
-          },
-          "output": [
-            {
-              "file_id": "assistant-VKvQnQAj1YVj2yddun6fLx",
-              "filename": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md",
-              "score": 0.0333,
-              "text": "---\ncourse_template_id: aab5b457-07cc-5c3c-b6fa-1bd1e1976235\nname: Cloud Security Basics\npath: Cloud Security Path\nskills: Cloud Security\nduration: 10 hours\n---\n\n# Cloud Security Basics\n\n## Why take it\n\nCloud Security Basics is an internal Contoso course for engineers who already know the basics and"
-            },
-            {
-              "file_id": "assistant-8uVMxH54L7tSsrzw9Picu2",
-              "filename": "2efd694f-4631-59f5-aa67-0b61f010ab62.md",
-              "score": 0.0333,
-              "text": "---\ncourse_template_id: 2efd694f-4631-59f5-aa67-0b61f010ab62\nname: Observability with OpenTelemetry\npath: DevOps Reliability Path\nskills: Observability\nduration: 10 hours\n---\n\n# Observability with OpenTelemetry\n\n## Why take it\n\nObservability with OpenTelemetry is an internal Contoso course for engin"
-            },
-            {
-              "file_id": "assistant-HkvK9G4b3RhGLjeigC2k9V",
-              "filename": "860611c8-14ea-58b4-b51d-fa534bfc20e7.md",
-              "score": 0.0328,
-              "text": "---\ncourse_template_id: 860611c8-14ea-58b4-b51d-fa534bfc20e7\nname: Kubernetes Administration\npath: DevOps Reliability Path\nskills: Kubernetes\nduration: 20 hours\n---\n\n# Kubernetes Administration\n\n## Why take it\n\nKubernetes Administration is an internal Contoso course for engineers who already know th"
-            },
-            {
-              "file_id": "assistant-RvaNNpmm3JCn83RFyYHBzo",
-              "filename": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1.md",
-              "score": 0.0328,
-              "text": "---\ncourse_template_id: bde4e47e-1926-5429-9fe3-6fd889ff3ea1\nname: CI/CD Pipelines\npath: DevOps Reliability Path\nskills: CI/CD\nduration: 10 hours\n---\n\n# CI/CD Pipelines\n\n## Why take it\n\nCI/CD Pipelines is an internal Contoso course for engineers who already know the basics and want to work without c"
-            },
-            {
-              "file_id": "assistant-DXd8TcyT9mi9fVjzjBYu7D",
-              "filename": "7824344c-be5d-546b-930c-c1f98a0eca5b.md",
-              "score": 0.0328,
-              "text": "---\ncourse_template_id: 7824344c-be5d-546b-930c-c1f98a0eca5b\nname: Performance Testing with k6\npath: Quality Engineering Path\nskills: Performance Testing\nduration: 8 hours\n---\n\n# Performance Testing with k6\n\n## Why take it\n\nPerformance Testing with k6 is an internal Contoso course for engineers who "
-            },
-            {
-              "file_id": "assistant-JBTsvjbAK5FmJ2WCQmkgi1",
-              "filename": "3c35521e-6e7c-57a7-8457-a6617ed341cf.md",
-              "score": 0.0325,
-              "text": "---\ncourse_template_id: 3c35521e-6e7c-57a7-8457-a6617ed341cf\nname: Secrets Management\npath: Cloud Security Path\nskills: Secrets Management\nduration: 6 hours\n---\n\n# Secrets Management\n\n## Why take it\n\nSecrets Management is an internal Contoso course for engineers who already know the basics and want "
-            },
-            {
-              "file_id": "assistant-HQMcs3UYWjvv58MCEsQsG6",
-              "filename": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243.md",
-              "score": 0.032,
-              "text": "---\ncourse_template_id: 6dc12dbd-69f6-50c4-a55b-8dd471eb3243\nname: Azure Cloud Fundamentals\npath: none\nskills: Azure Cloud\nduration: 10 hours\n---\n\n# Azure Cloud Fundamentals\n\n## Why take it\n\nAzure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to "
-            },
-            {
-              "file_id": "assistant-EFPB3UherGpDMHPEStmWYK",
-              "filename": "a2980f9a-c9da-59a5-bcae-ee34563c27ff.md",
-              "score": 0.0313,
-              "text": "---\ncourse_template_id: a2980f9a-c9da-59a5-bcae-ee34563c27ff\nname: Threat Modeling Workshop\npath: Cloud Security Path\nskills: Threat Modeling\nduration: 8 hours\n---\n\n# Threat Modeling Workshop\n\n## Why take it\n\nThreat Modeling Workshop is an internal Contoso course for engineers who already know the b"
-            },
-            {
-              "file_id": "assistant-LRtk4tWYN3V4Yj3G8GeaE2",
-              "filename": "068a2e83-8d60-5a20-902a-252f2a473c95.md",
-              "score": 0.0308,
-              "text": "---\ncourse_template_id: 068a2e83-8d60-5a20-902a-252f2a473c95\nname: Test Automation with pytest\npath: Quality Engineering Path\nskills: Test Automation\nduration: 12 hours\n---\n\n# Test Automation with pytest\n\n## Why take it\n\nTest Automation with pytest is an internal Contoso course for engineers who alr"
-            },
-            {
-              "file_id": "assistant-L2xwxGXKfXD7Ve6W63N8Lr",
-              "filename": "63b39e29-784a-59bd-b592-0ff60e70f3f0.md",
-              "score": 0.0308,
-              "text": "---\ncourse_template_id: 63b39e29-784a-59bd-b592-0ff60e70f3f0\nname: Docker Essentials\npath: DevOps Reliability Path\nskills: Docker\nduration: 8 hours\n---\n\n# Docker Essentials\n\n## Why take it\n\nDocker Essentials is an internal Contoso course for engineers who already know the basics and want to work wit"
-            },
-            {
-              "file_id": "assistant-U9U7rbzyzdXzmn19wSCtY4",
-              "filename": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e.md",
-              "score": 0.0301,
-              "text": "---\ncourse_template_id: 05af5f52-c22a-5d15-80ea-4a9ed2476b5e\nname: Distributed Systems Fundamentals\npath: Backend Architecture Path\nskills: Distributed Systems\nduration: 12 hours\n---\n\n# Distributed Systems Fundamentals\n\n## Why take it\n\nDistributed Systems Fundamentals is an internal Contoso course f"
-            },
-            {
-              "file_id": "assistant-Fjc49dbzhFh9qzJtkjaKKr",
-              "filename": "2b8e5d1d-d785-5825-8e7d-687de3a95df6.md",
-              "score": 0.0299,
-              "text": "---\ncourse_template_id: 2b8e5d1d-d785-5825-8e7d-687de3a95df6\nname: REST API Design\npath: Backend Architecture Path\nskills: API Design\nduration: 10 hours\n---\n\n# REST API Design\n\n## Why take it\n\nREST API Design is an internal Contoso course for experienced engineers who are preparing for a senior role"
-            },
-            {
-              "file_id": "assistant-MoaRhNNasdXak5f1KeFqcn",
-              "filename": "8c61c04d-5f43-507e-a3a5-c325324413f0.md",
-              "score": 0.0296,
-              "text": "---\ncourse_template_id: 8c61c04d-5f43-507e-a3a5-c325324413f0\nname: System Design Basics\npath: Backend Architecture Path\nskills: System Design\nduration: 14 hours\n---\n\n# System Design Basics\n\n## Why take it\n\nSystem Design Basics is an internal Contoso course for engineers who already know the basics a"
-            },
-            {
-              "file_id": "assistant-9ZL4mA4HvRSUXL44bpEULK",
-              "filename": "c571fbe4-aeb3-5926-891f-30de3d27831e.md",
-              "score": 0.0289,
-              "text": "---\ncourse_template_id: c571fbe4-aeb3-5926-891f-30de3d27831e\nname: Incident Response Playbook\npath: none\nskills: Incident Response\nduration: 8 hours\n---\n\n# Incident Response Playbook\n\n## Why take it\n\nIncident Response Playbook is an internal Contoso course for engineers who already know the basics a"
-            },
-            {
-              "file_id": "assistant-Bn1EpkryuabJ5NryQiLfV2",
-              "filename": "1a8ac1fc-276e-5788-9668-380b7ef74b32.md",
-              "score": 0.0287,
-              "text": "---\ncourse_template_id: 1a8ac1fc-276e-5788-9668-380b7ef74b32\nname: Spark Fundamentals\npath: Data Engineering Path\nskills: Apache Spark\nduration: 16 hours\n---\n\n# Spark Fundamentals\n\n## Why take it\n\nSpark Fundamentals is an internal Contoso course for engineers who already know the basics and want to "
-            },
-            {
-              "file_id": "assistant-CvfGnhxagB6drFbx8oaEHN",
-              "filename": "69c82000-2dd7-508e-9f1b-ddc264c154d9.md",
-              "score": 0.0284,
-              "text": "---\ncourse_template_id: 69c82000-2dd7-508e-9f1b-ddc264c154d9\nname: Terraform Infrastructure as Code\npath: none\nskills: Terraform\nduration: 14 hours\n---\n\n# Terraform Infrastructure as Code\n\n## Why take it\n\nTerraform Infrastructure as Code is an internal Contoso course for engineers who already know t"
-            },
-            {
-              "file_id": "assistant-H27FQk8x6MKPFQMjEEQ41n",
-              "filename": "c3fc9b3b-13ea-579b-ac60-357d8f743690.md",
-              "score": 0.0284,
-              "text": "---\ncourse_template_id: c3fc9b3b-13ea-579b-ac60-357d8f743690\nname: Test Design Techniques\npath: Quality Engineering Path\nskills: Test Design\nduration: 8 hours\n---\n\n# Test Design Techniques\n\n## Why take it\n\nTest Design Techniques is an internal Contoso course for experienced engineers who are prepari"
-            },
-            {
-              "file_id": "assistant-MfGue1sBSA4kqQgPzWQuLz",
-              "filename": "a8431dda-0853-514e-a727-af0fd40aac46.md",
-              "score": 0.0282,
-              "text": "---\ncourse_template_id: a8431dda-0853-514e-a727-af0fd40aac46\nname: SQL for Analytics\npath: Data Engineering Path\nskills: SQL\nduration: 12 hours\n---\n\n# SQL for Analytics\n\n## Why take it\n\nSQL for Analytics is an internal Contoso course for engineers who already know the basics and want to work without"
-            },
-            {
-              "file_id": "assistant-MPgC1LoWZQ4xEZNna4R55F",
-              "filename": "4fd0dd95-d966-5f05-8840-11f2d8c9122c.md",
-              "score": 0.028,
-              "text": "---\ncourse_template_id: 4fd0dd95-d966-5f05-8840-11f2d8c9122c\nname: Code Review Practices\npath: none\nskills: Code Review\nduration: 6 hours\n---\n\n# Code Review Practices\n\n## Why take it\n\nCode Review Practices is an internal Contoso course for engineers who already know the basics and want to work witho"
-            },
-            {
-              "file_id": "assistant-6sb5tXrNzhfg9s96h9o6mr",
-              "filename": "a6a1f98c-0079-5c1f-944f-870da14abb0f.md",
-              "score": 0.028,
-              "text": "---\ncourse_template_id: a6a1f98c-0079-5c1f-944f-870da14abb0f\nname: Python Advanced\npath: none\nskills: Python\nduration: 16 hours\n---\n\n# Python Advanced\n\n## Why take it\n\nPython Advanced is an internal Contoso course for experienced engineers who are preparing for a senior role or a lead role on their "
-            }
-          ]
-        }
-      ],
-      "citations": [
-        {
-          "file_id": "assistant-VKvQnQAj1YVj2yddun6fLx",
-          "filename": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md",
-          "quote": null
-        },
-        {
-          "file_id": "assistant-8uVMxH54L7tSsrzw9Picu2",
-          "filename": "2efd694f-4631-59f5-aa67-0b61f010ab62.md",
-          "quote": null
-        },
-        {
-          "file_id": "assistant-HkvK9G4b3RhGLjeigC2k9V",
-          "filename": "860611c8-14ea-58b4-b51d-fa534bfc20e7.md",
-          "quote": null
-        },
-        {
-          "file_id": "assistant-RvaNNpmm3JCn83RFyYHBzo",
-          "filename": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1.md",
-          "quote": "---\ncourse_template_id: bde4e47e-1926-5429-9fe3-6fd889ff3ea1\nname: CI/CD Pipelines\npath: DevOps Reliability Path\nskills: CI/CD\nduration: 10 hours\n---\n\n# CI/CD Pipelines\n\n## Why take it\n\nCI/CD Pipeline"
-        },
-        {
-          "file_id": "assistant-DXd8TcyT9mi9fVjzjBYu7D",
-          "filename": "7824344c-be5d-546b-930c-c1f98a0eca5b.md",
-          "quote": "---\ncourse_template_id: 7824344c-be5d-546b-930c-c1f98a0eca5b\nname: Performance Testing with k6\npath: Quality Engineering Path\nskills: Performance Testing\nduration: 8 hours\n---\n\n# Performance Testing w"
-        },
-        {
-          "file_id": "assistant-JBTsvjbAK5FmJ2WCQmkgi1",
-          "filename": "3c35521e-6e7c-57a7-8457-a6617ed341cf.md",
-          "quote": "---\ncourse_template_id: 3c35521e-6e7c-57a7-8457-a6617ed341cf\nname: Secrets Management\npath: Cloud Security Path\nskills: Secrets Management\nduration: 6 hours\n---\n\n# Secrets Management\n\n## Why take it\n\n"
-        },
-        {
-          "file_id": "assistant-HQMcs3UYWjvv58MCEsQsG6",
-          "filename": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243.md",
-          "quote": "---\ncourse_template_id: 6dc12dbd-69f6-50c4-a55b-8dd471eb3243\nname: Azure Cloud Fundamentals\npath: none\nskills: Azure Cloud\nduration: 10 hours\n---\n\n# Azure Cloud Fundamentals\n\n## Why take it\n\nAzure Clo"
-        },
-        {
-          "file_id": "assistant-EFPB3UherGpDMHPEStmWYK",
-          "filename": "a2980f9a-c9da-59a5-bcae-ee34563c27ff.md",
-          "quote": "---\ncourse_template_id: a2980f9a-c9da-59a5-bcae-ee34563c27ff\nname: Threat Modeling Workshop\npath: Cloud Security Path\nskills: Threat Modeling\nduration: 8 hours\n---\n\n# Threat Modeling Workshop\n\n## Why "
-        },
-        {
-          "file_id": "assistant-LRtk4tWYN3V4Yj3G8GeaE2",
-          "filename": "068a2e83-8d60-5a20-902a-252f2a473c95.md",
-          "quote": "---\ncourse_template_id: 068a2e83-8d60-5a20-902a-252f2a473c95\nname: Test Automation with pytest\npath: Quality Engineering Path\nskills: Test Automation\nduration: 12 hours\n---\n\n# Test Automation with pyt"
-        },
-        {
-          "file_id": "assistant-L2xwxGXKfXD7Ve6W63N8Lr",
-          "filename": "63b39e29-784a-59bd-b592-0ff60e70f3f0.md",
-          "quote": "---\ncourse_template_id: 63b39e29-784a-59bd-b592-0ff60e70f3f0\nname: Docker Essentials\npath: DevOps Reliability Path\nskills: Docker\nduration: 8 hours\n---\n\n# Docker Essentials\n\n## Why take it\n\nDocker Ess"
-        },
-        {
-          "file_id": "assistant-U9U7rbzyzdXzmn19wSCtY4",
-          "filename": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e.md",
-          "quote": "---\ncourse_template_id: 05af5f52-c22a-5d15-80ea-4a9ed2476b5e\nname: Distributed Systems Fundamentals\npath: Backend Architecture Path\nskills: Distributed Systems\nduration: 12 hours\n---\n\n# Distributed Sy"
-        },
-        {
-          "file_id": "assistant-Fjc49dbzhFh9qzJtkjaKKr",
-          "filename": "2b8e5d1d-d785-5825-8e7d-687de3a95df6.md",
-          "quote": "---\ncourse_template_id: 2b8e5d1d-d785-5825-8e7d-687de3a95df6\nname: REST API Design\npath: Backend Architecture Path\nskills: API Design\nduration: 10 hours\n---\n\n# REST API Design\n\n## Why take it\n\nREST AP"
-        },
-        {
-          "file_id": "assistant-MoaRhNNasdXak5f1KeFqcn",
-          "filename": "8c61c04d-5f43-507e-a3a5-c325324413f0.md",
-          "quote": "---\ncourse_template_id: 8c61c04d-5f43-507e-a3a5-c325324413f0\nname: System Design Basics\npath: Backend Architecture Path\nskills: System Design\nduration: 14 hours\n---\n\n# System Design Basics\n\n## Why tak"
-        },
-        {
-          "file_id": "assistant-9ZL4mA4HvRSUXL44bpEULK",
-          "filename": "c571fbe4-aeb3-5926-891f-30de3d27831e.md",
-          "quote": "---\ncourse_template_id: c571fbe4-aeb3-5926-891f-30de3d27831e\nname: Incident Response Playbook\npath: none\nskills: Incident Response\nduration: 8 hours\n---\n\n# Incident Response Playbook\n\n## Why take it\n\n"
-        },
-        {
-          "file_id": "assistant-Bn1EpkryuabJ5NryQiLfV2",
-          "filename": "1a8ac1fc-276e-5788-9668-380b7ef74b32.md",
-          "quote": "---\ncourse_template_id: 1a8ac1fc-276e-5788-9668-380b7ef74b32\nname: Spark Fundamentals\npath: Data Engineering Path\nskills: Apache Spark\nduration: 16 hours\n---\n\n# Spark Fundamentals\n\n## Why take it\n\nSpa"
-        },
-        {
-          "file_id": "assistant-CvfGnhxagB6drFbx8oaEHN",
-          "filename": "69c82000-2dd7-508e-9f1b-ddc264c154d9.md",
-          "quote": "---\ncourse_template_id: 69c82000-2dd7-508e-9f1b-ddc264c154d9\nname: Terraform Infrastructure as Code\npath: none\nskills: Terraform\nduration: 14 hours\n---\n\n# Terraform Infrastructure as Code\n\n## Why take"
-        },
-        {
-          "file_id": "assistant-H27FQk8x6MKPFQMjEEQ41n",
-          "filename": "c3fc9b3b-13ea-579b-ac60-357d8f743690.md",
-          "quote": "---\ncourse_template_id: c3fc9b3b-13ea-579b-ac60-357d8f743690\nname: Test Design Techniques\npath: Quality Engineering Path\nskills: Test Design\nduration: 8 hours\n---\n\n# Test Design Techniques\n\n## Why tak"
-        },
-        {
-          "file_id": "assistant-MfGue1sBSA4kqQgPzWQuLz",
-          "filename": "a8431dda-0853-514e-a727-af0fd40aac46.md",
-          "quote": "---\ncourse_template_id: a8431dda-0853-514e-a727-af0fd40aac46\nname: SQL for Analytics\npath: Data Engineering Path\nskills: SQL\nduration: 12 hours\n---\n\n# SQL for Analytics\n\n## Why take it\n\nSQL for Analyt"
-        },
-        {
-          "file_id": "assistant-MPgC1LoWZQ4xEZNna4R55F",
-          "filename": "4fd0dd95-d966-5f05-8840-11f2d8c9122c.md",
-          "quote": "---\ncourse_template_id: 4fd0dd95-d966-5f05-8840-11f2d8c9122c\nname: Code Review Practices\npath: none\nskills: Code Review\nduration: 6 hours\n---\n\n# Code Review Practices\n\n## Why take it\n\nCode Review Prac"
-        },
-        {
-          "file_id": "assistant-6sb5tXrNzhfg9s96h9o6mr",
-          "filename": "a6a1f98c-0079-5c1f-944f-870da14abb0f.md",
-          "quote": "---\ncourse_template_id: a6a1f98c-0079-5c1f-944f-870da14abb0f\nname: Python Advanced\npath: none\nskills: Python\nduration: 16 hours\n---\n\n# Python Advanced\n\n## Why take it\n\nPython Advanced is an internal C"
-        }
-      ],
-      "latency_ms": 9781,
-      "tokens": 14887,
-      "json_retry": false
-    },
-    "mentor-matcher": {
-      "agent": "mentor-matcher",
-      "text": "```json\n{\n  \"matches\": [\n    {\n      \"mentor_id\": \"aa419f53-5183-503e-9314-f107f4921896\",\n      \"name\": \"Kenji Sato\",\n      \"skills\": [\"cloud-security\", \"kubernetes\", \"observability\"],\n      \"reason\": \"Higher level in all gap skills, capacity available, different time zone.\"\n    },\n    {\n      \"mentor_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\",\n      \"name\": \"Elena Rossi\",\n      \"skills\": [\"observability\"],\n      \"reason\": \"Required level met, capacity available, different time zone.\"\n    }\n  ]\n}\n```",
-      "data": {
-        "matches": [
-          {
-            "mentor_id": "aa419f53-5183-503e-9314-f107f4921896",
-            "name": "Kenji Sato",
-            "skills": [
-              "cloud-security",
-              "kubernetes",
-              "observability"
-            ],
-            "reason": "Higher level in all gap skills, capacity available, different time zone."
-          },
-          {
-            "mentor_id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
-            "name": "Elena Rossi",
-            "skills": [
-              "observability"
-            ],
-            "reason": "Required level met, capacity available, different time zone."
-          }
-        ]
-      },
-      "tool_calls": [
-        {
-          "name": "find_mentors",
-          "arguments": {
-            "employee": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
-            "skill_ids": [
-              "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed"
-            ]
-          },
-          "output": "{\"mentors\": [{\"contact_id\": \"aa419f53-5183-503e-9314-f107f4921896\", \"slug\": \"kenji-sato\", \"name\": \"Kenji Sato\", \"jobtitle\": \"DevOps Team Lead\", \"skill_id\": \"2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed\", \"skill_slug\": \"cloud-security\", \"skill\": \"Cloud Security\", \"level\": 3, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Asia/Tokyo\", \"same_timezone\": false}]}"
-        },
-        {
-          "name": "find_mentors",
-          "arguments": {
-            "employee": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
-            "skill_ids": [
-              "f0c700f9-7b9d-5720-9beb-bfcf21cb8589"
-            ]
-          },
-          "output": "{\"mentors\": [{\"contact_id\": \"aa419f53-5183-503e-9314-f107f4921896\", \"slug\": \"kenji-sato\", \"name\": \"Kenji Sato\", \"jobtitle\": \"DevOps Team Lead\", \"skill_id\": \"f0c700f9-7b9d-5720-9beb-bfcf21cb8589\", \"skill_slug\": \"kubernetes\", \"skill\": \"Kubernetes\", \"level\": 5, \"required_level\": 4, \"capacity\": 1, \"timezone\": \"Asia/Tokyo\", \"same_timezone\": false}]}"
-        },
-        {
-          "name": "find_mentors",
-          "arguments": {
-            "employee": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
-            "skill_ids": [
-              "e6e0932d-f76e-5d83-a674-76a4cba55842"
-            ]
-          },
-          "output": "{\"mentors\": [{\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\", \"skill_slug\": \"observability\", \"skill\": \"Observability\", \"level\": 3, \"required_level\": 3, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"aa419f53-5183-503e-9314-f107f4921896\", \"slug\": \"kenji-sato\", \"name\": \"Kenji Sato\", \"jobtitle\": \"DevOps Team Lead\", \"skill_id\": \"e6e0932d-f76e-5d83-a674-76a4cba55842\", \"skill_slug\": \"observability\", \"skill\": \"Observability\", \"level\": 3, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Asia/Tokyo\", \"same_timezone\": false}]}"
-        }
-      ],
-      "citations": [],
-      "latency_ms": 5485,
-      "tokens": 2722,
-      "json_retry": false
-    },
     "certification-guardian": {
       "agent": "certification-guardian",
-      "text": "```json\n{\n  \"certifications\": [\n    {\n      \"cert_id\": \"afc59283-c447-5ca9-b53f-672e17ee1bb3\",\n      \"name\": \"Cloud Security Associate\",\n      \"status\": \"expiring\",\n      \"expires_on\": \"2026-12-28\",\n      \"action\": \"Renew before 2026-12-28\"\n    },\n    {\n      \"cert_id\": \"17a74fdc-437c-533a-bad0-12e9f807df14\",\n      \"name\": \"Kubernetes Operator\",\n      \"status\": \"expired\",\n      \"expires_on\": \"2026-10-15\",\n      \"action\": \"Re-take the exam\"\n    }\n  ]\n}\n```",
+      "text": "```json\n{\n  \"certifications\": [\n    {\n      \"cert_id\": \"afc59283-c447-5ca9-b53f-672e17ee1bb3\",\n      \"name\": \"Cloud Security Associate\",\n      \"status\": \"expiring\",\n      \"expires_on\": \"2026-12-28\",\n      \"action\": \"Renew before 2026-12-28\"\n    },\n    {\n      \"cert_id\": \"418240ce-b32c-5216-995a-0ef017508fc3\",\n      \"name\": \"Kubernetes Operator\",\n      \"status\": \"expired\",\n      \"expires_on\": \"2026-10-15\",\n      \"action\": \"Re-take the exam\"\n    }\n  ]\n}\n```",
       "data": {
         "certifications": [
           {
@@ -424,7 +15,7 @@
             "action": "Renew before 2026-12-28"
           },
           {
-            "cert_id": "17a74fdc-437c-533a-bad0-12e9f807df14",
+            "cert_id": "418240ce-b32c-5216-995a-0ef017508fc3",
             "name": "Kubernetes Operator",
             "status": "expired",
             "expires_on": "2026-10-15",
@@ -449,13 +40,279 @@
         }
       ],
       "citations": [],
-      "latency_ms": 5357,
-      "tokens": 2801,
+      "latency_ms": 8089,
+      "tokens": 2132,
+      "json_retry": false
+    },
+    "learning-curator": {
+      "agent": "learning-curator",
+      "text": "```json\n{\n  \"items\": [\n    {\n      \"gap_skill\": \"cloud-security-associate\",\n      \"source\": \"internal\",\n      \"item_id\": \"aab5b457-07cc-5c3c-b6fa-1bd1e1976235\",\n      \"title\": \"Cloud Security Basics\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 10,\n      \"source_file\": \"aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md\",\n      \"citation\": \"Cloud Security Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Cloud Security and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"kubernetes-operator\",\n      \"source\": \"internal\",\n      \"item_id\": \"860611c8-14ea-58b4-b51d-fa534bfc20e7\",\n      \"title\": \"Kubernetes Administration\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 20,\n      \"source_file\": \"860611c8-14ea-58b4-b51d-fa534bfc20e7.md\",\n      \"citation\": \"Kubernetes Administration is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Kubernetes and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    }\n  ]\n}\n```\nThese two internal courses directly prepare for the \"Cloud Security Associate\" and \"Kubernetes Operator\" certificates respectively. They cover the necessary skills and are designed for engineers aiming for working proficiency, fitting well with the renewal needs of the employee. Both courses have detailed modules and outcomes aligned with the certificate topics.",
+      "data": {
+        "items": [
+          {
+            "gap_skill": "cloud-security-associate",
+            "source": "internal",
+            "item_id": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235",
+            "title": "Cloud Security Basics",
+            "provider": "Contoso",
+            "duration_hours": 10,
+            "source_file": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md",
+            "citation": "Cloud Security Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Cloud Security and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+          },
+          {
+            "gap_skill": "kubernetes-operator",
+            "source": "internal",
+            "item_id": "860611c8-14ea-58b4-b51d-fa534bfc20e7",
+            "title": "Kubernetes Administration",
+            "provider": "Contoso",
+            "duration_hours": 20,
+            "source_file": "860611c8-14ea-58b4-b51d-fa534bfc20e7.md",
+            "citation": "Kubernetes Administration is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Kubernetes and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+          }
+        ]
+      },
+      "tool_calls": [
+        {
+          "name": "file_search",
+          "arguments": {
+            "queries": [
+              "Cloud Security Associate",
+              "Kubernetes Operator"
+            ]
+          },
+          "output": [
+            {
+              "file_id": "assistant-VKvQnQAj1YVj2yddun6fLx",
+              "filename": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md",
+              "score": 0.0333,
+              "text": "---\ncourse_template_id: aab5b457-07cc-5c3c-b6fa-1bd1e1976235\nname: Cloud Security Basics\npath: Cloud Security Path\nskills: Cloud Security\nduration: 10 hours\n---\n\n# Cloud Security Basics\n\n## Why take it\n\nCloud Security Basics is an internal Contoso course for engineers who already know the basics and"
+            },
+            {
+              "file_id": "assistant-HkvK9G4b3RhGLjeigC2k9V",
+              "filename": "860611c8-14ea-58b4-b51d-fa534bfc20e7.md",
+              "score": 0.0333,
+              "text": "---\ncourse_template_id: 860611c8-14ea-58b4-b51d-fa534bfc20e7\nname: Kubernetes Administration\npath: DevOps Reliability Path\nskills: Kubernetes\nduration: 20 hours\n---\n\n# Kubernetes Administration\n\n## Why take it\n\nKubernetes Administration is an internal Contoso course for engineers who already know th"
+            },
+            {
+              "file_id": "assistant-JBTsvjbAK5FmJ2WCQmkgi1",
+              "filename": "3c35521e-6e7c-57a7-8457-a6617ed341cf.md",
+              "score": 0.0325,
+              "text": "---\ncourse_template_id: 3c35521e-6e7c-57a7-8457-a6617ed341cf\nname: Secrets Management\npath: Cloud Security Path\nskills: Secrets Management\nduration: 6 hours\n---\n\n# Secrets Management\n\n## Why take it\n\nSecrets Management is an internal Contoso course for engineers who already know the basics and want "
+            },
+            {
+              "file_id": "assistant-HQMcs3UYWjvv58MCEsQsG6",
+              "filename": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243.md",
+              "score": 0.032,
+              "text": "---\ncourse_template_id: 6dc12dbd-69f6-50c4-a55b-8dd471eb3243\nname: Azure Cloud Fundamentals\npath: none\nskills: Azure Cloud\nduration: 10 hours\n---\n\n# Azure Cloud Fundamentals\n\n## Why take it\n\nAzure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to "
+            },
+            {
+              "file_id": "assistant-RvaNNpmm3JCn83RFyYHBzo",
+              "filename": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1.md",
+              "score": 0.031,
+              "text": "---\ncourse_template_id: bde4e47e-1926-5429-9fe3-6fd889ff3ea1\nname: CI/CD Pipelines\npath: DevOps Reliability Path\nskills: CI/CD\nduration: 10 hours\n---\n\n# CI/CD Pipelines\n\n## Why take it\n\nCI/CD Pipelines is an internal Contoso course for engineers who already know the basics and want to work without c"
+            },
+            {
+              "file_id": "assistant-EFPB3UherGpDMHPEStmWYK",
+              "filename": "a2980f9a-c9da-59a5-bcae-ee34563c27ff.md",
+              "score": 0.0307,
+              "text": "---\ncourse_template_id: a2980f9a-c9da-59a5-bcae-ee34563c27ff\nname: Threat Modeling Workshop\npath: Cloud Security Path\nskills: Threat Modeling\nduration: 8 hours\n---\n\n# Threat Modeling Workshop\n\n## Why take it\n\nThreat Modeling Workshop is an internal Contoso course for engineers who already know the b"
+            },
+            {
+              "file_id": "assistant-Fjc49dbzhFh9qzJtkjaKKr",
+              "filename": "2b8e5d1d-d785-5825-8e7d-687de3a95df6.md",
+              "score": 0.0289,
+              "text": "---\ncourse_template_id: 2b8e5d1d-d785-5825-8e7d-687de3a95df6\nname: REST API Design\npath: Backend Architecture Path\nskills: API Design\nduration: 10 hours\n---\n\n# REST API Design\n\n## Why take it\n\nREST API Design is an internal Contoso course for experienced engineers who are preparing for a senior role"
+            },
+            {
+              "file_id": "assistant-L2xwxGXKfXD7Ve6W63N8Lr",
+              "filename": "63b39e29-784a-59bd-b592-0ff60e70f3f0.md",
+              "score": 0.0164,
+              "text": "---\ncourse_template_id: 63b39e29-784a-59bd-b592-0ff60e70f3f0\nname: Docker Essentials\npath: DevOps Reliability Path\nskills: Docker\nduration: 8 hours\n---\n\n# Docker Essentials\n\n## Why take it\n\nDocker Essentials is an internal Contoso course for engineers who already know the basics and want to work wit"
+            },
+            {
+              "file_id": "assistant-CvfGnhxagB6drFbx8oaEHN",
+              "filename": "69c82000-2dd7-508e-9f1b-ddc264c154d9.md",
+              "score": 0.0156,
+              "text": "---\ncourse_template_id: 69c82000-2dd7-508e-9f1b-ddc264c154d9\nname: Terraform Infrastructure as Code\npath: none\nskills: Terraform\nduration: 14 hours\n---\n\n# Terraform Infrastructure as Code\n\n## Why take it\n\nTerraform Infrastructure as Code is an internal Contoso course for engineers who already know t"
+            },
+            {
+              "file_id": "assistant-MoaRhNNasdXak5f1KeFqcn",
+              "filename": "8c61c04d-5f43-507e-a3a5-c325324413f0.md",
+              "score": 0.0154,
+              "text": "---\ncourse_template_id: 8c61c04d-5f43-507e-a3a5-c325324413f0\nname: System Design Basics\npath: Backend Architecture Path\nskills: System Design\nduration: 14 hours\n---\n\n# System Design Basics\n\n## Why take it\n\nSystem Design Basics is an internal Contoso course for engineers who already know the basics a"
+            },
+            {
+              "file_id": "assistant-U9U7rbzyzdXzmn19wSCtY4",
+              "filename": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e.md",
+              "score": 0.0152,
+              "text": "---\ncourse_template_id: 05af5f52-c22a-5d15-80ea-4a9ed2476b5e\nname: Distributed Systems Fundamentals\npath: Backend Architecture Path\nskills: Distributed Systems\nduration: 12 hours\n---\n\n# Distributed Systems Fundamentals\n\n## Why take it\n\nDistributed Systems Fundamentals is an internal Contoso course f"
+            },
+            {
+              "file_id": "assistant-8uVMxH54L7tSsrzw9Picu2",
+              "filename": "2efd694f-4631-59f5-aa67-0b61f010ab62.md",
+              "score": 0.0149,
+              "text": "---\ncourse_template_id: 2efd694f-4631-59f5-aa67-0b61f010ab62\nname: Observability with OpenTelemetry\npath: DevOps Reliability Path\nskills: Observability\nduration: 10 hours\n---\n\n# Observability with OpenTelemetry\n\n## Why take it\n\nObservability with OpenTelemetry is an internal Contoso course for engin"
+            },
+            {
+              "file_id": "assistant-9ZL4mA4HvRSUXL44bpEULK",
+              "filename": "c571fbe4-aeb3-5926-891f-30de3d27831e.md",
+              "score": 0.0147,
+              "text": "---\ncourse_template_id: c571fbe4-aeb3-5926-891f-30de3d27831e\nname: Incident Response Playbook\npath: none\nskills: Incident Response\nduration: 8 hours\n---\n\n# Incident Response Playbook\n\n## Why take it\n\nIncident Response Playbook is an internal Contoso course for engineers who already know the basics a"
+            },
+            {
+              "file_id": "assistant-DXd8TcyT9mi9fVjzjBYu7D",
+              "filename": "7824344c-be5d-546b-930c-c1f98a0eca5b.md",
+              "score": 0.0147,
+              "text": "---\ncourse_template_id: 7824344c-be5d-546b-930c-c1f98a0eca5b\nname: Performance Testing with k6\npath: Quality Engineering Path\nskills: Performance Testing\nduration: 8 hours\n---\n\n# Performance Testing with k6\n\n## Why take it\n\nPerformance Testing with k6 is an internal Contoso course for engineers who "
+            },
+            {
+              "file_id": "assistant-Uv9KnUViQLkogQFZgMEmow",
+              "filename": "5f8510c3-7d73-547f-8399-ed3415ca74c7.md",
+              "score": 0.0141,
+              "text": "---\ncourse_template_id: 5f8510c3-7d73-547f-8399-ed3415ca74c7\nname: Mentoring Skills\npath: none\nskills: Mentoring\nduration: 8 hours\n---\n\n# Mentoring Skills\n\n## Why take it\n\nMentoring Skills is an internal Contoso course for engineers who already know the basics and want to work without close supervis"
+            },
+            {
+              "file_id": "assistant-9PeSBCeWirtWS5tdmWtt3h",
+              "filename": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5.md",
+              "score": 0.0137,
+              "text": "---\ncourse_template_id: 81acf913-4ecf-5199-ae0d-6c6d210cb3c5\nname: Data Quality Testing\npath: none\nskills: Data Quality\nduration: 8 hours\n---\n\n# Data Quality Testing\n\n## Why take it\n\nData Quality Testing is an internal Contoso course for engineers who already know the basics and want to work without"
+            },
+            {
+              "file_id": "assistant-6sb5tXrNzhfg9s96h9o6mr",
+              "filename": "a6a1f98c-0079-5c1f-944f-870da14abb0f.md",
+              "score": 0.0137,
+              "text": "---\ncourse_template_id: a6a1f98c-0079-5c1f-944f-870da14abb0f\nname: Python Advanced\npath: none\nskills: Python\nduration: 16 hours\n---\n\n# Python Advanced\n\n## Why take it\n\nPython Advanced is an internal Contoso course for experienced engineers who are preparing for a senior role or a lead role on their "
+            },
+            {
+              "file_id": "assistant-MPgC1LoWZQ4xEZNna4R55F",
+              "filename": "4fd0dd95-d966-5f05-8840-11f2d8c9122c.md",
+              "score": 0.0135,
+              "text": "---\ncourse_template_id: 4fd0dd95-d966-5f05-8840-11f2d8c9122c\nname: Code Review Practices\npath: none\nskills: Code Review\nduration: 6 hours\n---\n\n# Code Review Practices\n\n## Why take it\n\nCode Review Practices is an internal Contoso course for engineers who already know the basics and want to work witho"
+            },
+            {
+              "file_id": "assistant-NgHSwS6ccXTyNmcBaiSN3C",
+              "filename": "a6f06d58-cbdb-5eea-b198-5fd78629c82e.md",
+              "score": 0.0133,
+              "text": "---\ncourse_template_id: a6f06d58-cbdb-5eea-b198-5fd78629c82e\nname: Data Modeling Essentials\npath: Data Engineering Path\nskills: Data Modeling\nduration: 14 hours\n---\n\n# Data Modeling Essentials\n\n## Why take it\n\nData Modeling Essentials is an internal Contoso course for engineers who already know the "
+            },
+            {
+              "file_id": "assistant-3fJUN475uZGNk5E6bPRZgB",
+              "filename": "a6b01618-12c9-54e7-96be-54c29f5a282c.md",
+              "score": 0.0132,
+              "text": "---\ncourse_template_id: a6b01618-12c9-54e7-96be-54c29f5a282c\nname: Advanced SQL Performance\npath: Data Engineering Path\nskills: SQL\nduration: 12 hours\n---\n\n# Advanced SQL Performance\n\n## Why take it\n\nAdvanced SQL Performance is an internal Contoso course for experienced engineers who are preparing f"
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "file_id": "assistant-VKvQnQAj1YVj2yddun6fLx",
+          "filename": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md",
+          "quote": null
+        },
+        {
+          "file_id": "assistant-HkvK9G4b3RhGLjeigC2k9V",
+          "filename": "860611c8-14ea-58b4-b51d-fa534bfc20e7.md",
+          "quote": null
+        },
+        {
+          "file_id": "assistant-JBTsvjbAK5FmJ2WCQmkgi1",
+          "filename": "3c35521e-6e7c-57a7-8457-a6617ed341cf.md",
+          "quote": "---\ncourse_template_id: 3c35521e-6e7c-57a7-8457-a6617ed341cf\nname: Secrets Management\npath: Cloud Security Path\nskills: Secrets Management\nduration: 6 hours\n---\n\n# Secrets Management\n\n## Why take it\n\n"
+        },
+        {
+          "file_id": "assistant-HQMcs3UYWjvv58MCEsQsG6",
+          "filename": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243.md",
+          "quote": "---\ncourse_template_id: 6dc12dbd-69f6-50c4-a55b-8dd471eb3243\nname: Azure Cloud Fundamentals\npath: none\nskills: Azure Cloud\nduration: 10 hours\n---\n\n# Azure Cloud Fundamentals\n\n## Why take it\n\nAzure Clo"
+        },
+        {
+          "file_id": "assistant-RvaNNpmm3JCn83RFyYHBzo",
+          "filename": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1.md",
+          "quote": "---\ncourse_template_id: bde4e47e-1926-5429-9fe3-6fd889ff3ea1\nname: CI/CD Pipelines\npath: DevOps Reliability Path\nskills: CI/CD\nduration: 10 hours\n---\n\n# CI/CD Pipelines\n\n## Why take it\n\nCI/CD Pipeline"
+        },
+        {
+          "file_id": "assistant-EFPB3UherGpDMHPEStmWYK",
+          "filename": "a2980f9a-c9da-59a5-bcae-ee34563c27ff.md",
+          "quote": "---\ncourse_template_id: a2980f9a-c9da-59a5-bcae-ee34563c27ff\nname: Threat Modeling Workshop\npath: Cloud Security Path\nskills: Threat Modeling\nduration: 8 hours\n---\n\n# Threat Modeling Workshop\n\n## Why "
+        },
+        {
+          "file_id": "assistant-Fjc49dbzhFh9qzJtkjaKKr",
+          "filename": "2b8e5d1d-d785-5825-8e7d-687de3a95df6.md",
+          "quote": "---\ncourse_template_id: 2b8e5d1d-d785-5825-8e7d-687de3a95df6\nname: REST API Design\npath: Backend Architecture Path\nskills: API Design\nduration: 10 hours\n---\n\n# REST API Design\n\n## Why take it\n\nREST AP"
+        },
+        {
+          "file_id": "assistant-L2xwxGXKfXD7Ve6W63N8Lr",
+          "filename": "63b39e29-784a-59bd-b592-0ff60e70f3f0.md",
+          "quote": "---\ncourse_template_id: 63b39e29-784a-59bd-b592-0ff60e70f3f0\nname: Docker Essentials\npath: DevOps Reliability Path\nskills: Docker\nduration: 8 hours\n---\n\n# Docker Essentials\n\n## Why take it\n\nDocker Ess"
+        },
+        {
+          "file_id": "assistant-CvfGnhxagB6drFbx8oaEHN",
+          "filename": "69c82000-2dd7-508e-9f1b-ddc264c154d9.md",
+          "quote": "---\ncourse_template_id: 69c82000-2dd7-508e-9f1b-ddc264c154d9\nname: Terraform Infrastructure as Code\npath: none\nskills: Terraform\nduration: 14 hours\n---\n\n# Terraform Infrastructure as Code\n\n## Why take"
+        },
+        {
+          "file_id": "assistant-MoaRhNNasdXak5f1KeFqcn",
+          "filename": "8c61c04d-5f43-507e-a3a5-c325324413f0.md",
+          "quote": "---\ncourse_template_id: 8c61c04d-5f43-507e-a3a5-c325324413f0\nname: System Design Basics\npath: Backend Architecture Path\nskills: System Design\nduration: 14 hours\n---\n\n# System Design Basics\n\n## Why tak"
+        },
+        {
+          "file_id": "assistant-U9U7rbzyzdXzmn19wSCtY4",
+          "filename": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e.md",
+          "quote": "---\ncourse_template_id: 05af5f52-c22a-5d15-80ea-4a9ed2476b5e\nname: Distributed Systems Fundamentals\npath: Backend Architecture Path\nskills: Distributed Systems\nduration: 12 hours\n---\n\n# Distributed Sy"
+        },
+        {
+          "file_id": "assistant-8uVMxH54L7tSsrzw9Picu2",
+          "filename": "2efd694f-4631-59f5-aa67-0b61f010ab62.md",
+          "quote": "---\ncourse_template_id: 2efd694f-4631-59f5-aa67-0b61f010ab62\nname: Observability with OpenTelemetry\npath: DevOps Reliability Path\nskills: Observability\nduration: 10 hours\n---\n\n# Observability with Ope"
+        },
+        {
+          "file_id": "assistant-9ZL4mA4HvRSUXL44bpEULK",
+          "filename": "c571fbe4-aeb3-5926-891f-30de3d27831e.md",
+          "quote": "---\ncourse_template_id: c571fbe4-aeb3-5926-891f-30de3d27831e\nname: Incident Response Playbook\npath: none\nskills: Incident Response\nduration: 8 hours\n---\n\n# Incident Response Playbook\n\n## Why take it\n\n"
+        },
+        {
+          "file_id": "assistant-DXd8TcyT9mi9fVjzjBYu7D",
+          "filename": "7824344c-be5d-546b-930c-c1f98a0eca5b.md",
+          "quote": "---\ncourse_template_id: 7824344c-be5d-546b-930c-c1f98a0eca5b\nname: Performance Testing with k6\npath: Quality Engineering Path\nskills: Performance Testing\nduration: 8 hours\n---\n\n# Performance Testing w"
+        },
+        {
+          "file_id": "assistant-Uv9KnUViQLkogQFZgMEmow",
+          "filename": "5f8510c3-7d73-547f-8399-ed3415ca74c7.md",
+          "quote": "---\ncourse_template_id: 5f8510c3-7d73-547f-8399-ed3415ca74c7\nname: Mentoring Skills\npath: none\nskills: Mentoring\nduration: 8 hours\n---\n\n# Mentoring Skills\n\n## Why take it\n\nMentoring Skills is an inter"
+        },
+        {
+          "file_id": "assistant-9PeSBCeWirtWS5tdmWtt3h",
+          "filename": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5.md",
+          "quote": "---\ncourse_template_id: 81acf913-4ecf-5199-ae0d-6c6d210cb3c5\nname: Data Quality Testing\npath: none\nskills: Data Quality\nduration: 8 hours\n---\n\n# Data Quality Testing\n\n## Why take it\n\nData Quality Test"
+        },
+        {
+          "file_id": "assistant-6sb5tXrNzhfg9s96h9o6mr",
+          "filename": "a6a1f98c-0079-5c1f-944f-870da14abb0f.md",
+          "quote": "---\ncourse_template_id: a6a1f98c-0079-5c1f-944f-870da14abb0f\nname: Python Advanced\npath: none\nskills: Python\nduration: 16 hours\n---\n\n# Python Advanced\n\n## Why take it\n\nPython Advanced is an internal C"
+        },
+        {
+          "file_id": "assistant-MPgC1LoWZQ4xEZNna4R55F",
+          "filename": "4fd0dd95-d966-5f05-8840-11f2d8c9122c.md",
+          "quote": "---\ncourse_template_id: 4fd0dd95-d966-5f05-8840-11f2d8c9122c\nname: Code Review Practices\npath: none\nskills: Code Review\nduration: 6 hours\n---\n\n# Code Review Practices\n\n## Why take it\n\nCode Review Prac"
+        },
+        {
+          "file_id": "assistant-NgHSwS6ccXTyNmcBaiSN3C",
+          "filename": "a6f06d58-cbdb-5eea-b198-5fd78629c82e.md",
+          "quote": "---\ncourse_template_id: a6f06d58-cbdb-5eea-b198-5fd78629c82e\nname: Data Modeling Essentials\npath: Data Engineering Path\nskills: Data Modeling\nduration: 14 hours\n---\n\n# Data Modeling Essentials\n\n## Why"
+        },
+        {
+          "file_id": "assistant-3fJUN475uZGNk5E6bPRZgB",
+          "filename": "a6b01618-12c9-54e7-96be-54c29f5a282c.md",
+          "quote": "---\ncourse_template_id: a6b01618-12c9-54e7-96be-54c29f5a282c\nname: Advanced SQL Performance\npath: Data Engineering Path\nskills: SQL\nduration: 12 hours\n---\n\n# Advanced SQL Performance\n\n## Why take it\n\n"
+        }
+      ],
+      "latency_ms": 14703,
+      "tokens": 11306,
       "json_retry": false
     },
     "pdp-composer": {
       "agent": "pdp-composer",
-      "text": "```json\n{\n  \"sb_individualdevelopmentplan\": {\n    \"sb_individualdevelopmentplanid\": \"a1b2c3d4-1111-2222-3333-444455556666\",\n    \"sb_name\": \"Individual Development Plan for Sofia Novak\",\n    \"sb_contactid\": {\n      \"id\": \"25d5da69-9ba8-50db-b1ef-98eb5acd819a\",\n      \"logicalname\": \"contact\",\n      \"name\": \"Sofia Novak\"\n    },\n    \"sb_idptemplateid\": {\n      \"id\": \"e099c242-dc12-5f24-94c7-205cabf26bf0\",\n      \"logicalname\": \"sb_individualdevelopmentplantemplate\",\n      \"name\": \"DevOps Engineer development plan\"\n    },\n    \"sb_idpobjectiveid\": {\n      \"id\": \"928544ad-720a-54a8-99c5-f8b25acefcea\",\n      \"logicalname\": \"sb_idpobjective\",\n      \"name\": \"Certification renewal\"\n    },\n    \"statuscode\": 1,\n    \"sb_startdate\": \"2026-12-03\",\n    \"sb_enddate\": \"2027-03-03\",\n    \"sb_description\": \"This plan addresses the identified skill gaps (cloud‑security, kubernetes, observability) through an internal learning path, targeted mentoring, and certification renewal actions. Sources cited: Cloud Security Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Cloud Security and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  },\n  \"items\": [\n    {\n      \"sb_individualdevelopmentplanitemid\": \"11111111-1111-1111-1111-111111111111\",\n      \"sb_name\": \"Quarterly development check-in with manager\",\n      \"sb_description\": \"Scheduled check‑in with manager to review progress.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"e2ed2dd4-d296-5da4-a1af-5f3ab6bbefd5\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"22222222-2222-2222-2222-222222222222\",\n      \"sb_name\": \"Renew expiring certifications\",\n      \"sb_description\": \"Renew or re‑take certifications that are expiring or expired.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-02-01\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"b6ca345c-2e29-57f7-b60c-caf74f54e088\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"33333333-3333-3333-3333-333333333333\",\n      \"sb_name\": \"Run one incident game day\",\n      \"sb_description\": \"Conduct an incident‑response simulation to practice on‑the‑job skills.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2027-01-17\",\n      \"sb_enddate\": \"2027-01-30\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"52b3c699-1c3d-5a22-8b5b-cfd21accb0c6\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"44444444-4444-4444-4444-444444444444\",\n      \"sb_name\": \"Cloud Security Path\",\n      \"sb_description\": \"Internal course to raise cloud‑security skill to level 3. Sources: aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"e321a8b4-cc8e-5c14-bb9f-b260d8a44f25\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Internal course\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-01-13\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_learningcoursetemplateid\": \"32a586ea-7a17-5687-8e50-372d7f0833ca\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"55555555-5555-5555-5555-555555555555\",\n      \"sb_name\": \"Mentoring with Kenji Sato\",\n      \"sb_description\": \"Mentoring sessions to close cloud‑security, kubernetes and observability gaps. Sources: Kenji Sato\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"a6d4a7d3-fea0-5806-b063-4405536c8cb1\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Mentoring\"\n      },\n      \"sb_startdate\": \"2027-01-14\",\n      \"sb_enddate\": \"2027-02-10\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_mentorid\": \"aa419f53-5183-503e-9314-f107f4921896\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"66666666-6666-6666-6666-666666666666\",\n      \"sb_name\": \"Renew Cloud Security Associate\",\n      \"sb_description\": \"Renew the Cloud Security Associate certification before 2026‑12‑28. Sources: Cloud Security Associate\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2026-12-18\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_certificatetemplateid\": \"afc59283-c447-5ca9-b53f-672e17ee1bb3\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"77777777-7777-7777-7777-777777777777\",\n      \"sb_name\": \"Re‑take Kubernetes Operator\",\n      \"sb_description\": \"Re‑take the Kubernetes Operator exam (expired on 2026‑10‑15). Sources: Kubernetes Operator\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2026-12-19\",\n      \"sb_enddate\": \"2027-01-02\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_certificatetemplateid\": \"17a74fdc-437c-533a-bad0-12e9f807df14\"\n    }\n  ],\n  \"citations\": [\n    \"Cloud Security Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Cloud Security and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  ],\n  \"total_hours\": 24\n}\n```\n\n### Individual Development Plan – Sofia Novak (DevOps Engineer)\n\n| Item | Method | Start | End | Required? | Notes |\n|------|--------|-------|-----|-----------|-------|\n| Quarterly development check‑in with manager | On‑the‑job project | 2026‑12‑03 | 2027‑03‑03 | Yes | 90‑day review cycle |\n| Renew expiring certifications | Certification | 2026‑12‑03 | 2027‑02‑01 | Yes | Covers all certification actions |\n| Run one incident game day | On‑the‑job project | 2027‑01‑17 | 2027‑01‑30 | No | Optional skill‑practice |\n| Cloud Security Path | Internal course | 2026‑12‑03 | 2027‑01‑13 | Yes | 24 h learning, **Sources:** aab5b457‑07cc‑5c3c‑b6fa‑1bd1e1976235.md |\n| Mentoring with Kenji Sato | Mentoring | 2027‑01‑14 | 2027‑02‑10 | No | Covers cloud‑security, kubernetes, observability; **Sources:** Kenji Sato |\n| Renew Cloud Security Associate | Certification | 2026‑12‑03 | 2026‑12‑18 | Yes | Action: “Renew before 2026‑12‑28” |\n| Re‑take Kubernetes Operator | Certification | 2026‑12‑19 | 2027‑01‑02 | Yes | Action: “Re‑take the exam” |\n\n**Learning Hours Used:** 24 h / 52 h budget (46 % of available learning budget).  \n\n**Open Risks / Next Cycle Items**  \n- **Kubernetes gap** – No learning material selected for this gap in the current cycle.  \n- **Observability gap** – No learning material selected for this gap in the current cycle.  \n\n*These gaps are slated for the next development cycle.*  \n\nNo stage errors were reported.",
+      "text": "```json\n{\n  \"sb_individualdevelopmentplan\": {\n    \"sb_individualdevelopmentplanid\": \"a1b2c3d4-1111-2222-3333-444455556666\",\n    \"sb_name\": \"Individual Development Plan for Sofia Novak\",\n    \"sb_contactid\": {\n      \"id\": \"25d5da69-9ba8-50db-b1ef-98eb5acd819a\",\n      \"logicalname\": \"contact\",\n      \"name\": \"Sofia Novak\"\n    },\n    \"sb_idptemplateid\": {\n      \"id\": \"e099c242-dc12-5f24-94c7-205cabf26bf0\",\n      \"logicalname\": \"sb_individualdevelopmentplantemplate\",\n      \"name\": \"DevOps Engineer development plan\"\n    },\n    \"sb_idpobjectiveid\": {\n      \"id\": \"928544ad-720a-54a8-99c5-f8b25acefcea\",\n      \"logicalname\": \"sb_idpobjective\",\n      \"name\": \"Certification renewal\"\n    },\n    \"statuscode\": 1,\n    \"sb_startdate\": \"2026-12-03\",\n    \"sb_enddate\": \"2027-03-03\",\n    \"sb_description\": \"This plan addresses the identified skill gaps (cloud‑security, kubernetes, observability) through an internal learning path, targeted mentoring, and certification renewal actions. Sources cited: Cloud Security Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Cloud Security and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  },\n  \"items\": [\n    {\n      \"sb_individualdevelopmentplanitemid\": \"11111111-1111-1111-1111-111111111111\",\n      \"sb_name\": \"Quarterly development check-in with manager\",\n      \"sb_description\": \"Scheduled check‑in with manager to review progress.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"e2ed2dd4-d296-5da4-a1af-5f3ab6bbefd5\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"22222222-2222-2222-2222-222222222222\",\n      \"sb_name\": \"Renew expiring certifications\",\n      \"sb_description\": \"Renew or re‑take certifications that are expiring or expired.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-02-01\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"b6ca345c-2e29-57f7-b60c-caf74f54e088\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"33333333-3333-3333-3333-333333333333\",\n      \"sb_name\": \"Run one incident game day\",\n      \"sb_description\": \"Conduct an incident‑response simulation to practice on‑the‑job skills.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2027-01-17\",\n      \"sb_enddate\": \"2027-01-30\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"52b3c699-1c3d-5a22-8b5b-cfd21accb0c6\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"44444444-4444-4444-4444-444444444444\",\n      \"sb_name\": \"Cloud Security Path\",\n      \"sb_description\": \"Internal course to raise cloud‑security skill to level 3. Sources: aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"e321a8b4-cc8e-5c14-bb9f-b260d8a44f25\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Internal course\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-01-13\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_learningcoursetemplateid\": \"32a586ea-7a17-5687-8e50-372d7f0833ca\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"55555555-5555-5555-5555-555555555555\",\n      \"sb_name\": \"Mentoring with Kenji Sato\",\n      \"sb_description\": \"Mentoring sessions to close cloud‑security, kubernetes and observability gaps. Sources: Kenji Sato\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"a6d4a7d3-fea0-5806-b063-4405536c8cb1\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Mentoring\"\n      },\n      \"sb_startdate\": \"2027-01-14\",\n      \"sb_enddate\": \"2027-02-10\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_mentorid\": \"aa419f53-5183-503e-9314-f107f4921896\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"66666666-6666-6666-6666-666666666666\",\n      \"sb_name\": \"Renew Cloud Security Associate\",\n      \"sb_description\": \"Renew the Cloud Security Associate certification before 2026‑12‑28. Sources: Cloud Security Associate\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2026-12-18\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_certificatetemplateid\": \"afc59283-c447-5ca9-b53f-672e17ee1bb3\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"77777777-7777-7777-7777-777777777777\",\n      \"sb_name\": \"Re‑take Kubernetes Operator\",\n      \"sb_description\": \"Re‑take the Kubernetes Operator exam (expired on 2026‑10‑15). Sources: Kubernetes Operator\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2026-12-19\",\n      \"sb_enddate\": \"2027-01-02\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_certificatetemplateid\": \"17a74fdc-437c-533a-bad0-12e9f807df14\"\n    }\n  ],\n  \"citations\": [\n    \"Cloud Security Basics is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Cloud Security and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  ],\n  \"total_hours\": 24\n}\n```\n\n### Development Plan Summary for Sofia Novak  \n\n**Target role:** DevOps Engineer  \n\n| # | Item | Method | Start | End | Required | Notes |\n|---|------|--------|-------|-----|----------|-------|\n| 1 | Quarterly development check‑in with manager | On‑the‑job project | 3 Dec 2026 | 3 Mar 2027 | Yes |  |\n| 2 | Renew expiring certifications | Certification | 3 Dec 2026 | 1 Feb 2027 | Yes | Covers Cloud Security Associate (expiring 28 Dec 2026) & Kubernetes Operator (expired) |\n| 3 | Run one incident game day | On‑the‑job project | 17 Jan 2027 | 30 Jan 2027 | No |  |\n| 4 | Cloud Security Path | Internal course | 3 Dec 2026 | 13 Jan 2027 | Yes | **Sources:** aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md |\n| 5 | Mentoring with Kenji Sato | Mentoring | 14 Jan 2027 | 10 Feb 2027 | No | **Sources:** Kenji Sato |\n| 6 | Renew Cloud Security Associate | Certification | 3 Dec 2026 | 18 Dec 2026 | Yes | **Sources:** Cloud Security Associate |\n| 7 | Re‑take Kubernetes Operator | Certification | 19 Dec 2026 | 2 Jan 2027 | Yes | **Sources:** Kubernetes Operator |\n\n**Learning budget**  \n- Weekly learning allocation: 4 hours (10 % of a 40‑hour work week)  \n- Horizon: 13 weeks (≈ 52 hours)  \n- **Hours already scheduled:** 24 hours (well under the 52‑hour limit)  \n\n**Open risks / notes**  \n- No gaps remain without a learning action in this cycle.  \n- No stage errors were reported.  \n\n*All existing items were retained unchanged per the update rule; only certification‑renewal items were validated against the latest certification data.*",
       "data": {
         "sb_individualdevelopmentplan": {
           "sb_individualdevelopmentplanid": "a1b2c3d4-1111-2222-3333-444455556666",
@@ -594,8 +451,8 @@
       },
       "tool_calls": [],
       "citations": [],
-      "latency_ms": 25444,
-      "tokens": 8433,
+      "latency_ms": 14355,
+      "tokens": 7697,
       "json_retry": false
     }
   },
@@ -736,8 +593,8 @@
     ],
     "total_hours": 24
   },
-  "markdown": "### Individual Development Plan – Sofia Novak (DevOps Engineer)\n\n| Item | Method | Start | End | Required? | Notes |\n|------|--------|-------|-----|-----------|-------|\n| Quarterly development check‑in with manager | On‑the‑job project | 2026‑12‑03 | 2027‑03‑03 | Yes | 90‑day review cycle |\n| Renew expiring certifications | Certification | 2026‑12‑03 | 2027‑02‑01 | Yes | Covers all certification actions |\n| Run one incident game day | On‑the‑job project | 2027‑01‑17 | 2027‑01‑30 | No | Optional skill‑practice |\n| Cloud Security Path | Internal course | 2026‑12‑03 | 2027‑01‑13 | Yes | 24 h learning, **Sources:** aab5b457‑07cc‑5c3c‑b6fa‑1bd1e1976235.md |\n| Mentoring with Kenji Sato | Mentoring | 2027‑01‑14 | 2027‑02‑10 | No | Covers cloud‑security, kubernetes, observability; **Sources:** Kenji Sato |\n| Renew Cloud Security Associate | Certification | 2026‑12‑03 | 2026‑12‑18 | Yes | Action: “Renew before 2026‑12‑28” |\n| Re‑take Kubernetes Operator | Certification | 2026‑12‑19 | 2027‑01‑02 | Yes | Action: “Re‑take the exam” |\n\n**Learning Hours Used:** 24 h / 52 h budget (46 % of available learning budget).  \n\n**Open Risks / Next Cycle Items**  \n- **Kubernetes gap** – No learning material selected for this gap in the current cycle.  \n- **Observability gap** – No learning material selected for this gap in the current cycle.  \n\n*These gaps are slated for the next development cycle.*  \n\nNo stage errors were reported.",
+  "markdown": "### Development Plan Summary for Sofia Novak  \n\n**Target role:** DevOps Engineer  \n\n| # | Item | Method | Start | End | Required | Notes |\n|---|------|--------|-------|-----|----------|-------|\n| 1 | Quarterly development check‑in with manager | On‑the‑job project | 3 Dec 2026 | 3 Mar 2027 | Yes |  |\n| 2 | Renew expiring certifications | Certification | 3 Dec 2026 | 1 Feb 2027 | Yes | Covers Cloud Security Associate (expiring 28 Dec 2026) & Kubernetes Operator (expired) |\n| 3 | Run one incident game day | On‑the‑job project | 17 Jan 2027 | 30 Jan 2027 | No |  |\n| 4 | Cloud Security Path | Internal course | 3 Dec 2026 | 13 Jan 2027 | Yes | **Sources:** aab5b457-07cc-5c3c-b6fa-1bd1e1976235.md |\n| 5 | Mentoring with Kenji Sato | Mentoring | 14 Jan 2027 | 10 Feb 2027 | No | **Sources:** Kenji Sato |\n| 6 | Renew Cloud Security Associate | Certification | 3 Dec 2026 | 18 Dec 2026 | Yes | **Sources:** Cloud Security Associate |\n| 7 | Re‑take Kubernetes Operator | Certification | 19 Dec 2026 | 2 Jan 2027 | Yes | **Sources:** Kubernetes Operator |\n\n**Learning budget**  \n- Weekly learning allocation: 4 hours (10 % of a 40‑hour work week)  \n- Horizon: 13 weeks (≈ 52 hours)  \n- **Hours already scheduled:** 24 hours (well under the 52‑hour limit)  \n\n**Open risks / notes**  \n- No gaps remain without a learning action in this cycle.  \n- No stage errors were reported.  \n\n*All existing items were retained unchanged per the update rule; only certification‑renewal items were validated against the latest certification data.*",
   "validation_errors": [],
-  "trace_id": null,
-  "created_at": "2026-12-03T12:42:02.000894+00:00"
+  "trace_id": "981526527ea19312af755cf5b06b2dff",
+  "created_at": "2026-12-03T13:05:32.911501+00:00"
 }

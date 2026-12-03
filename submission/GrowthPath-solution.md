@@ -135,6 +135,8 @@ A post-compose `budget-check` records plans that exceed the budget without a gua
 <!-- SCREENSHOT(author): Foundry or App Insights trace of one live run: pdp.generate with five child spans; agents 2, 3, 4 must overlap in time. Hide endpoint and subscription. Save as submission/images/trace.png -->
 ![Trace in Foundry](images/trace.png)
 
+*Screenshot pending: trace of one live run with five child spans.*
+
 How the data diagnoses problems:
 
 | Symptom | Where to look | Likely cause |
@@ -168,6 +170,8 @@ Fluency is covered by coherence. Safety: Foundry content safety is on for the de
 <!-- SCREENSHOT(author): Foundry portal, the evaluation run (metrics table and per-row view). Save as submission/images/eval-results.png -->
 ![Evaluation results in Foundry](images/eval-results.png)
 
+*Screenshot pending: Foundry evaluation run, metrics table and per-row view.*
+
 **Before and after the guardrails** (same 5 cases: 3 personas, no-gaps, unknown employee):
 
 | Metric | Before | After |
@@ -194,7 +198,7 @@ The first run found real problems: Sofia's plan had 88 h against a 52 h budget, 
 1. The final run found one budget miss: Grace had a 92 h plan against 52 h.
 2. Root cause: Grace has five high-priority gaps. The guard keeps the shortest item for every high-priority gap even over budget, because coverage wins. The curator offered long paths (36 h and 48 h).
 3. Fix: the guard now respects the remaining budget. A post-compose `budget-check` flags any plan over budget. The certificate watch uses the remaining budget too. An agent answer with only an error is now a stage error.
-4. Re-run of the affected cases: Grace 36 h (a later on-demand run 50 h), Sofia 24 h, within_time_budget 1.0.
+4. Re-run of the affected cases: Grace 36 h (an earlier on-demand run 50 h), Sofia 24 h, within_time_budget 1.0.
 
 The guard may still exceed the budget to cover a high-priority gap. The plan then states this as a risk. Only 2 of 20 cases were re-run after the fix.
 
@@ -282,19 +286,24 @@ In saved live runs a full run takes about 45 to 60 s. The three parallel agents 
 
 ```text
 Individual Development Plan - Maya Chen (target: Senior Backend Engineer)
-3  DevOps Reliability Path (observability)  Internal course   2026-12-03 to 2027-02-24  48 h
-4  Mentoring with Omar Haddad               Mentoring         2027-02-27 to 2027-03-02
-5  Enroll in System Design Professional     Certification     2027-02-20
-Learning budget: 48 h used of 52 h.
-Open risks: no dedicated items for distributed-systems and system-design (budget cap);
-            addressed through mentoring.
+3  Observability with OpenTelemetry         Internal course   2026-12-03 to 2026-12-24  10 h
+4  Backend Architecture Path                Learning path     2026-12-25 to 2027-02-26  36 h
+5  Mentoring with Omar Haddad               Mentoring         2027-02-27 to 2027-03-03
+6  Enroll in System Design Professional     Certification     2027-02-27 to 2027-03-03
+Learning budget: 46 h used of 52 h.
+Open risks: no dedicated items for system-design, api-design, code-review and communication
+            (budget cap); listed as next-cycle items.
 ```
 
 <!-- SCREENSHOT(author): Streamlit UI, Plan tab, for Maya Chen with Generate IDP done. Save as submission/images/ui-plan.png -->
 ![Streamlit UI, Plan tab](images/ui-plan.png)
 
+*Screenshot pending: Streamlit UI, Plan tab for Maya Chen.*
+
 <!-- SCREENSHOT(author): Streamlit UI, Agents tab: per-agent output, tool calls, citations, latency. Save as submission/images/ui-agents.png -->
 ![Streamlit UI, Agents tab](images/ui-agents.png)
+
+*Screenshot pending: Streamlit UI, Agents tab.*
 
 ### Proactive flow: certificate watch
 
@@ -327,6 +336,8 @@ The workflow agent `growthpath-idp-workflow` shows the five agents in sequence.
 
 <!-- SCREENSHOT(author): Foundry portal, Build > Agents, workflow growthpath-idp-workflow canvas: 5 agent nodes then End. Save as submission/images/portal-workflow.png -->
 ![Portal workflow canvas](images/portal-workflow.png)
+
+*Screenshot pending: Foundry portal workflow canvas.*
 
 Limit: the agents use local function tools, and a server-side workflow cannot run local code. In a test the run stopped after the first agent returned its tool calls. So the portal workflow shows the orchestration design only. The real runtime is the Python orchestrator. To run it fully in the portal, move the tools to the server side (MCP or Azure Functions).
 

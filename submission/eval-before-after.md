@@ -22,7 +22,7 @@ a gap analyst without get_idp_template, and a de-duplicated hour count.
 ## Notes
 
 - The "before" time budget was measured with double counting (a path plus its child courses). The after value uses `budget.plan_hours`, which counts each path once. Sofia: 88 h against 52 h before, 24 h after.
-- Time budget (guardrail): every plan is now within 52 h (Maya 48 h, Daniel 30 h, Sofia 24 h).
+- Time budget (guardrail): every plan is now within 52 h (in the guardrail re-run: Maya 48 h, Daniel 30 h, Sofia 24 h).
 - tool_call_accuracy: 2.75 to 5.0 after the gap analyst lost the duplicate get_idp_template call.
 - no_completed_recommended: Sofia no longer gets the completed course `kubernetes-administration`. The remaining hit is the `Cloud Security Path` item (a path she has not completed). Its description cites the library file of the completed course `cloud-security-basics`, so the evaluator matches the course id. The path itself is not completed.
 - gap_coverage fell (Maya: distributed-systems, api-design, code-review; Daniel: cloud-azure). This is the cost of the hour cap: lower-priority gaps are dropped and listed as "next cycle" risks. Single live runs also vary.
@@ -72,6 +72,6 @@ Re-run, live, on the affected cases only (`contact-grace-adeyemi`, `persona-sofi
 
 Notes:
 
-- Single live runs vary. Maya, Daniel and Sofia were run again after this evaluation for the demo (Maya 48 h, Daniel 46 h, Sofia 24 h; all validation OK). Daniel was 40 h inside the evaluation run.
+- Single live runs vary. The 30 h and 48 h figures in the guardrail note come from the guardrail re-run. The persona runs were regenerated live for the demo (final, with trace IDs): Maya 46 h, Daniel 40 h, Sofia 24 h; all validation OK. Daniel was also 40 h inside the evaluation run.
 - The 92 h plan for Grace is the one budget miss. Cause (found afterwards): the guard keeps the shortest item of each of Grace's five high-priority gaps even over budget, and the curator offered long paths; see the fix note below.
 - LLM-judge scores are single-run signals.

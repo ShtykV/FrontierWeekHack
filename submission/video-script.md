@@ -44,7 +44,7 @@ Language: English. Speak slowly. Short sentences. All data is fictional (Contoso
 - "Here is the plan. It has milestones for 90 days."
 - "The internal course has a source: a file in the learning library."
 - "The mentor is Omar Haddad. He has a higher skill level and free capacity."
-- "The plan is 48 hours. The budget is 52 hours. Code enforces this."
+- "The plan is 46 hours. The budget is 52 hours. Code enforces this."
 - "Validation says OK. Every ID exists in the data."
 - (Agents tab) "Here I see tool calls, citations and time for each agent."
 
