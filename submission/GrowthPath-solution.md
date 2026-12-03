@@ -210,9 +210,10 @@ Fluency and safety. The plan is short structured text, so we did not add a separ
 How to read it:
 
 - The first evaluation found real problems: plans that were too long (Sofia had 88 h against a 52 h budget) and a completed course that came back (`kubernetes-administration`).
-- We fixed them in code, not only in prompts. After the fix, every plan fits the budget (Maya 48 h, Daniel 30 h, Sofia 24 h).
+- We fixed them in code, not only in prompts. After the fix, the plans fit the budget (final demo runs: Maya 48 h, Daniel 46 h, Sofia 24 h).
+- Final full live run (20 cases): `no_invented_ids` 1.0, `gap_coverage` 0.935 (high-priority gaps), `gap_coverage_all` 0.868, `cert_coverage` 1.0, `within_time_budget` 0.95, `no_completed_recommended` 1.0, `error_handled` 1.0, groundedness 5.0, relevance 5.0, coherence 4.95, task adherence 1.0, tool call accuracy 5.0. Five cases are below target. One case is over the hour budget (Grace Adeyemi, 92 h). Details are in `eval-before-after.md`.
 - `gap_coverage` fell. This is the cost of the hour cap. Lower priority gaps are dropped and listed as "next cycle" risks.
-- `no_completed_recommended` stays at 0.8. The remaining hit is a false alarm from the evaluator. A plan item for the `Cloud Security Path` (not completed) cites the library file of a completed course, and the evaluator matches the course ID. The path itself is not completed.
+- `no_completed_recommended` stays at 0.8 in this 5-case table (it is 1.0 after the evaluator fix, see the final run). The remaining hit is a false alarm from the evaluator. A plan item for the `Cloud Security Path` (not completed) cites the library file of a completed course, and the evaluator matches the course ID. The path itself is not completed.
 - LLM-judge scores come from single runs. They vary by about 0.25 to 1 between runs. Treat them as signals, not exact values.
 - Note on the "before" budget number. It counted a path and its child courses twice. The "after" number counts each path once.
 
@@ -364,10 +365,11 @@ Only a dev environment is available. So there are no production numbers. This se
 |---|---|---|
 | Invented IDs in plans | 0 in all evaluated cases | `no_invented_ids` = 1.0 |
 | Certificates with an action | 100% | `cert_coverage` = 1.0 |
-| Plans within the time budget | 100% (5 of 5) | `within_time_budget` = 1.0 |
-| Groundedness / relevance (LLM judge, 1 to 5) | 5.0 / 5.0 | Foundry evaluation, after |
-| Tool call accuracy (1 to 5) | 2.75 before, 5.0 after | Foundry evaluation |
-| Plan hours vs the 52 h budget | Sofia 88 h before, 24 h after. After: Maya 48 h, Daniel 30 h | Evaluation notes |
+| High-priority gap coverage | 0.94 over 20 cases (0.87 over all gaps) | `gap_coverage`, `gap_coverage_all` |
+| Plans within the time budget | 95% (19 of 20) | `within_time_budget` = 0.95 (final full run) |
+| Groundedness / relevance (LLM judge, 1 to 5) | 5.0 / 5.0 | Foundry evaluation, final full run (20 cases) |
+| Tool call accuracy (1 to 5) | 2.75 before, 5.0 after (5.0 on 20 cases) | Foundry evaluation |
+| Plan hours vs the 52 h budget | Sofia 88 h before, 24 h after. Final demo runs: Maya 48 h, Daniel 46 h, Sofia 24 h | Evaluation notes, saved runs |
 | Time to produce a plan | About 45 to 60 s end to end | Saved live runs (traces) |
 | Learning items with a citation | Every internal item cites a library file | Curator output and file search records |
 
@@ -400,10 +402,10 @@ These numbers are estimates. The author can replace them with real figures.
 
 - All data is mock data. No real HR system or LMS is connected.
 - There is no authentication, no multi-tenancy and no enrolment in courses.
-- LLM-judge scores come from single runs and vary. The dataset has 20 cases and only 5 were scored in the before and after comparison.
+- LLM-judge scores come from single runs and vary. The before and after comparison uses 5 cases. A final full run covers all 20 cases.
 - `gap_coverage` is lower after the hour cap. The cap trades coverage for a realistic plan. Dropped gaps need a "next cycle" view.
 - The portal workflow shows the design only (see above).
-- One evaluator false alarm remains (`no_completed_recommended`, Sofia).
+- In the final full run, `no_completed_recommended` is 1.0. The earlier Sofia false alarm was fixed in the evaluator.
 - Agents 1 to 4 use `gpt-4.1-mini` and the composer uses `gpt-oss-120b`. This fits the trial quota. A production model choice needs a cost and quality test.
 
 **Next steps**

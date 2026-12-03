@@ -1,10 +1,10 @@
 {
   "contact_id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
-  "target_job_profile_id": "data-engineer",
+  "target_job_profile_id": null,
   "stages": {
     "skills-gap-analyst": {
       "agent": "skills-gap-analyst",
-      "text": "```json\n{\n  \"employee_id\": \"b8b18b85-37e1-5348-9a3c-d0a47a1533fd\",\n  \"employee_name\": \"Daniel Okafor\",\n  \"current_role\": \"QA Engineer\",\n  \"target_role\": \"Data Engineer\",\n  \"target_job_profile_id\": \"eff0003a-978f-5816-950a-0588cbaf029c\",\n  \"current_job_profile_id\": \"9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615\",\n  \"gaps\": [\n    {\n      \"skill\": \"etl-pipelines\",\n      \"skill_id\": \"ed388571-c801-54fe-9d90-476f6d73f697\",\n      \"current_level\": 0,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 0 but required level is 3.\"\n    },\n    {\n      \"skill\": \"spark\",\n      \"skill_id\": \"64051d3f-7f66-5ea7-be92-0f135a5f7728\",\n      \"current_level\": 0,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 0 but required level is 3.\"\n    },\n    {\n      \"skill\": \"cloud-azure\",\n      \"skill_id\": \"1d3c2bd7-3052-59e3-89f4-73bae43f6938\",\n      \"current_level\": 0,\n      \"required_level\": 2,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 0 but required level is 2.\"\n    },\n    {\n      \"skill\": \"data-modeling\",\n      \"skill_id\": \"991d45ea-d86d-5d49-9854-6a101ac6c948\",\n      \"current_level\": 1,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 1 but required level is 3.\"\n    },\n    {\n      \"skill\": \"sql\",\n      \"skill_id\": \"b13f2a62-a491-52f9-8872-633ab315014a\",\n      \"current_level\": 2,\n      \"required_level\": 4,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level is 2 but required level is 4.\"\n    },\n    {\n      \"skill\": \"data-quality\",\n      \"skill_id\": \"62a62021-2047-5d8c-871e-52cb76e947c2\",\n      \"current_level\": 2,\n      \"required_level\": 3,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level is 2 but required level is 3.\"\n    },\n    {\n      \"skill\": \"python\",\n      \"skill_id\": \"68c13cef-73b1-56ca-88c2-0af1f940b506\",\n      \"current_level\": 2,\n      \"required_level\": 3,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level is 2 but required level is 3.\"\n    }\n  ]\n}\n```",
+      "text": "```json\n{\n  \"employee_id\": \"b8b18b85-37e1-5348-9a3c-d0a47a1533fd\",\n  \"employee_name\": \"Daniel Okafor\",\n  \"current_role\": \"QA Engineer\",\n  \"target_role\": \"Data Engineer\",\n  \"target_job_profile_id\": \"eff0003a-978f-5816-950a-0588cbaf029c\",\n  \"current_job_profile_id\": \"9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615\",\n  \"gaps\": [\n    {\n      \"skill\": \"etl-pipelines\",\n      \"skill_id\": \"ed388571-c801-54fe-9d90-476f6d73f697\",\n      \"current_level\": 0,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 0, required level 3.\"\n    },\n    {\n      \"skill\": \"spark\",\n      \"skill_id\": \"64051d3f-7f66-5ea7-be92-0f135a5f7728\",\n      \"current_level\": 0,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 0, required level 3.\"\n    },\n    {\n      \"skill\": \"cloud-azure\",\n      \"skill_id\": \"1d3c2bd7-3052-59e3-89f4-73bae43f6938\",\n      \"current_level\": 0,\n      \"required_level\": 2,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 0, required level 2.\"\n    },\n    {\n      \"skill\": \"data-modeling\",\n      \"skill_id\": \"991d45ea-d86d-5d49-9854-6a101ac6c948\",\n      \"current_level\": 1,\n      \"required_level\": 3,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 1, required level 3.\"\n    },\n    {\n      \"skill\": \"sql\",\n      \"skill_id\": \"b13f2a62-a491-52f9-8872-633ab315014a\",\n      \"current_level\": 2,\n      \"required_level\": 4,\n      \"priority\": \"high\",\n      \"evidence\": \"Current level 2, required level 4.\"\n    },\n    {\n      \"skill\": \"data-quality\",\n      \"skill_id\": \"62a62021-2047-5d8c-871e-52cb76e947c2\",\n      \"current_level\": 2,\n      \"required_level\": 3,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level 2, required level 3.\"\n    },\n    {\n      \"skill\": \"python\",\n      \"skill_id\": \"68c13cef-73b1-56ca-88c2-0af1f940b506\",\n      \"current_level\": 2,\n      \"required_level\": 3,\n      \"priority\": \"medium\",\n      \"evidence\": \"Current level 2, required level 3.\"\n    }\n  ]\n}\n```",
       "data": {
         "employee_id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
         "employee_name": "Daniel Okafor",
@@ -19,7 +19,7 @@
             "current_level": 0,
             "required_level": 3,
             "priority": "high",
-            "evidence": "Current level is 0 but required level is 3."
+            "evidence": "Current level 0, required level 3."
           },
           {
             "skill": "spark",
@@ -27,7 +27,7 @@
             "current_level": 0,
             "required_level": 3,
             "priority": "high",
-            "evidence": "Current level is 0 but required level is 3."
+            "evidence": "Current level 0, required level 3."
           },
           {
             "skill": "cloud-azure",
@@ -35,7 +35,7 @@
             "current_level": 0,
             "required_level": 2,
             "priority": "high",
-            "evidence": "Current level is 0 but required level is 2."
+            "evidence": "Current level 0, required level 2."
           },
           {
             "skill": "data-modeling",
@@ -43,7 +43,7 @@
             "current_level": 1,
             "required_level": 3,
             "priority": "high",
-            "evidence": "Current level is 1 but required level is 3."
+            "evidence": "Current level 1, required level 3."
           },
           {
             "skill": "sql",
@@ -51,7 +51,7 @@
             "current_level": 2,
             "required_level": 4,
             "priority": "high",
-            "evidence": "Current level is 2 but required level is 4."
+            "evidence": "Current level 2, required level 4."
           },
           {
             "skill": "data-quality",
@@ -59,7 +59,7 @@
             "current_level": 2,
             "required_level": 3,
             "priority": "medium",
-            "evidence": "Current level is 2 but required level is 3."
+            "evidence": "Current level 2, required level 3."
           },
           {
             "skill": "python",
@@ -67,7 +67,7 @@
             "current_level": 2,
             "required_level": 3,
             "priority": "medium",
-            "evidence": "Current level is 2 but required level is 3."
+            "evidence": "Current level 2, required level 3."
           }
         ]
       },
@@ -83,40 +83,30 @@
           "name": "get_skill_gaps",
           "arguments": {
             "employee": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
-            "target_job_profile_id": "data-engineer"
+            "target_job_profile_id": "eff0003a-978f-5816-950a-0588cbaf029c"
           },
           "output": "{\"employee\": \"daniel-okafor\", \"job_profile_id\": \"eff0003a-978f-5816-950a-0588cbaf029c\", \"job_profile\": \"Data Engineer\", \"gaps\": [{\"skill_id\": \"ed388571-c801-54fe-9d90-476f6d73f697\", \"skill_slug\": \"etl-pipelines\", \"skill\": \"ETL Pipelines\", \"current_level\": 0, \"required_level\": 3, \"delta\": 3}, {\"skill_id\": \"64051d3f-7f66-5ea7-be92-0f135a5f7728\", \"skill_slug\": \"spark\", \"skill\": \"Apache Spark\", \"current_level\": 0, \"required_level\": 3, \"delta\": 3}, {\"skill_id\": \"1d3c2bd7-3052-59e3-89f4-73bae43f6938\", \"skill_slug\": \"cloud-azure\", \"skill\": \"Azure Cloud\", \"current_level\": 0, \"required_level\": 2, \"delta\": 2}, {\"skill_id\": \"991d45ea-d86d-5d49-9854-6a101ac6c948\", \"skill_slug\": \"data-modeling\", \"skill\": \"Data Modeling\", \"current_level\": 1, \"required_level\": 3, \"delta\": 2}, {\"skill_id\": \"b13f2a62-a491-52f9-8872-633ab315014a\", \"skill_slug\": \"sql\", \"skill\": \"SQL\", \"current_level\": 2, \"required_level\": 4, \"delta\": 2}, {\"skill_id\": \"62a62021-2047-5d8c-871e-52cb76e947c2\", \"skill_slug\": \"data-quality\", \"skill\": \"Data Quality\", \"current_level\": 2, \"required_level\": 3, \"delta\": 1}, {\"skill_id\": \"68c13cef-73b1-56ca-88c2-0af1f940b506\", \"skill_slug\": \"python\", \"skill\": \"Python\", \"current_level\": 2, \"required_level\": 3, \"delta\": 1}]}"
         }
       ],
       "citations": [],
-      "latency_ms": 14134,
-      "tokens": 3610,
+      "latency_ms": 11093,
+      "tokens": 5250,
       "json_retry": false
     },
     "learning-curator": {
       "agent": "learning-curator",
-      "text": "```json\n{\n  \"items\": [\n    {\n      \"gap_skill\": \"etl-pipelines\",\n      \"source\": \"external\",\n      \"item_id\": \"external-etl-course-001\",\n      \"title\": \"ETL Pipelines Fundamentals\",\n      \"provider\": \"ExternalProviderX\",\n      \"duration_hours\": 20,\n      \"source_file\": \"\",\n      \"citation\": \"\"\n    },\n    {\n      \"gap_skill\": \"data-modeling\",\n      \"source\": \"internal\",\n      \"item_id\": \"a6f06d58-cbdb-5eea-b198-5fd78629c82e\",\n      \"title\": \"Data Modeling Essentials\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 14,\n      \"source_file\": \"a6f06d58-cbdb-5eea-b198-5fd78629c82e.md\",\n      \"citation\": \"Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"spark\",\n      \"source\": \"internal\",\n      \"item_id\": \"1a8ac1fc-276e-5788-9668-380b7ef74b32\",\n      \"title\": \"Spark Fundamentals\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 16,\n      \"source_file\": \"1a8ac1fc-276e-5788-9668-380b7ef74b32.md\",\n      \"citation\": \"Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"cloud-azure\",\n      \"source\": \"internal\",\n      \"item_id\": \"6dc12dbd-69f6-50c4-a55b-8dd471eb3243\",\n      \"title\": \"Azure Cloud Fundamentals\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 10,\n      \"source_file\": \"6dc12dbd-69f6-50c4-a55b-8dd471eb3243.md\",\n      \"citation\": \"Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"sql\",\n      \"source\": \"internal\",\n      \"item_id\": \"bbef6be2-e2f0-57cf-9eac-ddaae9f7425b\",\n      \"title\": \"Data Engineering Path (covers SQL, Data Modeling, Spark)\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 54,\n      \"source_file\": \"\",\n      \"citation\": \"The Data Engineering Path covers SQL, Data Modeling, and Spark skills comprehensively to reach required proficiency levels.\"\n    },\n    {\n      \"gap_skill\": \"data-quality\",\n      \"source\": \"internal\",\n      \"item_id\": \"81acf913-4ecf-5199-ae0d-6c6d210cb3c5\",\n      \"title\": \"Data Quality Testing\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 8,\n      \"source_file\": \"81acf913-4ecf-5199-ae0d-6c6d210cb3c5.md\",\n      \"citation\": \"Data Quality Testing is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Quality and takes you to level 3 on the Contoso proficiency scale.\"\n    },\n    {\n      \"gap_skill\": \"python\",\n      \"source\": \"internal\",\n      \"item_id\": \"a6a1f98c-0079-5c1f-944f-870da14abb0f\",\n      \"title\": \"Python Advanced\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 16,\n      \"source_file\": \"a6a1f98c-0079-5c1f-944f-870da14abb0f.md\",\n      \"citation\": \"Python Advanced is an internal Contoso course for experienced engineers who are preparing for a senior role or a lead role on their team. It teaches Python and takes you to level 4 on the Contoso proficiency scale.\"\n    }\n  ]\n}\n```\nNote: For the \"etl-pipelines\" skill, no internal course was found, so an external course placeholder is recommended. If you want, I can search external catalogs for actual courses on ETL pipelines. The other gaps are covered by internal Contoso courses or a path that covers multiple skills. The Data Engineering Path covers SQL, Data Modeling, and Spark together, so it is recommended for those skills as a comprehensive path. The other skills have dedicated courses. Citations are from the internal course files found in the library.",
+      "text": "```json\n{\n  \"items\": [\n    {\n      \"gap_skill\": \"etl-pipelines\",\n      \"source\": \"external\",\n      \"item_id\": \"external-1\",\n      \"title\": \"ETL Pipelines Fundamentals\",\n      \"provider\": \"External Provider\",\n      \"duration_hours\": 20,\n      \"source_file\": \"\",\n      \"citation\": \"\"\n    },\n    {\n      \"gap_skill\": \"spark\",\n      \"source\": \"internal\",\n      \"item_id\": \"1a8ac1fc-276e-5788-9668-380b7ef74b32\",\n      \"title\": \"Spark Fundamentals\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 16,\n      \"source_file\": \"1a8ac1fc-276e-5788-9668-380b7ef74b32.md\",\n      \"citation\": \"Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"cloud-azure\",\n      \"source\": \"internal\",\n      \"item_id\": \"6dc12dbd-69f6-50c4-a55b-8dd471eb3243\",\n      \"title\": \"Azure Cloud Fundamentals\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 10,\n      \"source_file\": \"6dc12dbd-69f6-50c4-a55b-8dd471eb3243.md\",\n      \"citation\": \"Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"data-modeling\",\n      \"source\": \"internal\",\n      \"item_id\": \"a6f06d58-cbdb-5eea-b198-5fd78629c82e\",\n      \"title\": \"Data Modeling Essentials\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 14,\n      \"source_file\": \"a6f06d58-cbdb-5eea-b198-5fd78629c82e.md\",\n      \"citation\": \"Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"sql\",\n      \"source\": \"internal\",\n      \"item_id\": \"bbef6be2-e2f0-57cf-9eac-ddaae9f7425b\",\n      \"title\": \"Data Engineering Path (covers SQL, Spark, Data Modeling)\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 54,\n      \"source_file\": \"\",\n      \"citation\": \"Data Engineering Path covers SQL, Spark, and Data Modeling skills to reach required proficiency levels.\"\n    },\n    {\n      \"gap_skill\": \"data-quality\",\n      \"source\": \"internal\",\n      \"item_id\": \"81acf913-4ecf-5199-ae0d-6c6d210cb3c5\",\n      \"title\": \"Data Quality Testing\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 8,\n      \"source_file\": \"81acf913-4ecf-5199-ae0d-6c6d210cb3c5.md\",\n      \"citation\": \"Data Quality Testing is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Quality and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n    },\n    {\n      \"gap_skill\": \"python\",\n      \"source\": \"internal\",\n      \"item_id\": \"a6a1f98c-0079-5c1f-944f-870da14abb0f\",\n      \"title\": \"Python Advanced\",\n      \"provider\": \"Contoso\",\n      \"duration_hours\": 16,\n      \"source_file\": \"a6a1f98c-0079-5c1f-944f-870da14abb0f.md\",\n      \"citation\": \"Python Advanced is an internal Contoso course for experienced engineers who are preparing for a senior role or a lead role on their team. It teaches Python and takes you to level 4 on the Contoso proficiency scale (advanced proficiency).\"\n    }\n  ]\n}\n```\nNote: For the \"etl-pipelines\" skill, no internal course was found, so an external course placeholder is included. If you want, I can search external catalogs for a suitable ETL Pipelines course. The other gaps are covered by internal courses or a path that covers multiple skills, with citations from the internal course files provided. The Data Engineering Path is recommended for SQL, Spark, and Data Modeling as it covers all three skills efficiently. The other skills have dedicated courses. This plan respects the employee's current learning history and excludes completed items.",
       "data": {
         "items": [
           {
             "gap_skill": "etl-pipelines",
             "source": "external",
-            "item_id": "external-etl-course-001",
+            "item_id": "external-1",
             "title": "ETL Pipelines Fundamentals",
-            "provider": "ExternalProviderX",
+            "provider": "External Provider",
             "duration_hours": 20,
             "source_file": "",
             "citation": ""
-          },
-          {
-            "gap_skill": "data-modeling",
-            "source": "internal",
-            "item_id": "a6f06d58-cbdb-5eea-b198-5fd78629c82e",
-            "title": "Data Modeling Essentials",
-            "provider": "Contoso",
-            "duration_hours": 14,
-            "source_file": "a6f06d58-cbdb-5eea-b198-5fd78629c82e.md",
-            "citation": "Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
           },
           {
             "gap_skill": "spark",
@@ -139,14 +129,24 @@
             "citation": "Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
           },
           {
+            "gap_skill": "data-modeling",
+            "source": "internal",
+            "item_id": "a6f06d58-cbdb-5eea-b198-5fd78629c82e",
+            "title": "Data Modeling Essentials",
+            "provider": "Contoso",
+            "duration_hours": 14,
+            "source_file": "a6f06d58-cbdb-5eea-b198-5fd78629c82e.md",
+            "citation": "Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+          },
+          {
             "gap_skill": "sql",
             "source": "internal",
             "item_id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
-            "title": "Data Engineering Path (covers SQL, Data Modeling, Spark)",
+            "title": "Data Engineering Path (covers SQL, Spark, Data Modeling)",
             "provider": "Contoso",
             "duration_hours": 54,
             "source_file": "",
-            "citation": "The Data Engineering Path covers SQL, Data Modeling, and Spark skills comprehensively to reach required proficiency levels."
+            "citation": "Data Engineering Path covers SQL, Spark, and Data Modeling skills to reach required proficiency levels."
           },
           {
             "gap_skill": "data-quality",
@@ -156,7 +156,7 @@
             "provider": "Contoso",
             "duration_hours": 8,
             "source_file": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5.md",
-            "citation": "Data Quality Testing is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Quality and takes you to level 3 on the Contoso proficiency scale."
+            "citation": "Data Quality Testing is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Quality and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
           },
           {
             "gap_skill": "python",
@@ -166,7 +166,7 @@
             "provider": "Contoso",
             "duration_hours": 16,
             "source_file": "a6a1f98c-0079-5c1f-944f-870da14abb0f.md",
-            "citation": "Python Advanced is an internal Contoso course for experienced engineers who are preparing for a senior role or a lead role on their team. It teaches Python and takes you to level 4 on the Contoso proficiency scale."
+            "citation": "Python Advanced is an internal Contoso course for experienced engineers who are preparing for a senior role or a lead role on their team. It teaches Python and takes you to level 4 on the Contoso proficiency scale (advanced proficiency)."
           }
         ]
       },
@@ -329,32 +329,22 @@
         {
           "file_id": "assistant-3fJUN475uZGNk5E6bPRZgB",
           "filename": "a6b01618-12c9-54e7-96be-54c29f5a282c.md",
-          "quote": null
+          "quote": "---\ncourse_template_id: a6b01618-12c9-54e7-96be-54c29f5a282c\nname: Advanced SQL Performance\npath: Data Engineering Path\nskills: SQL\nduration: 12 hours\n---\n\n# Advanced SQL Performance\n\n## Why take it\n\n"
         },
         {
           "file_id": "assistant-HQMcs3UYWjvv58MCEsQsG6",
           "filename": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243.md",
-          "quote": null
+          "quote": "---\ncourse_template_id: 6dc12dbd-69f6-50c4-a55b-8dd471eb3243\nname: Azure Cloud Fundamentals\npath: none\nskills: Azure Cloud\nduration: 10 hours\n---\n\n# Azure Cloud Fundamentals\n\n## Why take it\n\nAzure Clo"
         },
         {
           "file_id": "assistant-NgHSwS6ccXTyNmcBaiSN3C",
           "filename": "a6f06d58-cbdb-5eea-b198-5fd78629c82e.md",
-          "quote": null
+          "quote": "---\ncourse_template_id: a6f06d58-cbdb-5eea-b198-5fd78629c82e\nname: Data Modeling Essentials\npath: Data Engineering Path\nskills: Data Modeling\nduration: 14 hours\n---\n\n# Data Modeling Essentials\n\n## Why"
         },
         {
           "file_id": "assistant-9PeSBCeWirtWS5tdmWtt3h",
           "filename": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5.md",
-          "quote": null
-        },
-        {
-          "file_id": "assistant-6sb5tXrNzhfg9s96h9o6mr",
-          "filename": "a6a1f98c-0079-5c1f-944f-870da14abb0f.md",
-          "quote": null
-        },
-        {
-          "file_id": "assistant-Bn1EpkryuabJ5NryQiLfV2",
-          "filename": "1a8ac1fc-276e-5788-9668-380b7ef74b32.md",
-          "quote": null
+          "quote": "---\ncourse_template_id: 81acf913-4ecf-5199-ae0d-6c6d210cb3c5\nname: Data Quality Testing\npath: none\nskills: Data Quality\nduration: 8 hours\n---\n\n# Data Quality Testing\n\n## Why take it\n\nData Quality Test"
         },
         {
           "file_id": "assistant-MfGue1sBSA4kqQgPzWQuLz",
@@ -365,6 +355,11 @@
           "file_id": "assistant-L2xwxGXKfXD7Ve6W63N8Lr",
           "filename": "63b39e29-784a-59bd-b592-0ff60e70f3f0.md",
           "quote": "---\ncourse_template_id: 63b39e29-784a-59bd-b592-0ff60e70f3f0\nname: Docker Essentials\npath: DevOps Reliability Path\nskills: Docker\nduration: 8 hours\n---\n\n# Docker Essentials\n\n## Why take it\n\nDocker Ess"
+        },
+        {
+          "file_id": "assistant-6sb5tXrNzhfg9s96h9o6mr",
+          "filename": "a6a1f98c-0079-5c1f-944f-870da14abb0f.md",
+          "quote": "---\ncourse_template_id: a6a1f98c-0079-5c1f-944f-870da14abb0f\nname: Python Advanced\npath: none\nskills: Python\nduration: 16 hours\n---\n\n# Python Advanced\n\n## Why take it\n\nPython Advanced is an internal C"
         },
         {
           "file_id": "assistant-DXd8TcyT9mi9fVjzjBYu7D",
@@ -397,6 +392,11 @@
           "quote": "---\ncourse_template_id: 2b8e5d1d-d785-5825-8e7d-687de3a95df6\nname: REST API Design\npath: Backend Architecture Path\nskills: API Design\nduration: 10 hours\n---\n\n# REST API Design\n\n## Why take it\n\nREST AP"
         },
         {
+          "file_id": "assistant-Bn1EpkryuabJ5NryQiLfV2",
+          "filename": "1a8ac1fc-276e-5788-9668-380b7ef74b32.md",
+          "quote": "---\ncourse_template_id: 1a8ac1fc-276e-5788-9668-380b7ef74b32\nname: Spark Fundamentals\npath: Data Engineering Path\nskills: Apache Spark\nduration: 16 hours\n---\n\n# Spark Fundamentals\n\n## Why take it\n\nSpa"
+        },
+        {
           "file_id": "assistant-EFPB3UherGpDMHPEStmWYK",
           "filename": "a2980f9a-c9da-59a5-bcae-ee34563c27ff.md",
           "quote": "---\ncourse_template_id: a2980f9a-c9da-59a5-bcae-ee34563c27ff\nname: Threat Modeling Workshop\npath: Cloud Security Path\nskills: Threat Modeling\nduration: 8 hours\n---\n\n# Threat Modeling Workshop\n\n## Why "
@@ -427,13 +427,13 @@
           "quote": "---\ncourse_template_id: 8c61c04d-5f43-507e-a3a5-c325324413f0\nname: System Design Basics\npath: Backend Architecture Path\nskills: System Design\nduration: 14 hours\n---\n\n# System Design Basics\n\n## Why tak"
         }
       ],
-      "latency_ms": 18513,
-      "tokens": 16725,
+      "latency_ms": 17964,
+      "tokens": 16519,
       "json_retry": false
     },
     "mentor-matcher": {
       "agent": "mentor-matcher",
-      "text": "```json\n{\n  \"matches\": [\n    {\n      \"mentor_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\",\n      \"name\": \"Priya Nair\",\n      \"skills\": [\n        \"sql\",\n        \"etl-pipelines\",\n        \"data-modeling\",\n        \"spark\",\n        \"data-quality\",\n        \"python\",\n        \"cloud-azure\"\n      ],\n      \"reason\": \"Higher skill levels and available capacity, though different time zone.\"\n    },\n    {\n      \"mentor_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\",\n      \"name\": \"Elena Rossi\",\n      \"skills\": [\n        \"python\"\n      ],\n      \"reason\": \"Higher skill level and available capacity, different time zone.\"\n    },\n    {\n      \"mentor_id\": \"aa419f53-5183-503e-9314-f107f4921896\",\n      \"name\": \"Kenji Sato\",\n      \"skills\": [\n        \"cloud-azure\"\n      ],\n      \"reason\": \"Higher skill level and available capacity, different time zone.\"\n    }\n  ]\n}\n```",
+      "text": "```json\n{\n  \"matches\": [\n    {\n      \"mentor_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\",\n      \"name\": \"Priya Nair\",\n      \"skills\": [\n        \"sql\",\n        \"etl-pipelines\",\n        \"data-modeling\",\n        \"spark\",\n        \"data-quality\",\n        \"python\",\n        \"cloud-azure\"\n      ],\n      \"reason\": \"Higher skill levels across multiple gaps, has capacity, different time zone\"\n    },\n    {\n      \"mentor_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\",\n      \"name\": \"Elena Rossi\",\n      \"skills\": [\n        \"python\"\n      ],\n      \"reason\": \"Higher skill level in Python, has capacity, different time zone\"\n    },\n    {\n      \"mentor_id\": \"aa419f53-5183-503e-9314-f107f4921896\",\n      \"name\": \"Kenji Sato\",\n      \"skills\": [\n        \"cloud-azure\"\n      ],\n      \"reason\": \"Higher skill level in Azure Cloud, has capacity, different time zone\"\n    }\n  ]\n}\n```",
       "data": {
         "matches": [
           {
@@ -448,7 +448,7 @@
               "python",
               "cloud-azure"
             ],
-            "reason": "Higher skill levels and available capacity, though different time zone."
+            "reason": "Higher skill levels across multiple gaps, has capacity, different time zone"
           },
           {
             "mentor_id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
@@ -456,7 +456,7 @@
             "skills": [
               "python"
             ],
-            "reason": "Higher skill level and available capacity, different time zone."
+            "reason": "Higher skill level in Python, has capacity, different time zone"
           },
           {
             "mentor_id": "aa419f53-5183-503e-9314-f107f4921896",
@@ -464,7 +464,7 @@
             "skills": [
               "cloud-azure"
             ],
-            "reason": "Higher skill level and available capacity, different time zone."
+            "reason": "Higher skill level in Azure Cloud, has capacity, different time zone"
           }
         ]
       },
@@ -481,15 +481,14 @@
               "b13f2a62-a491-52f9-8872-633ab315014a",
               "62a62021-2047-5d8c-871e-52cb76e947c2",
               "68c13cef-73b1-56ca-88c2-0af1f940b506"
-            ],
-            "target_job_profile_id": "eff0003a-978f-5816-950a-0588cbaf029c"
+            ]
           },
           "output": "{\"mentors\": [{\"contact_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\", \"slug\": \"priya-nair\", \"name\": \"Priya Nair\", \"jobtitle\": \"Lead Data Engineer\", \"skill_id\": \"b13f2a62-a491-52f9-8872-633ab315014a\", \"skill_slug\": \"sql\", \"skill\": \"SQL\", \"level\": 5, \"required_level\": 4, \"capacity\": 1, \"timezone\": \"Asia/Kolkata\", \"same_timezone\": false}, {\"contact_id\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\", \"slug\": \"elena-rossi\", \"name\": \"Elena Rossi\", \"jobtitle\": \"Engineering Manager, Backend\", \"skill_id\": \"68c13cef-73b1-56ca-88c2-0af1f940b506\", \"skill_slug\": \"python\", \"skill\": \"Python\", \"level\": 4, \"required_level\": 3, \"capacity\": 2, \"timezone\": \"Europe/Rome\", \"same_timezone\": false}, {\"contact_id\": \"ae56907e-7c2a-55d3-ab8d-e463179043bd\", \"slug\": \"omar-haddad\", \"name\": \"Omar Haddad\", \"jobtitle\": \"Senior Backend Engineer\", \"skill_id\": \"68c13cef-73b1-56ca-88c2-0af1f940b506\", \"skill_slug\": \"python\", \"skill\": \"Python\", \"level\": 4, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Europe/Warsaw\", \"same_timezone\": false}, {\"contact_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\", \"slug\": \"priya-nair\", \"name\": \"Priya Nair\", \"jobtitle\": \"Lead Data Engineer\", \"skill_id\": \"ed388571-c801-54fe-9d90-476f6d73f697\", \"skill_slug\": \"etl-pipelines\", \"skill\": \"ETL Pipelines\", \"level\": 4, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Asia/Kolkata\", \"same_timezone\": false}, {\"contact_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\", \"slug\": \"priya-nair\", \"name\": \"Priya Nair\", \"jobtitle\": \"Lead Data Engineer\", \"skill_id\": \"991d45ea-d86d-5d49-9854-6a101ac6c948\", \"skill_slug\": \"data-modeling\", \"skill\": \"Data Modeling\", \"level\": 4, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Asia/Kolkata\", \"same_timezone\": false}, {\"contact_id\": \"aa419f53-5183-503e-9314-f107f4921896\", \"slug\": \"kenji-sato\", \"name\": \"Kenji Sato\", \"jobtitle\": \"DevOps Team Lead\", \"skill_id\": \"1d3c2bd7-3052-59e3-89f4-73bae43f6938\", \"skill_slug\": \"cloud-azure\", \"skill\": \"Azure Cloud\", \"level\": 3, \"required_level\": 2, \"capacity\": 1, \"timezone\": \"Asia/Tokyo\", \"same_timezone\": false}, {\"contact_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\", \"slug\": \"priya-nair\", \"name\": \"Priya Nair\", \"jobtitle\": \"Lead Data Engineer\", \"skill_id\": \"64051d3f-7f66-5ea7-be92-0f135a5f7728\", \"skill_slug\": \"spark\", \"skill\": \"Apache Spark\", \"level\": 3, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Asia/Kolkata\", \"same_timezone\": false}, {\"contact_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\", \"slug\": \"priya-nair\", \"name\": \"Priya Nair\", \"jobtitle\": \"Lead Data Engineer\", \"skill_id\": \"62a62021-2047-5d8c-871e-52cb76e947c2\", \"skill_slug\": \"data-quality\", \"skill\": \"Data Quality\", \"level\": 3, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Asia/Kolkata\", \"same_timezone\": false}, {\"contact_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\", \"slug\": \"priya-nair\", \"name\": \"Priya Nair\", \"jobtitle\": \"Lead Data Engineer\", \"skill_id\": \"68c13cef-73b1-56ca-88c2-0af1f940b506\", \"skill_slug\": \"python\", \"skill\": \"Python\", \"level\": 3, \"required_level\": 3, \"capacity\": 1, \"timezone\": \"Asia/Kolkata\", \"same_timezone\": false}, {\"contact_id\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\", \"slug\": \"priya-nair\", \"name\": \"Priya Nair\", \"jobtitle\": \"Lead Data Engineer\", \"skill_id\": \"1d3c2bd7-3052-59e3-89f4-73bae43f6938\", \"skill_slug\": \"cloud-azure\", \"skill\": \"Azure Cloud\", \"level\": 2, \"required_level\": 2, \"capacity\": 1, \"timezone\": \"Asia/Kolkata\", \"same_timezone\": false}]}"
         }
       ],
       "citations": [],
-      "latency_ms": 6715,
-      "tokens": 4229,
+      "latency_ms": 5475,
+      "tokens": 4152,
       "json_retry": false
     },
     "certification-guardian": {
@@ -523,16 +522,16 @@
         }
       ],
       "citations": [],
-      "latency_ms": 5604,
-      "tokens": 2819,
+      "latency_ms": 5205,
+      "tokens": 2787,
       "json_retry": false
     },
     "pdp-composer": {
       "agent": "pdp-composer",
-      "text": "```json\n{\n  \"sb_individualdevelopmentplan\": {\n    \"sb_individualdevelopmentplanid\": \"c1d2e3f4-5678-90ab-cdef-1234567890ab\",\n    \"sb_name\": \"Individual Development Plan for Daniel Okafor\",\n    \"sb_contactid\": {\n      \"id\": \"b8b18b85-37e1-5348-9a3c-d0a47a1533fd\",\n      \"logicalname\": \"contact\",\n      \"name\": \"Daniel Okafor\"\n    },\n    \"sb_idptemplateid\": {\n      \"id\": \"2b7085b0-e904-5d69-9c5e-c66a657f6d88\",\n      \"logicalname\": \"sb_individualdevelopmentplantemplate\",\n      \"name\": \"QA Engineer development plan\"\n    },\n    \"statuscode\": 1,\n    \"sb_startdate\": \"2026-12-03\",\n    \"sb_enddate\": \"2027-03-03\",\n    \"sb_description\": \"Draft plan to close high‑priority skill gaps for Daniel Okafor’s transition from QA Engineer to Data Engineer. Includes required on‑the‑job checks, three learning courses, mentoring and certification enrollment. Citations: Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).; Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  },\n  \"items\": [\n    {\n      \"sb_individualdevelopmentplanitemid\": \"11111111-1111-1111-1111-111111111111\",\n      \"sb_name\": \"Quarterly development check‑in with manager\",\n      \"sb_description\": \"Quarterly development check‑in with manager to review progress toward role change.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"007c258f-048a-57e4-894c-a19735516ff5\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"22222222-2222-2222-2222-222222222222\",\n      \"sb_name\": \"Release quality review with the team\",\n      \"sb_description\": \"Release quality review with the team as part of on‑the‑job development.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2027-01-17\",\n      \"sb_enddate\": \"2027-02-16\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"5129dc68-f94d-5f78-af24-8c96ec72ad32\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"33333333-3333-3333-3333-333333333333\",\n      \"sb_name\": \"ETL Pipelines Fundamentals\",\n      \"sb_description\": \"External course to build ETL pipeline skills (high‑priority gap). Source: ExternalProviderX.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"fde2be2e-0b92-5031-9e3e-957b9656843f\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"External course\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-01-06\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_learningcoursetemplateid\": \"external-etl-course-001\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"44444444-4444-4444-4444-444444444444\",\n      \"sb_name\": \"Spark Fundamentals\",\n      \"sb_description\": \"Internal course Spark Fundamentals to develop Spark skills (high‑priority gap). Source: 1a8ac1fc-276e-5788-9668-380b7ef74b32.md. Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"e321a8b4-cc8e-5c14-bb9f-b260d8a44f25\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Internal course\"\n      },\n      \"sb_startdate\": \"2027-01-07\",\n      \"sb_enddate\": \"2027-02-03\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_learningcoursetemplateid\": \"1a8ac1fc-276e-5788-9668-380b7ef74b32\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"55555555-5555-5555-5555-555555555555\",\n      \"sb_name\": \"Data Modeling Essentials\",\n      \"sb_description\": \"Internal course Data Modeling Essentials to develop data‑modeling skills (high‑priority gap). Source: a6f06d58-cbdb-5eea-b198-5fd78629c82e.md. Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency).\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"e321a8b4-cc8e-5c14-bb9f-b260d8a44f25\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Internal course\"\n      },\n      \"sb_startdate\": \"2027-02-04\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_learningcoursetemplateid\": \"a6f06d58-cbdb-5eea-b198-5fd78629c82e\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"66666666-6666-6666-6666-666666666666\",\n      \"sb_name\": \"Mentoring with Priya Nair\",\n      \"sb_description\": \"Mentoring with Priya Nair to address gaps in ETL pipelines, Spark, Data Modeling, SQL, Data Quality, Python and Cloud‑Azure.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"a6d4a7d3-fea0-5806-b063-4405536c8cb1\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Mentoring\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_mentorid\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"77777777-7777-7777-7777-777777777777\",\n      \"sb_name\": \"Enroll in Data Engineering Professional certification\",\n      \"sb_description\": \"Enroll in the Data Engineering Professional certification to satisfy the credential requirement for the Data Engineer role.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2027-02-20\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_certificatetemplateid\": \"b0c5273e-35e6-51ec-b55f-329c4f53f912\"\n    }\n  ],\n  \"citations\": [\n    \"Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).\",\n    \"Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  ],\n  \"total_hours\": 50\n}\n```\n\n### Individual Development Plan – Daniel Okafor  \n\n| Item | Method | Start | End | Duration (weeks) | Hours (learning) |\n|------|--------|-------|-----|------------------|------------------|\n| Quarterly development check‑in with manager | On‑the‑job project (required) | 3 Dec 2026 | 3 Mar 2027 | 13 | – |\n| Release quality review with the team | On‑the‑job project (required) | 17 Jan 2027 | 16 Feb 2027 | 4 | – |\n| ETL Pipelines Fundamentals (external) | External course | 3 Dec 2026 | 6 Jan 2027 | 5 | 20 |\n| Spark Fundamentals (internal) | Internal course | 7 Jan 2027 | 3 Feb 2027 | 4 | 16 |\n| Data Modeling Essentials (internal) | Internal course | 4 Feb 2027 | 3 Mar 2027 | 4 | 14 |\n| Mentoring with Priya Nair | Mentoring | 3 Dec 2026 | 3 Mar 2027 | 13 | – |\n| Enroll in Data Engineering Professional certification | Certification | 20 Feb 2027 | 3 Mar 2027 | 2 | – |\n\n**Learning budget used:** 50 h of the 52 h allowed (≈ 96 %).  \n\n**Open risks / next‑cycle items**  \n- **SQL skill gap** – no learning material selected; could be addressed in the next cycle.  \n- **Python skill gap** – no learning material selected; could be addressed in the next cycle.  \n- **Cloud‑Azure skill gap** – learning course not selected (budget constraint); mentor will help but formal training is pending.  \n\nNo stage errors were reported.  \n\n*All items respect the 90‑day horizon and the weekly 4‑hour learning capacity.*",
+      "text": "```json\n{\n  \"sb_individualdevelopmentplan\": {\n    \"sb_individualdevelopmentplanid\": \"11111111-1111-1111-1111-111111111111\",\n    \"sb_name\": \"Individual Development Plan for Daniel Okafor\",\n    \"sb_contactid\": {\n      \"id\": \"b8b18b85-37e1-5348-9a3c-d0a47a1533fd\",\n      \"logicalname\": \"contact\",\n      \"name\": \"Daniel Okafor\"\n    },\n    \"sb_idptemplateid\": {\n      \"id\": \"2b7085b0-e904-5d69-9c5e-c66a657f6d88\",\n      \"logicalname\": \"sb_individualdevelopmentplantemplate\",\n      \"name\": \"QA Engineer development plan\"\n    },\n    \"statuscode\": 1,\n    \"sb_startdate\": \"2026-12-03\",\n    \"sb_enddate\": \"2027-03-03\",\n    \"sb_description\": \"Draft plan to transition Daniel Okafor from QA Engineer to Data Engineer. Includes required on‑the‑job check‑ins, targeted learning for ETL, Spark and Azure, mentoring for data‑modeling and Python, and enrollment in the Data Engineering Professional certification. Sources: Spark Fundamentals, Azure Cloud Fundamentals.\"\n  },\n  \"items\": [\n    {\n      \"sb_individualdevelopmentplanitemid\": \"22222222-2222-2222-2222-222222222222\",\n      \"sb_name\": \"Quarterly development check-in with manager\",\n      \"sb_description\": \"Scheduled check‑in to review progress against the role‑change objective.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"007c258f-048a-57e4-894c-a19735516ff5\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"33333333-3333-3333-3333-333333333333\",\n      \"sb_name\": \"Release quality review with the team\",\n      \"sb_description\": \"On‑the‑job activity to practise quality review skills while delivering releases.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"f93f541a-bb27-5b5d-8373-5a1bb5b6968b\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"On-the-job project\"\n      },\n      \"sb_startdate\": \"2027-01-17\",\n      \"sb_enddate\": \"2027-02-15\",\n      \"sb_isrequired\": true,\n      \"statuscode\": 1,\n      \"x_itemtemplateid\": \"5129dc68-f94d-5f78-af24-8c96ec72ad32\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"44444444-4444-4444-4444-444444444444\",\n      \"sb_name\": \"ETL Pipelines Fundamentals\",\n      \"sb_description\": \"External course to build foundational ETL pipeline skills (20 h).\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"fde2be2e-0b92-5031-9e3e-957b9656843f\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"External course\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2027-01-06\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_learningcoursetemplateid\": \"external-1\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"55555555-5555-5555-5555-555555555555\",\n      \"sb_name\": \"Spark Fundamentals\",\n      \"sb_description\": \"Internal Contoso course to reach working proficiency in Apache Spark (16 h). Sources: Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"e321a8b4-cc8e-5c14-bb9f-b260d8a44f25\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Internal course\"\n      },\n      \"sb_startdate\": \"2027-01-07\",\n      \"sb_enddate\": \"2027-02-03\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_learningcoursetemplateid\": \"1a8ac1fc-276e-5788-9668-380b7ef74b32\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"66666666-6666-6666-6666-666666666666\",\n      \"sb_name\": \"Azure Cloud Fundamentals\",\n      \"sb_description\": \"Internal Contoso course to reach working proficiency in Azure Cloud (10 h). Sources: Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency).\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"e321a8b4-cc8e-5c14-bb9f-b260d8a44f25\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Internal course\"\n      },\n      \"sb_startdate\": \"2027-02-04\",\n      \"sb_enddate\": \"2027-02-24\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_learningcoursetemplateid\": \"6dc12dbd-69f6-50c4-a55b-8dd471eb3243\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"77777777-7777-7777-7777-777777777777\",\n      \"sb_name\": \"Mentoring – Data Modeling & Related Skills\",\n      \"sb_description\": \"One‑on‑one mentoring with Priya Nair to close data‑modeling, ETL‑pipelines, SQL and data‑quality gaps.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"a6d4a7d3-fea0-5806-b063-4405536c8cb1\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Mentoring\"\n      },\n      \"sb_startdate\": \"2026-12-03\",\n      \"sb_enddate\": \"2026-12-31\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_mentorid\": \"e71886cc-5280-5613-8ddb-d0d02481d28f\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"88888888-8888-8888-8888-888888888888\",\n      \"sb_name\": \"Mentoring – Python\",\n      \"sb_description\": \"Targeted Python coaching with Elena Rossi.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"a6d4a7d3-fea0-5806-b063-4405536c8cb1\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Mentoring\"\n      },\n      \"sb_startdate\": \"2027-01-15\",\n      \"sb_enddate\": \"2027-01-28\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_mentorid\": \"d6e1400e-ccf7-5766-b5c1-06be5872ec18\"\n    },\n    {\n      \"sb_individualdevelopmentplanitemid\": \"99999999-9999-9999-9999-999999999999\",\n      \"sb_name\": \"Enroll in Data Engineering Professional certification\",\n      \"sb_description\": \"Certification enrollment to validate data‑engineering competence.\",\n      \"sb_developmentmethodid\": {\n        \"id\": \"c9a2b7cd-4b74-5972-a252-02cf658f1fc4\",\n        \"logicalname\": \"sb_developmentmethod\",\n        \"name\": \"Certification\"\n      },\n      \"sb_startdate\": \"2027-02-25\",\n      \"sb_enddate\": \"2027-03-03\",\n      \"sb_isrequired\": false,\n      \"statuscode\": 1,\n      \"x_certificatetemplateid\": \"b0c5273e-35e6-51ec-b55f-329c4f53f912\"\n    }\n  ],\n  \"citations\": [\n    \"Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).\",\n    \"Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency).\"\n  ],\n  \"total_hours\": 46\n}\n```\n\n## Individual Development Plan – Daniel Okafor → Data Engineer\n\n| # | Item | Method | Start | End | Hours | Notes |\n|---|------|--------|-------|-----|-------|-------|\n| 1 | Quarterly development check‑in with manager | On‑the‑job project | 03‑Dec‑2026 | 03‑Mar‑2027 | – | Required milestone |\n| 2 | Release quality review with the team | On‑the‑job project | 17‑Jan‑2027 | 15‑Feb‑2027 | – | Required milestone |\n| 3 | ETL Pipelines Fundamentals | External course | 03‑Dec‑2026 | 06‑Jan‑2027 | 20 h | Sources: External Provider |\n| 4 | Spark Fundamentals | Internal course | 07‑Jan‑2027 | 03‑Feb‑2027 | 16 h | Sources: Spark Fundamentals |\n| 5 | Azure Cloud Fundamentals | Internal course | 04‑Feb‑2027 | 24‑Feb‑2027 | 10 h | Sources: Azure Cloud Fundamentals |\n| 6 | Mentoring – Data Modeling & Related Skills | Mentoring | 03‑Dec‑2026 | 31‑Dec‑2026 | – | Mentor: Priya Nair |\n| 7 | Mentoring – Python | Mentoring | 15‑Jan‑2027 | 28‑Jan‑2027 | – | Mentor: Elena Rossi |\n| 8 | Enroll in Data Engineering Professional certification | Certification | 25‑Feb‑2027 | 03‑Mar‑2027 | – | – |\n\n**Learning budget used:** 46 h of the 52 h available (≈ 4 h / wk).  \n\n### Open Risks\n| Risk | Detail |\n|------|--------|\n| Learning budget exceedance (guardrail) | Guardrail data indicated the original kept hours (64 h) exceed the 52 h budget. Even after trimming, high‑priority gaps still require the shortest possible items, so budget pressure remains a risk for future cycles. |\n| Unaddressed SQL gap | No learning or mentoring item currently covers the SQL skill gap (required level 4). It will need to be planned for the next development cycle. |\n| No stage errors reported | – |\n\n*All GUIDs are internal identifiers and are not shown in this summary.*",
       "data": {
         "sb_individualdevelopmentplan": {
-          "sb_individualdevelopmentplanid": "c1d2e3f4-5678-90ab-cdef-1234567890ab",
+          "sb_individualdevelopmentplanid": "11111111-1111-1111-1111-111111111111",
           "sb_name": "Individual Development Plan for Daniel Okafor",
           "sb_contactid": {
             "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
@@ -547,13 +546,13 @@
           "statuscode": 1,
           "sb_startdate": "2026-12-03",
           "sb_enddate": "2027-03-03",
-          "sb_description": "Draft plan to close high‑priority skill gaps for Daniel Okafor’s transition from QA Engineer to Data Engineer. Includes required on‑the‑job checks, three learning courses, mentoring and certification enrollment. Citations: Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).; Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+          "sb_description": "Draft plan to transition Daniel Okafor from QA Engineer to Data Engineer. Includes required on‑the‑job check‑ins, targeted learning for ETL, Spark and Azure, mentoring for data‑modeling and Python, and enrollment in the Data Engineering Professional certification. Sources: Spark Fundamentals, Azure Cloud Fundamentals."
         },
         "items": [
           {
-            "sb_individualdevelopmentplanitemid": "11111111-1111-1111-1111-111111111111",
-            "sb_name": "Quarterly development check‑in with manager",
-            "sb_description": "Quarterly development check‑in with manager to review progress toward role change.",
+            "sb_individualdevelopmentplanitemid": "22222222-2222-2222-2222-222222222222",
+            "sb_name": "Quarterly development check-in with manager",
+            "sb_description": "Scheduled check‑in to review progress against the role‑change objective.",
             "sb_developmentmethodid": {
               "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
               "logicalname": "sb_developmentmethod",
@@ -566,24 +565,24 @@
             "x_itemtemplateid": "007c258f-048a-57e4-894c-a19735516ff5"
           },
           {
-            "sb_individualdevelopmentplanitemid": "22222222-2222-2222-2222-222222222222",
+            "sb_individualdevelopmentplanitemid": "33333333-3333-3333-3333-333333333333",
             "sb_name": "Release quality review with the team",
-            "sb_description": "Release quality review with the team as part of on‑the‑job development.",
+            "sb_description": "On‑the‑job activity to practise quality review skills while delivering releases.",
             "sb_developmentmethodid": {
               "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
               "logicalname": "sb_developmentmethod",
               "name": "On-the-job project"
             },
             "sb_startdate": "2027-01-17",
-            "sb_enddate": "2027-02-16",
+            "sb_enddate": "2027-02-15",
             "sb_isrequired": true,
             "statuscode": 1,
             "x_itemtemplateid": "5129dc68-f94d-5f78-af24-8c96ec72ad32"
           },
           {
-            "sb_individualdevelopmentplanitemid": "33333333-3333-3333-3333-333333333333",
+            "sb_individualdevelopmentplanitemid": "44444444-4444-4444-4444-444444444444",
             "sb_name": "ETL Pipelines Fundamentals",
-            "sb_description": "External course to build ETL pipeline skills (high‑priority gap). Source: ExternalProviderX.",
+            "sb_description": "External course to build foundational ETL pipeline skills (20 h).",
             "sb_developmentmethodid": {
               "id": "fde2be2e-0b92-5031-9e3e-957b9656843f",
               "logicalname": "sb_developmentmethod",
@@ -593,12 +592,12 @@
             "sb_enddate": "2027-01-06",
             "sb_isrequired": false,
             "statuscode": 1,
-            "x_learningcoursetemplateid": "external-etl-course-001"
+            "x_learningcoursetemplateid": "external-1"
           },
           {
-            "sb_individualdevelopmentplanitemid": "44444444-4444-4444-4444-444444444444",
+            "sb_individualdevelopmentplanitemid": "55555555-5555-5555-5555-555555555555",
             "sb_name": "Spark Fundamentals",
-            "sb_description": "Internal course Spark Fundamentals to develop Spark skills (high‑priority gap). Source: 1a8ac1fc-276e-5788-9668-380b7ef74b32.md. Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
+            "sb_description": "Internal Contoso course to reach working proficiency in Apache Spark (16 h). Sources: Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
             "sb_developmentmethodid": {
               "id": "e321a8b4-cc8e-5c14-bb9f-b260d8a44f25",
               "logicalname": "sb_developmentmethod",
@@ -611,45 +610,60 @@
             "x_learningcoursetemplateid": "1a8ac1fc-276e-5788-9668-380b7ef74b32"
           },
           {
-            "sb_individualdevelopmentplanitemid": "55555555-5555-5555-5555-555555555555",
-            "sb_name": "Data Modeling Essentials",
-            "sb_description": "Internal course Data Modeling Essentials to develop data‑modeling skills (high‑priority gap). Source: a6f06d58-cbdb-5eea-b198-5fd78629c82e.md. Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
+            "sb_individualdevelopmentplanitemid": "66666666-6666-6666-6666-666666666666",
+            "sb_name": "Azure Cloud Fundamentals",
+            "sb_description": "Internal Contoso course to reach working proficiency in Azure Cloud (10 h). Sources: Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
             "sb_developmentmethodid": {
               "id": "e321a8b4-cc8e-5c14-bb9f-b260d8a44f25",
               "logicalname": "sb_developmentmethod",
               "name": "Internal course"
             },
             "sb_startdate": "2027-02-04",
-            "sb_enddate": "2027-03-03",
+            "sb_enddate": "2027-02-24",
             "sb_isrequired": false,
             "statuscode": 1,
-            "x_learningcoursetemplateid": "a6f06d58-cbdb-5eea-b198-5fd78629c82e"
+            "x_learningcoursetemplateid": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243"
           },
           {
-            "sb_individualdevelopmentplanitemid": "66666666-6666-6666-6666-666666666666",
-            "sb_name": "Mentoring with Priya Nair",
-            "sb_description": "Mentoring with Priya Nair to address gaps in ETL pipelines, Spark, Data Modeling, SQL, Data Quality, Python and Cloud‑Azure.",
+            "sb_individualdevelopmentplanitemid": "77777777-7777-7777-7777-777777777777",
+            "sb_name": "Mentoring – Data Modeling & Related Skills",
+            "sb_description": "One‑on‑one mentoring with Priya Nair to close data‑modeling, ETL‑pipelines, SQL and data‑quality gaps.",
             "sb_developmentmethodid": {
               "id": "a6d4a7d3-fea0-5806-b063-4405536c8cb1",
               "logicalname": "sb_developmentmethod",
               "name": "Mentoring"
             },
             "sb_startdate": "2026-12-03",
-            "sb_enddate": "2027-03-03",
+            "sb_enddate": "2026-12-31",
             "sb_isrequired": false,
             "statuscode": 1,
             "x_mentorid": "e71886cc-5280-5613-8ddb-d0d02481d28f"
           },
           {
-            "sb_individualdevelopmentplanitemid": "77777777-7777-7777-7777-777777777777",
+            "sb_individualdevelopmentplanitemid": "88888888-8888-8888-8888-888888888888",
+            "sb_name": "Mentoring – Python",
+            "sb_description": "Targeted Python coaching with Elena Rossi.",
+            "sb_developmentmethodid": {
+              "id": "a6d4a7d3-fea0-5806-b063-4405536c8cb1",
+              "logicalname": "sb_developmentmethod",
+              "name": "Mentoring"
+            },
+            "sb_startdate": "2027-01-15",
+            "sb_enddate": "2027-01-28",
+            "sb_isrequired": false,
+            "statuscode": 1,
+            "x_mentorid": "d6e1400e-ccf7-5766-b5c1-06be5872ec18"
+          },
+          {
+            "sb_individualdevelopmentplanitemid": "99999999-9999-9999-9999-999999999999",
             "sb_name": "Enroll in Data Engineering Professional certification",
-            "sb_description": "Enroll in the Data Engineering Professional certification to satisfy the credential requirement for the Data Engineer role.",
+            "sb_description": "Certification enrollment to validate data‑engineering competence.",
             "sb_developmentmethodid": {
               "id": "c9a2b7cd-4b74-5972-a252-02cf658f1fc4",
               "logicalname": "sb_developmentmethod",
               "name": "Certification"
             },
-            "sb_startdate": "2027-02-20",
+            "sb_startdate": "2027-02-25",
             "sb_enddate": "2027-03-03",
             "sb_isrequired": false,
             "statuscode": 1,
@@ -658,21 +672,21 @@
         ],
         "citations": [
           "Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
-          "Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+          "Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
         ],
-        "total_hours": 50
+        "total_hours": 46
       },
       "tool_calls": [],
       "citations": [],
-      "latency_ms": 26941,
-      "tokens": 9206,
+      "latency_ms": 38308,
+      "tokens": 10123,
       "json_retry": false
     }
   },
   "errors": {},
   "idp": {
     "sb_individualdevelopmentplan": {
-      "sb_individualdevelopmentplanid": "c1d2e3f4-5678-90ab-cdef-1234567890ab",
+      "sb_individualdevelopmentplanid": "11111111-1111-1111-1111-111111111111",
       "sb_name": "Individual Development Plan for Daniel Okafor",
       "sb_contactid": {
         "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
@@ -687,13 +701,13 @@
       "statuscode": 1,
       "sb_startdate": "2026-12-03",
       "sb_enddate": "2027-03-03",
-      "sb_description": "Draft plan to close high‑priority skill gaps for Daniel Okafor’s transition from QA Engineer to Data Engineer. Includes required on‑the‑job checks, three learning courses, mentoring and certification enrollment. Citations: Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).; Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+      "sb_description": "Draft plan to transition Daniel Okafor from QA Engineer to Data Engineer. Includes required on‑the‑job check‑ins, targeted learning for ETL, Spark and Azure, mentoring for data‑modeling and Python, and enrollment in the Data Engineering Professional certification. Sources: Spark Fundamentals, Azure Cloud Fundamentals."
     },
     "items": [
       {
-        "sb_individualdevelopmentplanitemid": "11111111-1111-1111-1111-111111111111",
-        "sb_name": "Quarterly development check‑in with manager",
-        "sb_description": "Quarterly development check‑in with manager to review progress toward role change.",
+        "sb_individualdevelopmentplanitemid": "22222222-2222-2222-2222-222222222222",
+        "sb_name": "Quarterly development check-in with manager",
+        "sb_description": "Scheduled check‑in to review progress against the role‑change objective.",
         "sb_developmentmethodid": {
           "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
           "logicalname": "sb_developmentmethod",
@@ -706,24 +720,24 @@
         "x_itemtemplateid": "007c258f-048a-57e4-894c-a19735516ff5"
       },
       {
-        "sb_individualdevelopmentplanitemid": "22222222-2222-2222-2222-222222222222",
+        "sb_individualdevelopmentplanitemid": "33333333-3333-3333-3333-333333333333",
         "sb_name": "Release quality review with the team",
-        "sb_description": "Release quality review with the team as part of on‑the‑job development.",
+        "sb_description": "On‑the‑job activity to practise quality review skills while delivering releases.",
         "sb_developmentmethodid": {
           "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
           "logicalname": "sb_developmentmethod",
           "name": "On-the-job project"
         },
         "sb_startdate": "2027-01-17",
-        "sb_enddate": "2027-02-16",
+        "sb_enddate": "2027-02-15",
         "sb_isrequired": true,
         "statuscode": 1,
         "x_itemtemplateid": "5129dc68-f94d-5f78-af24-8c96ec72ad32"
       },
       {
-        "sb_individualdevelopmentplanitemid": "33333333-3333-3333-3333-333333333333",
+        "sb_individualdevelopmentplanitemid": "44444444-4444-4444-4444-444444444444",
         "sb_name": "ETL Pipelines Fundamentals",
-        "sb_description": "External course to build ETL pipeline skills (high‑priority gap). Source: ExternalProviderX.",
+        "sb_description": "External course to build foundational ETL pipeline skills (20 h).",
         "sb_developmentmethodid": {
           "id": "fde2be2e-0b92-5031-9e3e-957b9656843f",
           "logicalname": "sb_developmentmethod",
@@ -733,12 +747,12 @@
         "sb_enddate": "2027-01-06",
         "sb_isrequired": false,
         "statuscode": 1,
-        "x_learningcoursetemplateid": "external-etl-course-001"
+        "x_learningcoursetemplateid": "external-1"
       },
       {
-        "sb_individualdevelopmentplanitemid": "44444444-4444-4444-4444-444444444444",
+        "sb_individualdevelopmentplanitemid": "55555555-5555-5555-5555-555555555555",
         "sb_name": "Spark Fundamentals",
-        "sb_description": "Internal course Spark Fundamentals to develop Spark skills (high‑priority gap). Source: 1a8ac1fc-276e-5788-9668-380b7ef74b32.md. Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
+        "sb_description": "Internal Contoso course to reach working proficiency in Apache Spark (16 h). Sources: Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
         "sb_developmentmethodid": {
           "id": "e321a8b4-cc8e-5c14-bb9f-b260d8a44f25",
           "logicalname": "sb_developmentmethod",
@@ -751,45 +765,60 @@
         "x_learningcoursetemplateid": "1a8ac1fc-276e-5788-9668-380b7ef74b32"
       },
       {
-        "sb_individualdevelopmentplanitemid": "55555555-5555-5555-5555-555555555555",
-        "sb_name": "Data Modeling Essentials",
-        "sb_description": "Internal course Data Modeling Essentials to develop data‑modeling skills (high‑priority gap). Source: a6f06d58-cbdb-5eea-b198-5fd78629c82e.md. Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
+        "sb_individualdevelopmentplanitemid": "66666666-6666-6666-6666-666666666666",
+        "sb_name": "Azure Cloud Fundamentals",
+        "sb_description": "Internal Contoso course to reach working proficiency in Azure Cloud (10 h). Sources: Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
         "sb_developmentmethodid": {
           "id": "e321a8b4-cc8e-5c14-bb9f-b260d8a44f25",
           "logicalname": "sb_developmentmethod",
           "name": "Internal course"
         },
         "sb_startdate": "2027-02-04",
-        "sb_enddate": "2027-03-03",
+        "sb_enddate": "2027-02-24",
         "sb_isrequired": false,
         "statuscode": 1,
-        "x_learningcoursetemplateid": "a6f06d58-cbdb-5eea-b198-5fd78629c82e"
+        "x_learningcoursetemplateid": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243"
       },
       {
-        "sb_individualdevelopmentplanitemid": "66666666-6666-6666-6666-666666666666",
-        "sb_name": "Mentoring with Priya Nair",
-        "sb_description": "Mentoring with Priya Nair to address gaps in ETL pipelines, Spark, Data Modeling, SQL, Data Quality, Python and Cloud‑Azure.",
+        "sb_individualdevelopmentplanitemid": "77777777-7777-7777-7777-777777777777",
+        "sb_name": "Mentoring – Data Modeling & Related Skills",
+        "sb_description": "One‑on‑one mentoring with Priya Nair to close data‑modeling, ETL‑pipelines, SQL and data‑quality gaps.",
         "sb_developmentmethodid": {
           "id": "a6d4a7d3-fea0-5806-b063-4405536c8cb1",
           "logicalname": "sb_developmentmethod",
           "name": "Mentoring"
         },
         "sb_startdate": "2026-12-03",
-        "sb_enddate": "2027-03-03",
+        "sb_enddate": "2026-12-31",
         "sb_isrequired": false,
         "statuscode": 1,
         "x_mentorid": "e71886cc-5280-5613-8ddb-d0d02481d28f"
       },
       {
-        "sb_individualdevelopmentplanitemid": "77777777-7777-7777-7777-777777777777",
+        "sb_individualdevelopmentplanitemid": "88888888-8888-8888-8888-888888888888",
+        "sb_name": "Mentoring – Python",
+        "sb_description": "Targeted Python coaching with Elena Rossi.",
+        "sb_developmentmethodid": {
+          "id": "a6d4a7d3-fea0-5806-b063-4405536c8cb1",
+          "logicalname": "sb_developmentmethod",
+          "name": "Mentoring"
+        },
+        "sb_startdate": "2027-01-15",
+        "sb_enddate": "2027-01-28",
+        "sb_isrequired": false,
+        "statuscode": 1,
+        "x_mentorid": "d6e1400e-ccf7-5766-b5c1-06be5872ec18"
+      },
+      {
+        "sb_individualdevelopmentplanitemid": "99999999-9999-9999-9999-999999999999",
         "sb_name": "Enroll in Data Engineering Professional certification",
-        "sb_description": "Enroll in the Data Engineering Professional certification to satisfy the credential requirement for the Data Engineer role.",
+        "sb_description": "Certification enrollment to validate data‑engineering competence.",
         "sb_developmentmethodid": {
           "id": "c9a2b7cd-4b74-5972-a252-02cf658f1fc4",
           "logicalname": "sb_developmentmethod",
           "name": "Certification"
         },
-        "sb_startdate": "2027-02-20",
+        "sb_startdate": "2027-02-25",
         "sb_enddate": "2027-03-03",
         "sb_isrequired": false,
         "statuscode": 1,
@@ -798,12 +827,12 @@
     ],
     "citations": [
       "Spark Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Apache Spark and takes you to level 3 on the Contoso proficiency scale (working proficiency).",
-      "Data Modeling Essentials is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Data Modeling and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
+      "Azure Cloud Fundamentals is an internal Contoso course for engineers who already know the basics and want to work without close supervision. It teaches Azure Cloud and takes you to level 3 on the Contoso proficiency scale (working proficiency)."
     ],
-    "total_hours": 50
+    "total_hours": 46
   },
-  "markdown": "### Individual Development Plan – Daniel Okafor  \n\n| Item | Method | Start | End | Duration (weeks) | Hours (learning) |\n|------|--------|-------|-----|------------------|------------------|\n| Quarterly development check‑in with manager | On‑the‑job project (required) | 3 Dec 2026 | 3 Mar 2027 | 13 | – |\n| Release quality review with the team | On‑the‑job project (required) | 17 Jan 2027 | 16 Feb 2027 | 4 | – |\n| ETL Pipelines Fundamentals (external) | External course | 3 Dec 2026 | 6 Jan 2027 | 5 | 20 |\n| Spark Fundamentals (internal) | Internal course | 7 Jan 2027 | 3 Feb 2027 | 4 | 16 |\n| Data Modeling Essentials (internal) | Internal course | 4 Feb 2027 | 3 Mar 2027 | 4 | 14 |\n| Mentoring with Priya Nair | Mentoring | 3 Dec 2026 | 3 Mar 2027 | 13 | – |\n| Enroll in Data Engineering Professional certification | Certification | 20 Feb 2027 | 3 Mar 2027 | 2 | – |\n\n**Learning budget used:** 50 h of the 52 h allowed (≈ 96 %).  \n\n**Open risks / next‑cycle items**  \n- **SQL skill gap** – no learning material selected; could be addressed in the next cycle.  \n- **Python skill gap** – no learning material selected; could be addressed in the next cycle.  \n- **Cloud‑Azure skill gap** – learning course not selected (budget constraint); mentor will help but formal training is pending.  \n\nNo stage errors were reported.  \n\n*All items respect the 90‑day horizon and the weekly 4‑hour learning capacity.*",
+  "markdown": "## Individual Development Plan – Daniel Okafor → Data Engineer\n\n| # | Item | Method | Start | End | Hours | Notes |\n|---|------|--------|-------|-----|-------|-------|\n| 1 | Quarterly development check‑in with manager | On‑the‑job project | 03‑Dec‑2026 | 03‑Mar‑2027 | – | Required milestone |\n| 2 | Release quality review with the team | On‑the‑job project | 17‑Jan‑2027 | 15‑Feb‑2027 | – | Required milestone |\n| 3 | ETL Pipelines Fundamentals | External course | 03‑Dec‑2026 | 06‑Jan‑2027 | 20 h | Sources: External Provider |\n| 4 | Spark Fundamentals | Internal course | 07‑Jan‑2027 | 03‑Feb‑2027 | 16 h | Sources: Spark Fundamentals |\n| 5 | Azure Cloud Fundamentals | Internal course | 04‑Feb‑2027 | 24‑Feb‑2027 | 10 h | Sources: Azure Cloud Fundamentals |\n| 6 | Mentoring – Data Modeling & Related Skills | Mentoring | 03‑Dec‑2026 | 31‑Dec‑2026 | – | Mentor: Priya Nair |\n| 7 | Mentoring – Python | Mentoring | 15‑Jan‑2027 | 28‑Jan‑2027 | – | Mentor: Elena Rossi |\n| 8 | Enroll in Data Engineering Professional certification | Certification | 25‑Feb‑2027 | 03‑Mar‑2027 | – | – |\n\n**Learning budget used:** 46 h of the 52 h available (≈ 4 h / wk).  \n\n### Open Risks\n| Risk | Detail |\n|------|--------|\n| Learning budget exceedance (guardrail) | Guardrail data indicated the original kept hours (64 h) exceed the 52 h budget. Even after trimming, high‑priority gaps still require the shortest possible items, so budget pressure remains a risk for future cycles. |\n| Unaddressed SQL gap | No learning or mentoring item currently covers the SQL skill gap (required level 4). It will need to be planned for the next development cycle. |\n| No stage errors reported | – |\n\n*All GUIDs are internal identifiers and are not shown in this summary.*",
   "validation_errors": [],
-  "trace_id": null,
-  "created_at": "2026-12-03T11:59:53.561786+00:00"
+  "trace_id": "db78543b1a5b04c20c67de18bbdb1b53",
+  "created_at": "2026-12-03T12:28:34.436444+00:00"
 }

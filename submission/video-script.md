@@ -59,7 +59,7 @@ Before you record:
 - "One skill has no internal course. It is ETL pipelines."
 - "The curator uses the external catalog for this gap. It says so in the plan."
 - "Daniel already completed some testing courses. The plan does not repeat them."
-- "The plan is 30 hours."
+- "The plan is 46 hours."
 
 ## 3:35 to 4:25. Demo 3: Sofia, certificate watch
 
@@ -100,9 +100,9 @@ Before you record:
 - "Foundry evaluators check groundedness, relevance, coherence, task adherence and tool call accuracy."
 - "The first run found two problems. Sofia's plan had 88 hours against a 52-hour budget. And a completed course came back."
 - "I fixed this in code, not only in the prompt."
-- "After the fix, every plan fits the budget. Groundedness and relevance are 5."
+- "After the fix, 19 of 20 plans fit the budget. Groundedness and relevance are 5."
 - "Tool call accuracy went from 2.75 to 5. The traces showed a duplicate tool call in the gap analyst. I removed it."
-- "There is a cost. Gap coverage fell from 0.97 to 0.89. The hour cap drops low-priority gaps."
+- "There is a cost. Gap coverage on high-priority gaps is 0.94 over all 20 cases. The hour cap drops low-priority gaps."
 - "I am honest about this. LLM judge scores vary between runs."
 
 ## 6:15 to 7:00. Reflection

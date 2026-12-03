@@ -33,3 +33,36 @@ a gap analyst without get_idp_template, and a de-duplicated hour count.
 - `gap_coverage` now measures only HIGH-priority gaps (gap of 2 or more levels), as in spec section 6.2. `gap_coverage_all` keeps the old all-gaps measure for information. The "after" numbers come from a replay of the saved live runs with the new evaluators.
 - `no_completed_recommended` now matches reference ids (item x_ fields, ids in the description except cited library file names) and exact titles. It no longer matches names inside free text. This removes the Sofia false positive: her `Cloud Security Path` item cites the library file of the completed course `cloud-security-basics`. Sofia completed 10 of the 24 path hours (42%), so the path is a valid recommendation.
 - The guard now keeps the shortest item for every high-priority gap, even over budget (`over_budget: true` in the report; the composer states it as a risk). Then it fills the budget in priority order.
+
+## Final full run (20 cases, live, 2026-12-03)
+
+All 20 dataset rows were run live (agents regenerated, results sent to Foundry). Evaluators are the ones in the definitions above.
+
+| Metric | Mean (20 cases) |
+|---|---|
+| no_invented_ids | 1.0 |
+| gap_coverage (high-priority gaps) | 0.935 |
+| gap_coverage_all (all gaps, informational) | 0.868 |
+| cert_coverage | 1.0 |
+| within_time_budget (computed hours) | 0.95 (mean computed plan 29.1 h, budget 52 h) |
+| no_completed_recommended | 1.0 |
+| error_handled | 1.0 |
+| groundedness | 5.0 |
+| relevance | 5.0 |
+| coherence | 4.947 |
+| task_adherence | 1.0 |
+| tool_call_accuracy | 5.0 |
+
+Cases below target: 5 of 20.
+
+- `persona-maya-chen`: gap_coverage 0.75. High-priority gap `distributed-systems` has no item (hour cap).
+- `contact-grace-adeyemi`: gap_coverage 0.8 (`code-review` missing) and within_time_budget 0. The plan is 92 h against a 52 h budget.
+- `edge-no-internal-course`: gap_coverage 0.6. `data-modeling` and `etl-pipelines` have no item. This case has no internal course for them.
+- `edge-no-mentor-capacity`: gap_coverage 0.8. `code-review` has no item.
+- `edge-full-name`: gap_coverage 0.75. `distributed-systems` has no item.
+
+Notes:
+
+- Single live runs vary. Maya, Daniel and Sofia were run again after this evaluation for the demo (Maya 48 h, Daniel 46 h, Sofia 24 h; all validation OK). Daniel was 40 h inside the evaluation run.
+- The 92 h plan for Grace is the one budget miss. The cause was not analysed in this run (the guard can keep the shortest item per high-priority gap even over budget).
+- LLM-judge scores are single-run signals.
