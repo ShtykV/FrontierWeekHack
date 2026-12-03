@@ -73,5 +73,5 @@ Re-run, live, on the affected cases only (`contact-grace-adeyemi`, `persona-sofi
 Notes:
 
 - Single live runs vary. Maya, Daniel and Sofia were run again after this evaluation for the demo (Maya 48 h, Daniel 46 h, Sofia 24 h; all validation OK). Daniel was 40 h inside the evaluation run.
-- The 92 h plan for Grace is the one budget miss. The cause was not analysed in this run (the guard can keep the shortest item per high-priority gap even over budget).
+- The 92 h plan for Grace is the one budget miss. Cause (found afterwards): the guard keeps the shortest item of each of Grace's five high-priority gaps even over budget, and the curator offered long paths; see the fix note below.
 - LLM-judge scores are single-run signals.

@@ -167,7 +167,7 @@ def test_guard_base_hours_reduce_budget_and_renewals_always_kept():
     learning, report = orchestrator.guard_learning(cid, {"items": items}, gaps, base_ids=existing)
     kept = [i["item_id"] for i in learning["items"]]
     assert renew in kept and big not in kept
-    assert report["budget_hours"] == round(52 - base_h, 1)
+    assert report["budget_hours"] == max(0.0, round(52 - base_h, 1))
     assert report["over_budget"] == (budget.plan_hours(existing + kept) > 52)
 
 
@@ -213,3 +213,27 @@ def test_cert_watch_error_stage_and_budget_check():
                              runner, object())
     assert "no profile" in run.errors["certification-guardian"]
     assert "h planned, budget" in run.errors["budget-check"]
+
+
+def test_guard_existing_idp_over_budget_clamps_remaining():
+    cid = resolve_contact("maya-chen")["contactid"]  # 52 h
+    existing = [_cid(t, s) for t, s in _PATHS]
+    assert budget.plan_hours(existing) > 52
+    renew = _cid("sb_learningcoursetemplate", "code-review-practices")
+    other = _cid("sb_learningcoursetemplate", "mentoring-skills")
+    learning, report = orchestrator.guard_learning(
+        cid, {"items": [_item("Cert A", renew), _item("x", other)]},
+        [{"skill": "Cert A", "priority": "high"}], base_ids=existing)
+    assert [i["item_id"] for i in learning["items"]] == [renew]
+    assert report["over_budget"] is True and report["budget_hours"] == 0.0
+
+
+def test_guard_dedupes_shared_shortest_and_skips_unknown_ids():
+    cid = resolve_contact("maya-chen")["contactid"]
+    p = _cid("sb_learningpathtemplate", "data-engineering-path")
+    ghost = "00000000-0000-4000-8000-0000000000aa"
+    gaps = [{"skill": "g1", "priority": "high"}, {"skill": "g2", "priority": "high"}]
+    learning, _ = orchestrator.guard_learning(
+        cid, {"items": [_item("g1", p), _item("g2", p), _item("g2", ghost)]}, gaps)
+    assert [i["item_id"] for i in learning["items"]].count(p) == 1
+    assert ghost not in [i["item_id"] for i in learning["items"][:1]]

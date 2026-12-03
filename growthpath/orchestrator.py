@@ -177,7 +177,10 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict],
         if rank.get(gap, 2) != 0:
             continue
         options = [i for i in ordered if str(i.get("gap_skill")).lower() == gap]
-        best = min(options, key=lambda i: budget.item_hours(i.get("item_id")))
+        known = [i for i in options if budget.item_hours(i.get("item_id")) > 0]  # unknown id = 0 h: last resort
+        best = min(known or options, key=lambda i: budget.item_hours(i.get("item_id")))
+        if str(best.get("item_id")).lower() in {str(k).lower() for k in kept_ids}:
+            continue  # already kept for another high gap
         kept_items.append(best)
         kept_ids.append(best.get("item_id"))
     # Pass 2: fill the remaining budget in priority order.
@@ -197,7 +200,7 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict],
     total = budget.plan_hours(base + kept_ids)
     out = {**(learning or {}), "items": kept_items}
     report = {"dropped_completed": dropped_completed, "dropped_over_budget": dropped_over,
-              "kept_hours": round(total - base_hours, 1), "budget_hours": round(limit - base_hours, 1),
+              "kept_hours": round(total - base_hours, 1), "budget_hours": max(0.0, round(limit - base_hours, 1)),
               "over_budget": total > limit}
     if base:
         report["existing_hours"] = base_hours
@@ -237,7 +240,7 @@ def make_stage(run: PdpRun, runner, client, cid: str):
     return stage
 
 
-def budget_check(run: PdpRun, guard: dict, existing: dict | None = None) -> None:
+def budget_check(run: PdpRun, guard: dict) -> None:
     """Record run.errors['budget-check'] when the composed plan exceeds the horizon budget unflagged."""
     if run.idp is None or guard.get("over_budget"):
         return
