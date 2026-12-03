@@ -61,6 +61,15 @@ Cases below target: 5 of 20.
 - `edge-no-mentor-capacity`: gap_coverage 0.8. `code-review` has no item.
 - `edge-full-name`: gap_coverage 0.75. `distributed-systems` has no item.
 
+### Fix after the final run: Grace over budget and cert-watch checks
+
+Cause of the 92 h plan for `contact-grace-adeyemi`: Grace has five high-priority gaps, and the guardrail keeps the shortest item of every high-priority gap even over budget (coverage wins). The curator offered long paths (36 h and 48 h) for two of them. The guardrail reported `over_budget` (kept 92 h, budget 52 h) and the composer followed it. The composer did not add items, and the hour computation was correct. Two related defects were also fixed: an item that is kept for one gap was listed as dropped when the curator repeated it for another gap, and cert watch ignored the hours already in the IDP.
+
+Changes: cert watch sends the real profile GUID to the guardian, an agent answer with only an `error` key is a stage error, cert watch guards with the remaining budget, and a post-compose `budget-check` records plans over budget that the guard did not flag.
+
+Re-run, live, on the affected cases only (`contact-grace-adeyemi`, `persona-sofia-novak`): no_invented_ids 1.0, within_time_budget 1.0, cert_coverage 1.0. Grace computed 36 h against 52 h (earlier on-demand run 50 h, after cert watch 50 h). Sofia 24 h. Grace gap_coverage 0.6 (`observability`, `code-review` have no item); the curator output changes from run to run. The other 18 cases were not re-run.
+
+
 Notes:
 
 - Single live runs vary. Maya, Daniel and Sofia were run again after this evaluation for the demo (Maya 48 h, Daniel 46 h, Sofia 24 h; all validation OK). Daniel was 40 h inside the evaluation run.
