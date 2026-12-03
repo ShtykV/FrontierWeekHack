@@ -1,0 +1,185 @@
+"""PDP orchestrator: gap analyst -> (curator, mentor, guardian) -> composer -> validation."""
+
+import argparse
+import contextvars
+import json
+import re
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+
+from growthpath import config
+from growthpath.runtime import AgentRun, StageError, run_agent
+from growthpath.tools import TOOLS, get_idp_template, resolve_contact
+from growthpath.tracing import current_trace_id, setup_tracing, stage_span
+from growthpath.validation import validate_idp_draft
+
+GAP, CURATOR, MENTOR, GUARDIAN, COMPOSER = (
+    "skills-gap-analyst", "learning-curator", "mentor-matcher",
+    "certification-guardian", "pdp-composer")
+
+# Each agent gets only the tools it needs (file_search for the library is an agent-side tool).
+AGENT_TOOLS = {
+    GAP: ("get_employee_profile", "get_skill_gaps"),
+    CURATOR: ("find_internal_learning", "search_external_catalog"),
+    MENTOR: ("find_mentors",),
+    GUARDIAN: ("get_employee_certificates", "get_certification_requirements"),
+    COMPOSER: (),
+}
+_FENCE_RE = re.compile(r"```json\s*.*?```", re.DOTALL | re.IGNORECASE)
+
+
+@dataclass
+class PdpRun:
+    contact_id: str
+    target_job_profile_id: str | None
+    stages: dict[str, AgentRun | None] = field(default_factory=dict)
+    errors: dict[str, str] = field(default_factory=dict)
+    idp: dict | None = None
+    markdown: str = ""
+    validation_errors: list[str] = field(default_factory=list)
+    trace_id: str | None = None
+    created_at: str = ""
+
+
+def _tools_for(agent: str) -> dict:
+    return {n: TOOLS[n] for n in AGENT_TOOLS[agent]}
+
+
+def _markdown(text: str) -> str:
+    """Text after the last fenced JSON block (the whole text if there is none)."""
+    last = None
+    for last in _FENCE_RE.finditer(text or ""):
+        pass
+    return (text[last.end():] if last else (text or "")).strip()
+
+
+def _block(label: str, value) -> str:
+    return f"{label}: {value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)}"
+
+
+def _set_stage_attrs(span, run: AgentRun) -> None:
+    span.set_attribute("growthpath.latency_ms", run.latency_ms)
+    span.set_attribute("growthpath.tokens", run.tokens)
+    span.set_attribute("growthpath.json_retry", run.json_retry)
+    span.set_attribute("growthpath.tool_call_count", len(run.tool_calls))
+    span.set_attribute("growthpath.citation_count", len(run.citations))
+
+
+def _openai_client():
+    from azure.ai.projects import AIProjectClient
+    from azure.identity import DefaultAzureCredential
+
+    return AIProjectClient(endpoint=config.settings()["PROJECT_CONNECTION_STRING"],
+                           credential=DefaultAzureCredential()).get_openai_client()
+
+
+def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
+                 runner=run_agent, parallel: bool = True, openai_client=None) -> PdpRun:
+    contact = resolve_contact(employee)  # LookupError before any agent is called
+    cid = contact["contactid"]
+    run = PdpRun(contact_id=cid, target_job_profile_id=target_job_profile_id,
+                 created_at=datetime.now(timezone.utc).isoformat())
+    client = openai_client if openai_client is not None else _openai_client()
+
+    def stage(name: str, input_text: str, **attrs) -> AgentRun | None:
+        with stage_span(name, employee=cid, **attrs) as span:
+            try:
+                result = runner(client, name, input_text, _tools_for(name))
+            except StageError as exc:
+                run.errors[name] = str(exc)
+                result = None
+            except Exception as exc:  # a stage must never take the whole run down
+                run.errors[name] = f"Stage '{name}' failed: {type(exc).__name__}: {exc}"
+                result = None
+            if result is None:
+                span.set_attribute("growthpath.error", run.errors[name])
+            else:
+                _set_stage_attrs(span, result)
+            run.stages[name] = result
+            return result
+
+    with stage_span("generate", employee=cid, parallel=parallel) as root:
+        run.trace_id = current_trace_id()
+        base = [_block("EMPLOYEE_ID", cid),
+                _block("TARGET_JOB_PROFILE_ID", target_job_profile_id or "none")]
+
+        gap = stage(GAP, "\n".join(base))
+        if gap is None:
+            return run
+        gaps = gap.data.get("gaps") or []
+        root.set_attribute("growthpath.gap_count", len(gaps))
+        with_gaps = "\n".join(base + [_block("GAPS_JSON", gap.data)])
+
+        names = [CURATOR, MENTOR, GUARDIAN] if gaps else [GUARDIAN]
+        for n in (CURATOR, MENTOR, GUARDIAN):
+            run.stages.setdefault(n, None)
+        if parallel and len(names) > 1:
+            with ThreadPoolExecutor(max_workers=3) as pool:
+                futures = [pool.submit(contextvars.copy_context().run, stage, n, with_gaps)
+                           for n in names]
+                for f in futures:
+                    f.result()
+        else:
+            for n in names:
+                stage(n, with_gaps)
+
+        profile_id = (target_job_profile_id or (contact.get("sb_jobprofileid") or {}).get("id")
+                      or gap.data.get("job_profile_id"))
+        template = get_idp_template(profile_id) if profile_id else json.dumps(
+            {"error": "no job profile for template"})
+        parts = base + [
+            _block("GAPS_JSON", gap.data),
+            _block("LEARNING_JSON", run.stages[CURATOR].data if run.stages.get(CURATOR) else {}),
+            _block("MENTORS_JSON", run.stages[MENTOR].data if run.stages.get(MENTOR) else {}),
+            _block("CERTIFICATIONS_JSON", run.stages[GUARDIAN].data if run.stages.get(GUARDIAN) else {}),
+            _block("IDP_TEMPLATE_JSON", template),
+            _block("AS_OF_DATE", config.AS_OF_DATE.isoformat()),
+            "RULE: include every template item exactly once; do not add a template item twice.",
+        ]
+        if run.errors:
+            parts.append(_block("STAGE_ERRORS", dict(run.errors)))
+        composed = stage(COMPOSER, "\n".join(parts))
+        if composed is None:
+            return run
+
+        run.idp = composed.data
+        run.markdown = _markdown(composed.text)
+        run.validation_errors = validate_idp_draft(composed.data, cid)
+        root.set_attribute("growthpath.item_count", len(composed.data.get("items") or []))
+        root.set_attribute("growthpath.validation_error_count", len(run.validation_errors))
+    return run
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="python -m growthpath.orchestrator")
+    ap.add_argument("--employee", required=True)
+    ap.add_argument("--target")
+    ap.add_argument("--sequential", action="store_true")
+    args = ap.parse_args(argv)
+    try:
+        resolve_contact(args.employee)
+    except LookupError as exc:
+        print(exc)
+        return 2
+    setup_tracing()
+    run = generate_pdp(args.employee, args.target, parallel=not args.sequential)
+    if run.markdown:
+        print(run.markdown)
+    for name, err in run.errors.items():
+        print(f"ERROR {name}: {err}")
+    if run.idp is None:
+        print("Validation: not run (no plan produced)")
+    elif run.validation_errors:
+        print("Validation: FAILED")
+        for e in run.validation_errors:
+            print(f"- {e}")
+    else:
+        print("Validation: OK")
+    print(f"Trace ID: {run.trace_id}")
+    return 0 if run.idp is not None else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

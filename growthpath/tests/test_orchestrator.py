@@ -1,0 +1,114 @@
+import json
+import threading
+
+import pytest
+
+from growthpath import orchestrator
+from growthpath.orchestrator import generate_pdp
+from growthpath.runtime import AgentRun, StageError
+from growthpath.tools import resolve_contact
+
+GAP = {"employee_id": "x", "target_role": "Senior", "gaps": [{"skill": "System design"}]}
+NO_GAP = {"employee_id": "x", "target_role": "Senior", "gaps": []}
+BAD_DRAFT = {"sb_individualdevelopmentplan": {"statuscode": 1,
+             "sb_contactid": {"id": "00000000-0000-0000-0000-00000000dead"}},
+             "items": [{"statuscode": 1, "x_itemtemplateid": "nope"}], "citations": [], "total_hours": 1}
+
+
+class Fake:
+    def __init__(self, gap=GAP, fail=(), draft=BAD_DRAFT):
+        self.calls, self.inputs, self.fail, self.gap, self.draft = [], {}, set(fail), gap, draft
+        self.threads = {}
+        self.lock = threading.Lock()
+
+    def __call__(self, client, agent, text, tools):
+        with self.lock:
+            self.calls.append(agent)
+            self.inputs[agent] = text
+        if agent in self.fail:
+            raise StageError(agent, "boom")
+        if agent == "skills-gap-analyst":
+            data = self.gap
+        elif agent == "pdp-composer":
+            data = self.draft
+            return AgentRun(agent, "```json\n" + json.dumps(data) + "\n```\n# Plan\nHello", data)
+        else:
+            data = {"items": []}
+        return AgentRun(agent, json.dumps(data), data)
+
+
+def test_generate_calls_stages_in_order_sequential():
+    f = Fake()
+    generate_pdp("maya-chen", runner=f, parallel=False, openai_client=object())
+    assert f.calls == ["skills-gap-analyst", "learning-curator", "mentor-matcher",
+                       "certification-guardian", "pdp-composer"]
+
+
+def test_generate_parallel_runs_all_and_composer_last():
+    f = Fake()
+    run = generate_pdp("maya-chen", runner=f, openai_client=object())
+    assert f.calls[0] == "skills-gap-analyst" and f.calls[-1] == "pdp-composer"
+    assert len(f.calls) == 5
+    assert run.markdown.startswith("# Plan")
+    assert run.trace_id is None or len(run.trace_id) == 32
+
+
+def test_generate_skips_specialists_when_no_gaps():
+    f = Fake(gap=NO_GAP)
+    generate_pdp("maya-chen", runner=f, parallel=False, openai_client=object())
+    assert f.calls == ["skills-gap-analyst", "certification-guardian", "pdp-composer"]
+
+
+def test_specialist_failure_is_recorded_and_composer_runs():
+    f = Fake(fail={"mentor-matcher"})
+    run = generate_pdp("maya-chen", runner=f, parallel=False, openai_client=object())
+    assert "mentor-matcher" in run.errors
+    assert run.stages["mentor-matcher"] is None
+    assert "pdp-composer" in f.calls
+    assert "STAGE_ERRORS" in f.inputs["pdp-composer"]
+
+
+def test_gap_failure_means_no_idp():
+    f = Fake(fail={"skills-gap-analyst"})
+    run = generate_pdp("maya-chen", runner=f, openai_client=object())
+    assert run.idp is None and "skills-gap-analyst" in run.errors
+    assert f.calls == ["skills-gap-analyst"]
+
+
+def test_composer_failure_means_no_idp():
+    f = Fake(fail={"pdp-composer"})
+    run = generate_pdp("maya-chen", runner=f, parallel=False, openai_client=object())
+    assert run.idp is None and "pdp-composer" in run.errors
+
+
+def test_validation_errors_attached():
+    run = generate_pdp("maya-chen", runner=Fake(), parallel=False, openai_client=object())
+    assert run.validation_errors
+    assert run.idp is not None
+
+
+def test_unknown_employee_raises_before_any_agent():
+    f = Fake()
+    with pytest.raises(LookupError):
+        generate_pdp("nobody", runner=f, openai_client=object())
+    assert f.calls == []
+
+
+def test_cli_unknown_employee_exit_2(capsys):
+    assert orchestrator.main(["--employee", "nobody"]) == 2
+    assert "employee not found" in capsys.readouterr().out
+
+
+def test_parallel_stages_share_trace(monkeypatch):
+    from opentelemetry import trace
+    from opentelemetry.sdk.trace import TracerProvider
+    seen = {}
+    trace.set_tracer_provider(TracerProvider())
+
+    def runner(client, agent, text, tools):
+        seen[agent] = trace.get_current_span().get_span_context().trace_id
+        return Fake()(client, agent, text, tools)
+
+    generate_pdp("maya-chen", runner=runner, openai_client=object())
+    assert len({seen[a] for a in ("learning-curator", "mentor-matcher", "certification-guardian")}) == 1
+    assert seen["learning-curator"] == seen["skills-gap-analyst"] != 0
