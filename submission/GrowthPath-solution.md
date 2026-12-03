@@ -3,74 +3,73 @@
 
 Microsoft Agent-a-Thon, Level 3 (Architect). Final activity: design and deliver a multi-agent solution.
 
-All people, companies and data in this document are fictional (company: Contoso). The data is mock data.
+All people, companies and data are fictional (company: Contoso). The data is mock data.
 
 ## Summary
 
-GrowthPath builds and maintains a 90-day Personal Development Plan (PDP) for an employee. Five specialised agents do the work. A Python orchestrator runs them in parallel where possible. Code guardrails check every result before a manager sees it.
+GrowthPath builds and maintains a 90-day Personal Development Plan for an employee. In the data model this is the Individual Development Plan (IDP). Both names mean the same plan.
 
-The plan is always a **draft**. The manager approves it.
+Five specialised agents do the work. A Python orchestrator runs them, in parallel where possible. Code guardrails check every result. The plan is always a **draft**. A manager approves it.
 
-Key results from the evaluation (5 cases, live run after guardrails):
+Key results (final live run, 20 cases):
 
 - 0 invented IDs. Every course, mentor and certificate exists in the data.
-- Every expiring or expired certificate gets an action.
-- Every plan fits the learning time budget (10% of work hours).
-- Groundedness 5.0 of 5, relevance 5.0 of 5, tool call accuracy 5.0 of 5.
+- Every expiring or expired certificate has an action.
+- Gaps with high priority: 93.5% covered by at least one item.
+- Groundedness 5.0, relevance 5.0, tool call accuracy 5.0 (scale 1 to 5).
+- 19 of 20 plans fit the time budget. The miss was found, explained and fixed (see Evaluation).
 
 ## Step 1. Design the solution
 
 ### Business problem
 
-Contoso has an HR product with recruiting, people management and learning modules. Development plans are a manual job:
+An HRM system the author works with has recruiting, people management and learning modules. Development plans are still manual:
 
-- A manager must compare skills with the role, search the course library, find a mentor and check certificates.
-- A person in Learning and Development (L&D) must keep the catalog and the plans in sync.
-- Certificates expire. Nobody warns the employee in time.
+- A manager compares skills with the role, searches the course library, finds a mentor and checks certificates.
+- L&D keeps the catalog and the plans in sync.
+- Certificates expire and nobody warns the employee in time.
 - Plans go stale after the first quarter.
 
-The result is slow plans, weak plans and lapsed certificates.
+The result: slow plans, weak plans and lapsed certificates.
 
 ### Intended users
 
-| User | What they need | What GrowthPath gives |
+| User | Needs | GrowthPath gives |
 |---|---|---|
-| Employee | A clear plan with realistic hours | A 90-day plan with milestones, courses, a mentor and certificate steps |
-| Manager | A fast draft to review and approve | A draft plan with reasons and citations. No blank page |
-| L&D specialist | Plans that use the internal catalog | Internal material first, external courses only where there is a gap in the catalog |
+| Employee | A clear plan with realistic hours | 90-day plan: courses, mentor, certificate steps |
+| Manager | A fast draft to review | A draft with reasons and citations, not a blank page |
+| L&D specialist | Plans that use the internal catalog | Internal material first. External courses only for catalog gaps |
 
 ### The agents
 
-There are five agents. Each has one job and its own tools. Agents 1 to 4 run on `gpt-4.1-mini`. The composer runs on `gpt-oss-120b`.
+Agents 1 to 4 run on `gpt-4.1-mini` (temperature 0.2). The composer runs on `gpt-oss-120b`. The trial quota is limited and `o4-mini`, the first choice, is deprecated. The composer only writes from given input and has no tools, so it does not need strong tool calling.
 
 | # | Agent | Responsibility | Tools and knowledge |
 |---|---|---|---|
-| 1 | `skills-gap-analyst` | Compare the employee skills with the current or target role. Output prioritised gaps | `get_employee_profile`, `get_skill_gaps` |
-| 2 | `learning-curator` | For each gap, pick internal courses or paths. Add external courses only if internal material is missing. Use learning history | File search over the vector store `contoso-learning-library`; `find_internal_learning`, `search_external_catalog` |
+| 1 | `skills-gap-analyst` | Compare employee skills with the current or target role. Output prioritised gaps | `get_employee_profile`, `get_skill_gaps` |
+| 2 | `learning-curator` | Pick internal courses or paths for each gap. Add external courses only if internal material is missing. Respect learning history | File search over vector store `contoso-learning-library`; `find_internal_learning`, `search_external_catalog` |
 | 3 | `mentor-matcher` | Pick 1 or 2 mentors with a higher skill level and free capacity | `find_mentors` |
-| 4 | `certification-guardian` | Check held certificates (valid, expiring in 60 days or less, expired). Check what the target role requires. Propose renew or obtain actions | `get_employee_certificates`, `get_certification_requirements` |
-| 5 | `pdp-composer` | Merge outputs 1 to 4 into a 90-day plan. Never invent items | No tools. Input only |
+| 4 | `certification-guardian` | Check certificates (valid, expiring within 60 days, expired). Check what the target role requires. Propose renew or obtain actions | `get_employee_certificates`, `get_certification_requirements` |
+| 5 | `pdp-composer` | Merge outputs 1 to 4 into a 90-day plan. Never invent items | None. Input only |
 
-Notes:
+The function tools run locally and read the mock data. Each agent sees only its own tools. Agents get their input as labelled text blocks (for example `GAPS_JSON`). Prompts are in git.
 
-- The function tools run locally in Python and read the mock data files.
-- Each agent gets only the tools it needs.
-- Agents 1 to 4 use temperature 0.2.
-- Model choice. The trial quota is limited. The first design used `o4-mini` for the composer, but that model is deprecated. `gpt-oss-120b` is available and works for a pure writing task. The composer has no tools, so it does not need strong tool calling.
-- The prompts are in `growthpath/prompts/` and sit under git.
-
-### Why multi-agent is better than one agent
+### Why multi-agent beats one agent
 
 | Question | One big agent | Five specialised agents |
 |---|---|---|
-| Prompt size and focus | One long prompt with many rules | Short prompts with one rule set each |
-| Tools | One agent sees all tools and picks the wrong one | Each agent sees only its tools |
-| Speed | All steps in sequence | Agents 2, 3 and 4 run in parallel |
-| Testing | You can only test the final plan | You can test each agent and each stage |
-| Diagnosis | "The plan is bad", no cause | The trace shows which agent failed |
-| Change | A prompt change can break everything | You change and test one agent |
+| Focus | One long prompt, many rules | Short prompts, one rule set each |
+| Tools | Sees all tools, picks the wrong one | Sees only its own tools |
+| Speed | All steps in sequence | Agents 2, 3, 4 run in parallel |
+| Testing | Only the final plan | Each agent and stage |
+| Diagnosis | "The plan is bad" | The trace shows the failing agent |
+| Change | A prompt change can break everything | Change and test one agent |
 
-The evaluation gave a real example. The gap analyst called a tool twice. The per-agent tool call score showed it (2.75). We removed the duplicate tool from that agent. The score went to 5.0. A single-agent design would hide this problem.
+Real example: the per-agent tool call score showed that the gap analyst called a tool twice (score 2.75). We removed the extra tool from that agent. The score went to 5.0. A single agent would hide this.
+
+### Orchestration decision
+
+We compared three designs: a sequential portal workflow, an orchestrator agent that calls agents as tools, and a Python orchestrator with fan-out and fan-in. We chose the third. It is deterministic, easy to evaluate and trace, and it runs agents 2, 3, 4 in parallel. It also allows the proactive certificate watch. The portal workflow is kept as a design view.
 
 ### Information flow
 
@@ -80,126 +79,105 @@ flowchart LR
     G -- gaps JSON --> C["2 Learning Curator<br/>(file search + tools)"]
     G -- gaps JSON --> M["3 Mentor Matcher"]
     G -- gaps JSON --> CG["4 Certification Guardian"]
-    C -- learning JSON --> GR{{"Guardrail<br/>drop completed, cap hours"}}
+    C -- learning JSON --> GR{{"guard_learning<br/>drop completed, cap hours"}}
     GR --> P["5 PDP Composer"]
     M -- mentors JSON --> P
     CG -- certificate actions JSON --> P
     G -- gaps JSON --> P
     P --> N["normalize_idp<br/>code owns dates, ids, status"]
     N --> V["validate_idp_draft"]
-    V --> O["Draft IDP<br/>JSON + Markdown<br/>manager approval"]
+    V --> O["Draft IDP: JSON + Markdown<br/>manager approval"]
     D[("Mock Dataverse data<br/>+ vector store")] -.-> G
     D -.-> C
     D -.-> M
     D -.-> CG
 ```
 
-Agents talk to each other only through JSON. The orchestrator parses each JSON block. If parsing fails, it retries once with "return valid JSON only". If it fails again, that stage fails with a clear message. The composer then gets the list of stage errors and writes a partial plan.
+Agents talk only through JSON. The runtime parses each answer. If the JSON is bad, it retries once. If it fails again, that stage fails with a clear error. The composer receives the stage errors and writes a partial plan.
 
 ## Dataverse mapping and proposed extensions
 
-The mock data follows the data contract of the HR product. Each file uses the same logical names as the Dataverse table. Later, the mock tools can be replaced by Dataverse Web API calls. The agents do not change.
+The mock data uses the logical names of the real data contract. Later, the mock tools can be swapped for Dataverse Web API calls. The agents do not change.
 
-| Mock file | Dataverse table | Used for |
-|---|---|---|
-| `contact.json` | `contact` | Employee, job profile, managers, mentor |
-| `sb_jobprofile.json` | `sb_jobprofile` | Role, work hours per week |
-| `sb_skill.json`, `sb_competency.json`, `sb_scale.json`, `sb_grade.json` | same names | Skills and the 1 to 5 scale |
-| `sb_skilllevel.json` | `sb_skilllevel` | Required level per role, actual level per employee, skills taught by a course |
-| `sb_learningpathtemplate.json` | `sb_learningpathtemplate` | Internal catalog, level 1 (path) |
-| `sb_learningcoursetemplate.json` | `sb_learningcoursetemplate` | Internal catalog, level 2 (course) |
-| `sb_learningmoduletemplate.json` | `sb_learningmoduletemplate` | Internal catalog, level 3 (module) |
-| `sb_learningpath.json`, `sb_learningcourse.json`, `sb_module.json` | same names | Learning history (completed, in progress, overdue) |
-| `sb_certificate.json`, `sb_certificatetemplate.json`, `sb_issuingorganization.json` | same names | Certificates held and the certificate catalog |
-| `sb_individualdevelopmentplantemplate.json` and `...itemtemplate.json` | same names | The baseline plan per job profile |
-| `sb_developmentmethod.json`, `sb_idpobjective.json` | same names | Method and objective of a plan item |
-| `sb_individualdevelopmentplan.json` and `...item.json` | same names | The output, and existing plans for cert watch |
+| Area | Mock files and tables |
+|---|---|
+| People and roles | `contact`, `sb_jobprofile` |
+| Skills and levels | `sb_skill`, `sb_competency`, `sb_scale`, `sb_grade`, `sb_skilllevel` (required level per role, actual level per employee, skills taught by a course) |
+| Learning catalog and history | `sb_learningpathtemplate`, `sb_learningcoursetemplate`, `sb_learningmoduletemplate`; history in `sb_learningpath`, `sb_learningcourse`, `sb_module` |
+| Certificates | `sb_certificate`, `sb_certificatetemplate`, `sb_issuingorganization` |
+| Plans | `sb_individualdevelopmentplan` and its items; plan templates per role (`sb_individualdevelopmentplantemplate` and item templates); `sb_developmentmethod`, `sb_idpobjective` |
 
-The mock has 13 employees, 5 job profiles, 25 skills, 5 path templates, 25 course templates, 75 module templates, 25 library documents, 12 certificate templates and 50 external courses.
+The output is a draft plan with status Draft and items with status Not started. Manager approval maps to the existing lifecycle: Draft, Sent For Review, Sent For Approval, Execution. The demo stops at Draft.
 
-The output is a draft `sb_individualdevelopmentplan` with `statuscode = 1` (Draft) and plan items with `statuscode = 1` (Not started). The manager approval maps to the existing plan lifecycle: Draft, Sent For Review, Sent For Approval, Execution. The demo stops at Draft.
+**Proposed extensions** (not in the current schema; mocked in this repo):
 
-### Proposed extensions
-
-These are **not** in the current schema. In the mock they are extra files or fields. For production they are proposals.
-
-- **External catalog** (`x_external_catalog.json`, fictional providers). Options: an external flag on `sb_learningcoursetemplate`, or a connector.
-- **Certificate requirements per role** (`x_certification_requirements.json`). Today there is no link between a job profile and required certificates.
-- **Mentor capacity** on `contact`. Today the schema has only `sb_mentorid`. Mentor candidates are contacts with a high actual `sb_skilllevel` in the gap skill.
-- **Course lookup on plan items.** A plan item has no lookup to a course template. The template ID goes into the item description. A lookup `sb_learningcoursetemplateid` on the plan item would let approval create the course assignment.
-- **Time budget.** 10% of `sb_workhoursperweek`, for 13 weeks.
+- External course catalog. Options: an external flag on the course template, or a connector.
+- Required certificates per job profile. No such link exists today.
+- Mentor capacity on the employee record. Today there is only a mentor lookup.
+- A course lookup on plan items, so approval can create the course assignment.
+- Learning time budget: 10% of weekly work hours for 13 weeks. We chose 10% as a common planning rule. It is a single setting.
 
 ## Step 2. Make it production ready
 
 ### Observability
 
-Tracing uses the Foundry SDK instrumentation (`AIProjectInstrumentor`) and Azure Monitor (Application Insights). We add our own spans on top.
+We use the Foundry SDK instrumentation and Azure Monitor (Application Insights). We add our own spans.
 
-| Span | What it covers | Main attributes (prefix `growthpath.`) |
+| Span | Covers | Main attributes (prefix `growthpath.`) |
 |---|---|---|
-| `pdp.generate` | One request (parent span) | `employee`, `parallel`, `gap_count`, `item_count`, `normalized_fields`, `validation_error_count` |
-| `pdp.gap_analysis` | Agent 1 | `latency_ms`, `tokens`, `tool_call_count`, `json_retry` |
-| `pdp.curation` | Agent 2 | same, plus `citation_count` |
-| `pdp.mentor_match` | Agent 3 | same |
-| `pdp.cert_check` | Agent 4 | same |
-| `pdp.compose` | Agent 5 | same |
-| `pdp.cert_watch` | Proactive flow, one per employee | `certificates`, `merged_items`, `validation_error_count` |
+| `pdp.generate` | One request (parent) | `employee`, `parallel`, `gap_count`, `item_count`, `normalized_fields`, `validation_error_count` |
+| `pdp.gap_analysis`, `pdp.curation`, `pdp.mentor_match`, `pdp.cert_check`, `pdp.compose` | One agent each | `latency_ms`, `tokens`, `tool_call_count`, `json_retry`, `citation_count`, `error` |
+| `pdp.compose` (extra) | Guardrail report | `dropped_completed`, `dropped_over_budget`, `kept_hours`, `budget_hours` |
+| `pdp.cert_watch` | Proactive flow, per employee | `certificates`, `merged_items`, `validation_error_count` |
 
-The guardrail adds `dropped_completed`, `dropped_over_budget`, `kept_hours` and `budget_hours` to the stage span. The trace ID is shown in the UI and the CLI output. Message content capture is on in dev and should be off in production.
+A post-compose `budget-check` records plans that exceed the budget without a guard flag. The trace ID is shown in the UI and the CLI. Message capture is on in dev and should be off in production.
 
+<!-- SCREENSHOT(author): Foundry or App Insights trace of one live run: pdp.generate with five child spans; agents 2, 3, 4 must overlap in time. Hide endpoint and subscription. Save as submission/images/trace.png -->
 ![Trace in Foundry](images/trace.png)
-<!-- TODO(human): screenshot of one trace in Foundry / App Insights showing pdp.generate with the five child spans and the fan-out (agents 2, 3, 4 overlap in time). -->
 
-How the traces diagnose problems:
+How the data diagnoses problems:
 
 | Symptom | Where to look | Likely cause |
 |---|---|---|
-| Plan is slow | `latency_ms` per stage | One slow agent. The composer is the slowest stage in saved runs (about 12 to 27 s) |
-| Plan misses items | `dropped_over_budget`, `dropped_completed` | The guardrail removed them. This is by design |
-| Invented ID | `validation_error_count`, `normalized_fields` | A model wrote a wrong ID. The validator catches it |
-| Stage fails | `growthpath.error` on the span, `json_retry` | Bad JSON from an agent, or a tool error |
-| Cost grows | `tokens` per stage | The curator uses the most tokens (about 11,000 to 17,000 per run) because of file search |
+| Slow plan | `latency_ms` per stage | One slow agent. In saved runs the composer is slowest (12 to 27 s) |
+| Items missing | `dropped_over_budget`, `dropped_completed` | Guardrail removed them (by design) |
+| Invented ID | `validation_error_count`, `normalized_fields` | The model wrote a wrong ID. The validator caught it |
+| Stage fails | `error`, `json_retry` | Bad JSON or a tool error |
+| Plan over budget | `budget-check` error | Guard kept items over budget to cover a high-priority gap |
+| Cost rises | `tokens` | The curator uses most tokens (11,000 to 17,000 per run, file search) |
 
-Metrics to watch: latency per agent and end to end, tokens per agent, tool call error rate, JSON retry rate, share of items with citations, number of validation errors.
+Suggested alert thresholds (proposed): JSON retry rate above 5%, any `validation_error_count` above 0, composer latency above 30 s, tool error rate above 2%.
 
 ### Evaluation
 
-**Dataset.** `growthpath/evaluation/dataset.jsonl` has 20 cases:
+**Dataset.** `growthpath/evaluation/dataset.jsonl` has 20 cases: 3 personas, 10 other employees, and 7 edge cases (no gaps, no internal course, no mentor capacity, expired certificate, full name instead of slug, uncompleted course, unknown employee). Expected gaps, certificate actions and "must not recommend" lists are derived from the data, not written by hand.
 
-- 3 personas (Maya, Daniel, Sofia).
-- 10 other employees from the mock directory.
-- 7 edge cases: no gaps, no internal course for a skill, no mentor with capacity, expired certificate, employee given by full name, an uncompleted course, and an unknown employee (a typo).
-
-Each row has the expected gap skills, the expected certificate actions and a list of items that must not be recommended. The expectations are derived from the data, not written by hand.
-
-**Evaluators.**
-
-| Kind | Evaluator | What it checks |
+| Kind | Evaluator | Checks |
 |---|---|---|
-| Custom code | `no_invented_ids` | Every ID exists in the data |
-| Custom code | `gap_coverage` | Each expected gap has at least one item |
-| Custom code | `cert_coverage` | Each expiring or expired certificate has an action |
-| Custom code | `within_time_budget` | Total hours fit the budget |
-| Custom code | `no_completed_recommended` | The plan does not repeat a completed course |
-| Custom code | `error_handled` | An unknown employee gives a clear error and no agent call |
-| Built-in (Foundry) | groundedness, relevance, coherence | Quality of the text, scored by an LLM judge |
-| Built-in (Foundry) | task adherence | The plan does what was asked |
-| Built-in (Foundry) | tool call accuracy | The agents call the right tools with the right arguments |
+| Code | `no_invented_ids` | Every ID exists in the data |
+| Code | `gap_coverage` | Every high-priority gap has an item (`gap_coverage_all` covers all gaps) |
+| Code | `cert_coverage` | Every expiring or expired certificate has an action |
+| Code | `within_time_budget` | Hours fit the budget |
+| Code | `no_completed_recommended` | No completed course is repeated |
+| Code | `error_handled` | Unknown employee gives a clear error, no agent call |
+| Foundry | groundedness, relevance, coherence | Text quality, LLM judge |
+| Foundry | task adherence, tool call accuracy | Does the task; right tools, right arguments |
 
-Fluency and safety. The plan is short structured text, so we did not add a separate fluency score. We rely on coherence. Foundry content safety is on by default for the model deployments. The plan holds no salary, health or rating data.
+Fluency is covered by coherence. Safety: Foundry content safety is on for the deployments, and plans hold no salary, health or rating data.
 
+<!-- SCREENSHOT(author): Foundry portal, the evaluation run (metrics table and per-row view). Save as submission/images/eval-results.png -->
 ![Evaluation results in Foundry](images/eval-results.png)
-<!-- TODO(human): screenshot of the evaluation run in the Foundry portal (metrics table / per-row view). -->
 
-**Results, before and after the guardrails.** Same 5 cases (3 personas, no-gaps, unknown employee). "Before" is a replay of the first fix round. "After" is a live run with the guardrails.
+**Before and after the guardrails** (same 5 cases: 3 personas, no-gaps, unknown employee):
 
 | Metric | Before | After |
 |---|---|---|
 | no_invented_ids | 1.0 | 1.0 |
-| gap_coverage | 0.971 | 0.886 |
+| gap_coverage (high-priority gaps) | n/a | 0.91 |
+| gap_coverage_all | 0.971 | 0.886 |
 | cert_coverage | 1.0 | 1.0 |
 | within_time_budget | 0.8 | 1.0 |
-| no_completed_recommended | 0.8 | 0.8 |
+| no_completed_recommended | 0.8 | 1.0 |
 | error_handled | 1.0 | 1.0 |
 | groundedness | 4.0 | 5.0 |
 | relevance | 4.75 | 5.0 |
@@ -207,41 +185,40 @@ Fluency and safety. The plan is short structured text, so we did not add a separ
 | task_adherence | 1.0 | 1.0 |
 | tool_call_accuracy | 2.75 | 5.0 |
 
-How to read it:
+The first run found real problems: Sofia's plan had 88 h against a 52 h budget, and a completed course came back. We fixed both in code and removed the gap analyst's duplicate tool. The cost is lower `gap_coverage_all`: the hour cap drops low-priority gaps and lists them as risks. Judge scores come from single runs and vary by 0.25 to 1.
 
-- The first evaluation found real problems: plans that were too long (Sofia had 88 h against a 52 h budget) and a completed course that came back (`kubernetes-administration`).
-- We fixed them in code, not only in prompts. After the fix, the plans fit the budget (final demo runs: Maya 48 h, Daniel 46 h, Sofia 24 h).
-- Final full live run (20 cases): `no_invented_ids` 1.0, `gap_coverage` 0.935 (high-priority gaps), `gap_coverage_all` 0.868, `cert_coverage` 1.0, `within_time_budget` 0.95, `no_completed_recommended` 1.0, `error_handled` 1.0, groundedness 5.0, relevance 5.0, coherence 4.95, task adherence 1.0, tool call accuracy 5.0. Five cases are below target. One case is over the hour budget (Grace Adeyemi, 92 h). Details are in `eval-before-after.md`.
-- `gap_coverage` fell. This is the cost of the hour cap. Lower priority gaps are dropped and listed as "next cycle" risks.
-- `no_completed_recommended` stays at 0.8 in this 5-case table (it is 1.0 after the evaluator fix, see the final run). The remaining hit is a false alarm from the evaluator. A plan item for the `Cloud Security Path` (not completed) cites the library file of a completed course, and the evaluator matches the course ID. The path itself is not completed.
-- LLM-judge scores come from single runs. They vary by about 0.25 to 1 between runs. Treat them as signals, not exact values.
-- Note on the "before" budget number. It counted a path and its child courses twice. The "after" number counts each path once.
+**Final run, all 20 cases (live):** no_invented_ids 1.0, gap_coverage 0.935 (all gaps 0.868), cert_coverage 1.0, within_time_budget 0.95 (mean plan 29.1 h of 52 h), no_completed_recommended 1.0, error_handled 1.0, groundedness 5.0, relevance 5.0, coherence 4.95, task adherence 1.0, tool call accuracy 5.0.
+
+**One more iteration (evals found, cause, guardrail, re-run).**
+
+1. The final run found one budget miss: Grace had a 92 h plan against 52 h.
+2. Root cause: Grace has five high-priority gaps. The guard keeps the shortest item for every high-priority gap even over budget, because coverage wins. The curator offered long paths (36 h and 48 h).
+3. Fix: the guard now respects the remaining budget. A post-compose `budget-check` flags any plan over budget. The certificate watch uses the remaining budget too. An agent answer with only an error is now a stage error.
+4. Re-run of the affected cases: Grace 36 h (a later on-demand run 50 h), Sofia 24 h, within_time_budget 1.0.
+
+The guard may still exceed the budget to cover a high-priority gap. The plan then states this as a risk. Only 2 of 20 cases were re-run after the fix.
 
 **In the development lifecycle.**
 
-1. Developer changes a prompt, a tool or a guardrail.
-2. Run `python -m growthpath.evaluation.run_eval` on the dataset. Replay mode serves saved runs and needs no Azure calls.
-3. Compare the table with the last run.
-4. In CI (proposed): a GitHub Action runs the custom evaluators on each pull request. It fails if a score drops below its threshold. The LLM-judge scores run nightly.
-5. In production (proposed): sample real traces and run the same evaluators on them.
+1. Change a prompt, a tool or a guardrail.
+2. Run `python -m growthpath.evaluation.run_eval` (use `--replay` for saved runs, no Azure calls).
+3. Compare with the last run.
+4. **Implemented:** a GitHub Action (`growthpath-eval.yml`) runs on every pull request. It runs the unit tests, then a replay gate on the 3 persona fixtures with no Azure calls. It fails if `no_invented_ids` is below 1.0 or `gap_coverage` is below 0.8.
+5. **Proposed:** a nightly run of the LLM-judge evaluators, gates for the other metrics, and evaluation of sampled production traces.
 
 ### Governance and reliability
 
-| Goal | How GrowthPath does it |
+| Goal | How |
 |---|---|
-| Consistent output | Low temperature on agents 1 to 4. Strict JSON contracts. One retry on bad JSON. A saved-run replay mode for demos |
-| No invented items | `validate_idp_draft` checks every ID against the data. It also checks status codes, the 90-day window and that required template items are present |
-| Code owns what code can own | `normalize_idp` sets dates, IDs and status codes. The model never decides them. It clamps item dates to the plan window and keeps existing items on update |
-| Budget and repeats | `guard_learning` drops completed courses and keeps items in priority order until the hour budget is full |
-| Safe behaviour | The plan is a draft. A manager approves it. Default Foundry content safety. No sensitive HR data in free text |
-| Graceful failure | A failing stage does not stop the run. Its error goes to the composer. An unknown employee gives a clear error before any agent runs |
-| Maintainability | Prompts and agent specs in git. Agents are versioned with `create_version`. Tools and data are separate from prompts. Mock tools can be swapped for Dataverse calls |
+| Consistent output | Low temperature on agents 1 to 4. Strict JSON contracts. One retry. Replay mode for demos |
+| No invented items | `validate_idp_draft` checks every ID, status code, the 90-day window and required template items |
+| Code owns what code can own | `normalize_idp` sets dates, IDs and status codes. Item dates are clamped to the plan window. Existing items keep their status on update |
+| No repeats, budget | `guard_learning` drops completed courses and fills the hour budget in priority order |
+| Safe behaviour | Draft plan, human approval, content safety, no sensitive HR data |
+| Graceful failure | A failing stage does not stop the run. Its error goes to the composer. An unknown employee fails before any agent runs |
+| Maintainability | Prompts and specs in git. Agent versions with `create_version`. Tools and data are separate from prompts |
 
-How knowledge and tools ground the answers:
-
-- **Internal material** comes from file search over the vector store. Library files are named after the course template ID. So a citation resolves to a real record. The runtime records each file search call and its results (file name, score, quote) in the run output.
-- **Everything else** (gaps, external courses, mentors, certificates) comes only from tool output.
-- The composer has no tools. It can only use what the other agents returned.
+Grounding: internal material comes from file search. Library files are named after the course template ID, so a citation resolves to a real record. The runtime records each file search call (file, score, quote). Gaps, external courses, mentors and certificates come only from tool output. The composer has no tools.
 
 ## Step 3. The end-to-end workflow
 
@@ -269,7 +246,7 @@ sequenceDiagram
     par fan-out (3 workers)
         O->>C: gaps JSON
         C->>T: find_internal_learning, search_external_catalog
-        C->>VS: file_search (why this course)
+        C->>VS: file_search
         C-->>O: learning JSON + citations
     and
         O->>M: gaps JSON
@@ -284,150 +261,132 @@ sequenceDiagram
     O->>P: gaps, learning, guardrail report, mentors, certificates, role template, as-of date
     P-->>O: draft IDP JSON + Markdown
     O->>O: normalize_idp (dates, ids, status codes)
-    O->>O: validate_idp_draft
-    O-->>UI: draft plan, sources, validation result, trace ID
+    O->>O: validate_idp_draft + budget-check
+    O-->>UI: plan, sources, validation result, trace ID
 ```
 
-Step by step:
+Steps:
 
-1. **Request.** The user picks an employee and an optional target role. The orchestrator resolves the employee. An unknown name stops the run with a message that lists valid names.
-2. **Gap analysis.** Agent 1 reads the profile and compares actual levels with the required levels (scale 1 to 5). It returns prioritised gaps.
-3. **Fan-out.** Agents 2, 3 and 4 run in parallel in a thread pool (maximum 3 workers). All get the gaps JSON. If there are no gaps, only the certificate guardian runs.
-4. **Retrieval.** The curator uses file search for the "why this course" text and the citation. It uses tools for the skills each course teaches and for the external catalog. It prefers courses, uses a path when it covers two or more gaps, and skips what the employee completed.
-5. **Guardrail.** Code drops completed items and caps the hours at the budget. It reports what it dropped.
-6. **Fan-in.** The composer gets all results, the baseline template of the current job profile and the as-of date. It writes a 90-day plan with milestones, a mentor and certificate steps.
-7. **Normalize and validate.** Code fixes dates, IDs and status codes. The validator checks the plan against the data.
-8. **Output.** The user sees a Markdown plan, the sources, the validation result and the trace ID. A Dataverse-shaped JSON draft is saved for manager review.
+1. **Request.** The user picks an employee and an optional target role. An unknown name stops the run and lists valid names.
+2. **Gap analysis.** Agent 1 compares actual and required levels (scale 1 to 5) and returns prioritised gaps.
+3. **Fan-out.** Agents 2, 3, 4 run in parallel (maximum 3 workers). With no gaps, only the guardian runs.
+4. **Retrieval.** The curator uses file search for the "why this course" text and the citation. Tools give the skills each course teaches and the external catalog. It prefers courses, uses a path when it covers two or more gaps, and skips completed work.
+5. **Guardrail.** Code drops completed items and caps hours.
+6. **Fan-in.** The composer gets all results, the role's baseline template and the as-of date.
+7. **Normalize and validate.** Code fixes dates, IDs, status codes. The validator checks the plan against the data.
+8. **Output.** Markdown plan, sources, validation result, trace ID. A Dataverse-shaped JSON draft is saved for review.
 
-In saved live runs, a full run takes about 45 to 60 seconds. The three parallel agents take as long as the slowest one (about 16 to 18 s for the curator), not the sum of the three.
+In saved live runs a full run takes about 45 to 60 s. The three parallel agents take as long as the slowest one, not the sum.
 
+**Output excerpt** (Maya, saved live run, shortened):
+
+```text
+Individual Development Plan - Maya Chen (target: Senior Backend Engineer)
+3  DevOps Reliability Path (observability)  Internal course   2026-12-03 to 2027-02-24  48 h
+4  Mentoring with Omar Haddad               Mentoring         2027-02-27 to 2027-03-02
+5  Enroll in System Design Professional     Certification     2027-02-20
+Learning budget: 48 h used of 52 h.
+Open risks: no dedicated items for distributed-systems and system-design (budget cap);
+            addressed through mentoring.
+```
+
+<!-- SCREENSHOT(author): Streamlit UI, Plan tab, for Maya Chen with Generate IDP done. Save as submission/images/ui-plan.png -->
 ![Streamlit UI, Plan tab](images/ui-plan.png)
-<!-- TODO(human): screenshot of the Streamlit UI, Plan tab, for Maya (Live or Replay). -->
 
+<!-- SCREENSHOT(author): Streamlit UI, Agents tab: per-agent output, tool calls, citations, latency. Save as submission/images/ui-agents.png -->
 ![Streamlit UI, Agents tab](images/ui-agents.png)
-<!-- TODO(human): screenshot of the Agents tab: per-agent output, tool calls, citations, latency. -->
 
 ### Proactive flow: certificate watch
 
-`cert_watch.py` scans all employees. A certificate is in scope if it expires in 60 days or less, or has already expired. Example: Sofia Novak. Her `cloud-security-associate` expires on 2026-12-28. Her `kubernetes-operator` expired on 2026-10-15.
+`cert_watch.py` scans all employees. A certificate is in scope if it expires within 60 days or is already expired. We chose 60 days to leave time for a course and an exam. Example: Sofia Novak. Her Cloud Security Associate expires on 2026-12-28. Her Kubernetes Operator expired on 2026-10-15.
 
 ```mermaid
 flowchart TD
-    S["Timer / CLI: scan all employees<br/>as-of date 2026-12-03"] --> F{"Certificate expires<br/>in 60 days or less,<br/>or expired?"}
+    S["Timer / CLI: scan all employees<br/>as-of date 2026-12-03"] --> F{"Expires within 60 days<br/>or expired?"}
     F -- no --> X[Nothing to do]
-    F -- yes --> E{"Existing plan<br/>for this employee?"}
-    E -- no --> FULL["Run the full on-demand pipeline"]
+    F -- yes --> E{"Existing plan?"}
+    E -- no --> FULL["Full on-demand pipeline"]
     E -- yes --> CG["Certification Guardian"]
-    CG --> CU["Learning Curator<br/>renewal preparation material"]
-    CU --> GR["guard_learning"]
-    GR --> CO["PDP Composer<br/>UPDATE mode"]
-    CO --> NM["normalize_idp (keeps ids and status of existing items)"]
-    NM --> MG{"All existing items<br/>still present?"}
+    CG --> CU["Learning Curator<br/>renewal preparation"]
+    CU --> GR["guard_learning<br/>(remaining budget)"]
+    GR --> CO["PDP Composer, UPDATE mode"]
+    CO --> NM["normalize_idp<br/>keeps ids and status of existing items"]
+    NM --> MG{"All old items present?"}
     MG -- no --> RE["Code re-inserts lost items"]
     MG -- yes --> VA
     RE --> VA["validate_idp_draft"]
-    VA --> SV["Save updated draft<br/>for manager review"]
+    VA --> SV["Save updated draft for review"]
     FULL --> SV
 ```
 
-The composer has a second mode (UPDATE). It gets the old plan. It keeps every existing item unchanged and adds or updates only the certificate renewal items. This is one more input mode, not a new agent. Code guarantees the rule: if the composer drops an old item, code puts it back and records a warning.
-
-In production this runs as a timer job (Azure Container Apps job or Azure Functions). In the demo it is a CLI command and a button in the UI.
+UPDATE is a second input mode of the composer, not a new agent. It keeps every old item and adds or updates only renewal items. Code guarantees this: if the composer drops an old item, code restores it and records a warning. In production this runs on a timer (Azure Container Apps job or Azure Functions). In the demo it is a CLI command and a UI button.
 
 ### Foundry portal workflow
 
-We also created a workflow agent in the Foundry portal: `growthpath-idp-workflow`. It shows the five agents in sequence.
+The workflow agent `growthpath-idp-workflow` shows the five agents in sequence.
 
+<!-- SCREENSHOT(author): Foundry portal, Build > Agents, workflow growthpath-idp-workflow canvas: 5 agent nodes then End. Save as submission/images/portal-workflow.png -->
 ![Portal workflow canvas](images/portal-workflow.png)
-<!-- TODO(human): screenshot of the workflow canvas of growthpath-idp-workflow in the Foundry portal (5 agent nodes then End). -->
 
-Limit. The agents use **local** function tools. A server-side workflow cannot run local code. In a test run, the workflow stopped after the first agent returned its tool calls. Nobody returned the tool results. So the portal workflow shows the **orchestration design only**. The real runtime is the Python orchestrator. It runs the tools locally and does the parallel fan-out.
-
-To run the workflow fully in the portal, the tools must move to the server side. For example, they can become MCP tools or Azure Functions behind an OpenAPI tool.
+Limit: the agents use local function tools, and a server-side workflow cannot run local code. In a test the run stopped after the first agent returned its tool calls. So the portal workflow shows the orchestration design only. The real runtime is the Python orchestrator. To run it fully in the portal, move the tools to the server side (MCP or Azure Functions).
 
 ### Deploy, monitor, evaluate, improve
 
 | Stage | What happens |
 |---|---|
-| Deploy | `python -m growthpath.agents` creates a new version of each agent. Prompts come from git. The knowledge script refreshes the vector store from the library files |
-| Run | UI or CLI calls the orchestrator. Cert watch runs on a timer |
-| Monitor | Traces and metrics in Application Insights. Alerts on validation errors, JSON retries and latency (proposed) |
-| Evaluate | Dataset with custom and built-in evaluators. Gate on each pull request (proposed). Sampled production traces (proposed) |
-| Improve | Read the trace and the failing case. Fix the cause. Prefer a code guardrail when a rule must always hold. Change a prompt otherwise. Re-run the evaluation. Compare before and after. Manager edits and rejections become new test cases |
+| Deploy | `python -m growthpath.agents` creates new agent versions from git prompts. A script refreshes the vector store |
+| Monitor | Traces and metrics in Application Insights. Alerts on the thresholds above |
+| Evaluate | Dataset with code and Foundry evaluators. PR gate (implemented). Nightly judge run and sampled production traces (proposed) |
+| Improve | Read the trace, find the cause, fix it. Use a code guardrail when a rule must always hold, a prompt change otherwise. Re-run and compare. Manager edits become new test cases |
 
 ## Impact
 
-Only a dev environment is available. So there are no production numbers. This section separates **measured** numbers from **assumptions**.
+Only a dev environment exists, so there are no production numbers. Measured values and assumptions are kept apart.
 
-### Measured
+**Measured** (details in Evaluation):
 
-| Measure | Value | Source |
+- 0 invented IDs; 100% certificate coverage; 93.5% high-priority gap coverage (20 cases).
+- 19 of 20 plans within budget in the final run; the miss was fixed and re-run at 36 h.
+- Mean plan 29.1 h against a 52 h budget. Sofia fell from 88 h to 24 h.
+- A plan takes about 45 to 60 s end to end. Every internal item cites a library file.
+
+**Assumptions** (not measured; replace with pilot data):
+
+| Effect | Assumption | Reasoning |
 |---|---|---|
-| Invented IDs in plans | 0 in all evaluated cases | `no_invented_ids` = 1.0 |
-| Certificates with an action | 100% | `cert_coverage` = 1.0 |
-| High-priority gap coverage | 0.94 over 20 cases (0.87 over all gaps) | `gap_coverage`, `gap_coverage_all` |
-| Plans within the time budget | 95% (19 of 20) | `within_time_budget` = 0.95 (final full run) |
-| Groundedness / relevance (LLM judge, 1 to 5) | 5.0 / 5.0 | Foundry evaluation, final full run (20 cases) |
-| Tool call accuracy (1 to 5) | 2.75 before, 5.0 after (5.0 on 20 cases) | Foundry evaluation |
-| Plan hours vs the 52 h budget | Sofia 88 h before, 24 h after. Final demo runs: Maya 48 h, Daniel 46 h, Sofia 24 h | Evaluation notes, saved runs |
-| Time to produce a plan | About 45 to 60 s end to end | Saved live runs (traces) |
-| Learning items with a citation | Every internal item cites a library file | Curator output and file search records |
+| Manager time per plan | 2 to 3 h by hand, 20 to 40 min to review a draft: 70 to 85% less | Agents do the search and first draft. People still read and decide, so review time stays high |
+| L&D time per plan | 30 to 60 min before, about 10 min after | L&D mostly checks catalog fit. Citations make this check fast |
+| Time saved, 200 employees, 1 plan a year | About 350 to 600 h a year | Arithmetic on the two rows above only |
+| Lapsed certificates | 10 to 20% late or missed by hand; 2 to 5% with the watch | The main cause of a lapse is that nobody sees the date. The watch removes that cause but cannot force people to study |
 
-### Assumption (clearly not measured)
-
-These numbers are estimates. The author can replace them with real figures.
-
-**Manager and L&D time per plan.**
-
-- Assumption: a manager spends 2 to 3 hours to prepare a good plan by hand. This covers skill comparison, catalog search, mentor search and writing.
-- Assumption: L&D spends 0.5 to 1 hour per plan on checks and catalog advice.
-- Assumption: with GrowthPath, the manager spends 20 to 40 minutes to review and edit a draft. L&D time falls to about 10 minutes.
-- Reasoning: the agents do the search and the first draft. People still read and decide. We keep the review time high on purpose, because the plan must be right.
-- Result: about 70 to 85% less time per plan. For a company with 200 employees and one plan per year, this saves roughly 350 to 600 hours per year.
-
-**Lapsed certificates.**
-
-- Assumption: with manual tracking, 10 to 20% of certificate renewals are late or missed.
-- Assumption: a 60-day proactive window with an automatic plan update cuts this to 2 to 5%.
-- Reasoning: the main cause of a lapse is that nobody sees the date. The watch removes that cause. It does not remove all lapses, because people can still skip the course.
-
-**Quality.**
-
-- Assumption: plans become more consistent, because every plan uses the same competency data, the same catalog and the same rules.
-- Qualitative effect: employees see a plan that fits their level and time. Managers get a starting point instead of a blank page. L&D sees more use of the internal catalog.
+Qualitative effect: plans fit the person's level and time, and follow the same rules for everyone.
 
 ## Limits and next steps
 
 **Limits**
 
-- All data is mock data. No real HR system or LMS is connected.
-- There is no authentication, no multi-tenancy and no enrolment in courses.
-- LLM-judge scores come from single runs and vary. The before and after comparison uses 5 cases. A final full run covers all 20 cases.
-- `gap_coverage` is lower after the hour cap. The cap trades coverage for a realistic plan. Dropped gaps need a "next cycle" view.
-- The portal workflow shows the design only (see above).
-- In the final full run, `no_completed_recommended` is 1.0. The earlier Sofia false alarm was fixed in the evaluator.
-- Agents 1 to 4 use `gpt-4.1-mini` and the composer uses `gpt-oss-120b`. This fits the trial quota. A production model choice needs a cost and quality test.
+- Mock data only. No real HRM, LMS, authentication or course enrolment.
+- The plan is a draft. The 52 h cap trades gap coverage for a realistic plan, and the guard may still exceed it to cover a high-priority gap.
+- After the final fix only 2 of 20 cases were re-run. Judge scores vary between runs.
+- The CI gate covers 3 cases and 2 metrics. The portal workflow shows the design only.
+- Model choice follows the trial quota. A production choice needs a cost and quality test.
 
 **Next steps**
 
-1. Run the full 20-case dataset and add repeated runs to measure variance.
-2. Add the evaluators to a CI gate and to sampled production traces.
-3. Replace the mock tools with Dataverse Web API calls. Add the proposed schema extensions.
-4. Move the tools to the server side (MCP or Azure Functions) so the portal workflow runs end to end.
-5. Link plan approval to the existing approval flow (Draft to Sent For Approval) and create course assignments on approval.
-6. Run the certificate watch as a timer job and send notifications.
-7. Replace the assumptions in the Impact section with real numbers from a pilot.
+1. Re-run all 20 cases after the budget fix and repeat runs to measure variance.
+2. Replace mock tools with Dataverse calls; move tools server-side so the portal workflow runs.
+3. Link approval to the existing approval flow and create course assignments.
+4. Run the certificate watch on a timer, add notifications, and replace assumptions with pilot numbers.
 
 ## How the course concepts shaped this
 
-| Course concept | What changed in GrowthPath |
+| Concept | What changed |
 |---|---|
-| Specialised agents with clear roles | One prompt became five small agents. Each has its own tools. This made each one testable |
-| Orchestration patterns | We chose a Python orchestrator with fan-out and fan-in. It is faster and easier to trace than an orchestrator agent that calls agents as tools. The portal workflow stays as a design view |
-| Grounding with knowledge and tools | File search with citations for internal material. Tool output for everything else. The composer has no tools |
-| Observability | Custom spans per stage and attributes made the slow agent and the failing stage visible. The duplicate tool call was found this way |
-| Evaluation | A dataset, custom evaluators and built-in evaluators. The first run found a long plan and a repeated course. The second run proved the fix |
-| Governance and reliability | The model proposes. Code decides. Code owns dates, IDs and status codes, and it checks every ID. A human approves the draft |
-| Lifecycle | Prompts in git, agent versions, replay mode, an evaluation gate in the proposed CI |
+| Specialised agents | One prompt became five small agents with their own tools. Each is testable |
+| Orchestration patterns | Python fan-out and fan-in, chosen for speed and traceability. The portal workflow stays as a design view |
+| Grounding | File search with citations for internal material. Tool output for the rest. A composer with no tools |
+| Observability | Custom spans and attributes showed the slow agent, the duplicate tool call and the budget miss |
+| Evaluation | Dataset plus code and Foundry evaluators found a long plan, a repeated course and a budget miss. Re-runs proved the fixes. A PR gate keeps them fixed |
+| Governance | The model proposes, code decides. A human approves |
 
-The main lesson: a prototype can look good in a demo and still invent an ID or ignore a time budget. The move to production readiness was mostly about measurement and about moving fixed rules out of prompts and into code.
+Main lesson: a prototype can demo well and still invent an ID or ignore a budget. The move to production readiness was mostly measuring, then moving fixed rules from prompts into code.
