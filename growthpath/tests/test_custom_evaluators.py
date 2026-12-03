@@ -156,3 +156,12 @@ def test_dataset_matches_derivation_from_data():
     by_id = {r["case_id"]: r for r in load_dataset()}
     assert by_id["persona-maya-chen"]["expected_cert_actions"] == {"system-design-professional": "obtain"}
     assert by_id["persona-daniel-okafor"]["expected_cert_actions"] == {"data-engineering-professional": "obtain"}
+
+
+def test_time_budget_uses_plan_hours_path_and_child_once():
+    case = {"employee": "maya-chen"}
+    items = [_course("backend-architecture-path", "sb_learningpathtemplate"),  # 36 h
+             _course("system-design-basics"),  # 14 h, child of the path
+             _course("python-advanced")]  # 16 h
+    out = TimeBudgetEvaluator()(run=run_with(items), case=case)
+    assert out["total_hours"] == 52.0 and out["within_time_budget"] == 1

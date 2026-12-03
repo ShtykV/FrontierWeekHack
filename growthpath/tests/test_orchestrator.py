@@ -243,3 +243,50 @@ def test_generate_corrects_contact_id_and_dates():
     plan = run.idp["sb_individualdevelopmentplan"]
     assert plan["sb_contactid"]["id"] == cid and plan["sb_contactid"]["name"] == "X"
     assert plan["sb_enddate"] == "2027-03-03"
+
+
+def _item(gap, iid):
+    return {"gap_skill": gap, "source": "internal", "item_id": iid, "title": gap, "provider": "x",
+            "duration_hours": 0, "source_file": None, "citation": None}
+
+
+def _cid(table, slug):
+    from growthpath.ids import make_id
+    return make_id(table, slug)
+
+
+def test_guard_drops_completed_items():
+    cid = resolve_contact("maya-chen")["contactid"]
+    done = _cid("sb_learningcoursetemplate", "python-advanced")  # completed by maya
+    ok = _cid("sb_learningcoursetemplate", "api-design-rest")
+    learning, report = orchestrator.guard_learning(
+        cid, {"items": [_item("python", done), _item("api-design", ok)]},
+        [{"skill": "python", "priority": "low"}, {"skill": "api-design", "priority": "low"}])
+    assert [i["item_id"] for i in learning["items"]] == [ok]
+    assert report["dropped_completed"] == [done] and report["dropped_over_budget"] == []
+
+
+def test_guard_caps_budget_in_priority_order():
+    cid = resolve_contact("maya-chen")["contactid"]  # budget 52 h
+    low = _cid("sb_learningcoursetemplate", "mentoring-skills")  # 8 h
+    high_a = _cid("sb_learningpathtemplate", "backend-architecture-path")  # 36 h
+    high_b = _cid("sb_learningcoursetemplate", "code-review-practices")  # 6 h
+    med = _cid("sb_learningcoursetemplate", "distributed-systems-fundamentals")  # 12 h, child of path
+    extra = _cid("sb_learningcoursetemplate", "advanced-sql-performance")  # 12 h
+    items = [_item("lowskill", low), _item("highskill", high_a), _item("highskill", high_b),
+             _item("medskill", med), _item("medskill", extra)]
+    gaps = [{"skill": "lowskill", "priority": "low"}, {"skill": "highskill", "priority": "high"},
+            {"skill": "medskill", "priority": "medium"}]
+    learning, report = orchestrator.guard_learning(cid, {"items": items}, gaps)
+    kept = [i["item_id"] for i in learning["items"]]
+    # high first: path 36 (+0 high_b child? no, code-review is not a child) 6 -> 42; med child of path: free;
+    # extra 12 -> 54 > 52 dropped; low 8 -> 50 fits.
+    assert kept == [high_a, high_b, med, low]
+    assert report["dropped_over_budget"] == [extra]
+    assert report["kept_hours"] == 50.0 and report["budget_hours"] == 52.0
+
+
+def test_guardrail_json_reaches_composer():
+    f = Fake()
+    generate_pdp("maya-chen", runner=f, parallel=False, openai_client=object())
+    assert "GUARDRAIL_JSON" in f.inputs["pdp-composer"]

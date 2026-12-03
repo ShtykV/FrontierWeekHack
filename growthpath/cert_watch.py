@@ -7,7 +7,7 @@ from datetime import date, datetime, timezone
 from growthpath import config
 from growthpath.orchestrator import (COMPOSER, CURATOR, GUARDIAN, STAGE_SPANS, PdpRun, _block,
                                      _markdown, _openai_client, _set_stage_attrs, _tools_for,
-                                     generate_pdp, normalize_idp)
+                                     generate_pdp, guard_learning, normalize_idp, _guard_attrs)
 from growthpath.runtime import StageError, run_agent
 from growthpath.tools import _load, get_employee_certificates, get_idp_template, resolve_contact
 from growthpath.tracing import current_trace_id, setup_tracing, stage_span
@@ -39,8 +39,8 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
     run = PdpRun(contact_id=cid, target_job_profile_id=None,
                  created_at=datetime.now(timezone.utc).isoformat())
 
-    def stage(name: str, text: str):
-        with stage_span(STAGE_SPANS[name], employee=cid) as span:
+    def stage(name: str, text: str, **attrs):
+        with stage_span(STAGE_SPANS[name], employee=cid, **attrs) as span:
             try:
                 result = runner(client, name, text, _tools_for(name))
             except StageError as exc:
@@ -66,11 +66,13 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
         profile_id = (contact.get("sb_jobprofileid") or {}).get("id")
         template = get_idp_template(profile_id) if profile_id else json.dumps(
             {"error": "no job profile for template"})
+        learning, guard = guard_learning(cid, curator.data if curator else {}, [])
         parts = base + [
             "MODE: UPDATE",
             _block("EXISTING_IDP", existing),
             _block("CERTIFICATIONS_JSON", guardian.data if guardian else {}),
-            _block("LEARNING_JSON", curator.data if curator else {}),
+            _block("LEARNING_JSON", learning),
+            _block("GUARDRAIL_JSON", guard),
             _block("IDP_TEMPLATE_JSON", template),
             _block("AS_OF_DATE", config.AS_OF_DATE.isoformat()),
             "RULE: keep every existing item unchanged; add or update only certification-renewal items.",

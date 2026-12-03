@@ -19,8 +19,8 @@ INPUT_LABELS: dict[str, list[str]] = {
     "learning-curator": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON"],
     "mentor-matcher": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON"],
     "certification-guardian": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON"],
-    "pdp-composer": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON", "LEARNING_JSON", "MENTORS_JSON",
-                     "CERTIFICATIONS_JSON", "IDP_TEMPLATE_JSON", "AS_OF_DATE", "STAGE_ERRORS", "RULE"],
+    "pdp-composer": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON", "LEARNING_JSON", "GUARDRAIL_JSON",
+                     "MENTORS_JSON", "CERTIFICATIONS_JSON", "IDP_TEMPLATE_JSON", "AS_OF_DATE", "STAGE_ERRORS", "RULE"],
 }
 
 
@@ -35,7 +35,7 @@ class AgentSpec:
 
 AGENT_SPECS: dict[str, AgentSpec] = {s.name: s for s in (
     AgentSpec("skills-gap-analyst", "skills_gap_analyst.md",
-              ["get_employee_profile", "get_skill_gaps", "get_idp_template"]),
+              ["get_employee_profile", "get_skill_gaps"]),
     AgentSpec("learning-curator", "learning_curator.md",
               ["find_internal_learning", "search_external_catalog"], file_search=True),
     AgentSpec("mentor-matcher", "mentor_matcher.md", ["find_mentors"]),

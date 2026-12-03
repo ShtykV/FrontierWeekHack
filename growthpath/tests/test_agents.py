@@ -22,7 +22,7 @@ def test_specs_reference_known_tools():
 
 def test_tool_assignment():
     s = agents.AGENT_SPECS
-    assert s["skills-gap-analyst"].tools == ["get_employee_profile", "get_skill_gaps", "get_idp_template"]
+    assert s["skills-gap-analyst"].tools == ["get_employee_profile", "get_skill_gaps"]
     assert s["learning-curator"].tools == ["find_internal_learning", "search_external_catalog"]
     assert s["learning-curator"].file_search is True
     assert s["mentor-matcher"].tools == ["find_mentors"]
@@ -99,3 +99,14 @@ def test_name_source_and_budget_fields():
     comp = (agents.PROMPTS_DIR / "pdp_composer.md").read_text(encoding="utf-8")
     assert "GAPS_JSON.employee_name" in comp and "source_file" in comp and "x 13 weeks" in comp
     assert "2027-03-03" not in comp and "2026-12-03" not in comp
+
+
+def test_gap_prompt_does_not_call_idp_template():
+    gap = (agents.PROMPTS_DIR / "skills_gap_analyst.md").read_text(encoding="utf-8")
+    assert "get_idp_template" not in gap
+    assert "current_job_profile_id" in gap and "target_job_profile_id" in gap
+
+
+def test_composer_prompt_names_guardrail():
+    text = (agents.PROMPTS_DIR / "pdp_composer.md").read_text(encoding="utf-8")
+    assert "GUARDRAIL_JSON" in text and "GUARDRAIL_JSON" in agents.INPUT_LABELS["pdp-composer"]

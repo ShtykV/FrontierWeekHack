@@ -11,10 +11,10 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta, timezone
 
-from growthpath import config
+from growthpath import budget, config
 from growthpath.ids import GUID_RE
 from growthpath.runtime import AgentRun, StageError, run_agent
-from growthpath.tools import TOOLS, get_idp_template, resolve_contact
+from growthpath.tools import TOOLS, _history, get_idp_template, resolve_contact
 from growthpath.tracing import current_trace_id, setup_tracing, stage_span
 from growthpath.validation import known_ids, validate_idp_draft
 
@@ -138,6 +138,55 @@ def normalize_idp(idp: dict, *, existing: dict | None = None, _count: list | Non
     return out
 
 
+_PRIORITY_RANK = {"high": 0, "medium": 1, "low": 2}
+
+
+def guard_learning(contact_id: str, learning: dict, gaps: list[dict]) -> tuple[dict, dict]:
+    """Deterministic guardrail on the curator output: drop completed items, cap hours at the budget.
+
+    Items are kept in gap priority order (high, medium, low; the first item of each gap goes first)
+    while the hours of the kept set stay within the horizon budget. Returns (filtered learning, report).
+    """
+    items = [i for i in (learning or {}).get("items") or [] if isinstance(i, dict)]
+    limit = budget.horizon_budget(contact_id)
+    done = {h["template_id"].lower() for h in _history(resolve_contact(contact_id))
+            if h["status"] == "Completed"}
+    dropped_completed = [i.get("item_id") for i in items if str(i.get("item_id")).lower() in done]
+    live = [i for i in items if str(i.get("item_id")).lower() not in done]
+
+    rank: dict[str, int] = {}
+    for g in gaps or []:
+        for key in (g.get("skill"), g.get("skill_id")):
+            if key:
+                rank.setdefault(str(key).lower(), _PRIORITY_RANK.get(g.get("priority"), 2))
+    seen_in_gap: dict[str, int] = {}
+    keyed = []
+    for n, i in enumerate(live):
+        gap = str(i.get("gap_skill")).lower()
+        pos = seen_in_gap[gap] = seen_in_gap.get(gap, -1) + 1
+        keyed.append(((rank.get(gap, 2), pos, n), i))
+    kept_ids: list[str] = []
+    kept_items: list[dict] = []
+    dropped_over: list[str] = []
+    for _, i in sorted(keyed, key=lambda k: k[0]):
+        iid = i.get("item_id")
+        if budget.plan_hours(kept_ids + [iid]) <= limit:
+            kept_ids.append(iid)
+            kept_items.append(i)
+        else:
+            dropped_over.append(iid)
+    out = {**(learning or {}), "items": kept_items}
+    report = {"dropped_completed": dropped_completed, "dropped_over_budget": dropped_over,
+              "kept_hours": budget.plan_hours(kept_ids), "budget_hours": limit}
+    return out, report
+
+
+def _guard_attrs(report: dict) -> dict:
+    return {"dropped_completed": len(report["dropped_completed"]),
+            "dropped_over_budget": len(report["dropped_over_budget"]),
+            "kept_hours": report["kept_hours"], "budget_hours": report["budget_hours"]}
+
+
 def _openai_client():
     from azure.ai.projects import AIProjectClient
     from azure.identity import DefaultAzureCredential
@@ -154,7 +203,7 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
                  created_at=datetime.now(timezone.utc).isoformat())
     client = openai_client if openai_client is not None else _openai_client()
 
-    def stage(name: str, input_text: str, **attrs) -> AgentRun | None:
+    def stage(name: str, input_text: str, **attrs) -> AgentRun | None:  # attrs become span attributes
         with stage_span(STAGE_SPANS[name], employee=cid, **attrs) as span:
             try:
                 result = runner(client, name, input_text, _tools_for(name))
@@ -200,9 +249,12 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
         profile_id = (contact.get("sb_jobprofileid") or {}).get("id")
         template = get_idp_template(profile_id) if profile_id else json.dumps(
             {"error": "no job profile for template"})
+        learning, guard = guard_learning(
+            cid, run.stages[CURATOR].data if run.stages.get(CURATOR) else {}, gaps)
         parts = base + [
             _block("GAPS_JSON", gap.data),
-            _block("LEARNING_JSON", run.stages[CURATOR].data if run.stages.get(CURATOR) else {}),
+            _block("LEARNING_JSON", learning),
+            _block("GUARDRAIL_JSON", guard),
             _block("MENTORS_JSON", run.stages[MENTOR].data if run.stages.get(MENTOR) else {}),
             _block("CERTIFICATIONS_JSON", run.stages[GUARDIAN].data if run.stages.get(GUARDIAN) else {}),
             _block("IDP_TEMPLATE_JSON", template),

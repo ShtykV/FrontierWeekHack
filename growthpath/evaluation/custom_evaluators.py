@@ -12,12 +12,12 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
-from growthpath import config
+from growthpath import budget, config
 from growthpath.ids import GUID_RE, make_id
 from growthpath.validation import find_unknown_ids
 
 DATASET = Path(__file__).resolve().parent / "dataset.jsonl"
-HORIZON_WEEKS = 13
+HORIZON_WEEKS = budget.HORIZON_WEEKS
 SLUG_TABLES = ("sb_learningcoursetemplate", "sb_learningpathtemplate", "sb_certificatetemplate",
                "contact", "x_external_catalog", "sb_skill")
 
@@ -120,25 +120,7 @@ def _weekly_hours(case: dict) -> float:
     """Weekly work hours: case override, else the contact's job profile sb_workhoursperweek, else 40."""
     if case.get("weekly_hours"):
         return float(case["weekly_hours"])
-    try:
-        from growthpath.tools import resolve_contact
-        profile_id = resolve_contact(case["employee"])["sb_jobprofileid"]["id"]
-        profile = next(p for p in _table("sb_jobprofile") if p["sb_jobprofileid"] == profile_id)
-        return float(profile.get("sb_workhoursperweek") or config.DEFAULT_WORK_HOURS_PER_WEEK)
-    except Exception:
-        return float(config.DEFAULT_WORK_HOURS_PER_WEEK)
-
-
-@lru_cache(maxsize=None)
-def _learning_hours() -> dict[str, float]:
-    """GUID -> hours for course templates, path templates (sb_duration is minutes) and external courses."""
-    hours: dict[str, float] = {}
-    for table in ("sb_learningcoursetemplate", "sb_learningpathtemplate"):
-        for r in _table(table):
-            hours[r[f"{table}id"].lower()] = float(r.get("sb_duration") or 0) / 60
-    for r in _table("x_external_catalog"):
-        hours[r["x_externalcourseid"].lower()] = float(r.get("duration_hours") or 0)
-    return hours
+    return budget.weekly_budget(case.get("employee") or "") / config.BUDGET_SHARE
 
 
 def _number(v) -> float | None:
@@ -149,16 +131,9 @@ def _number(v) -> float | None:
 
 
 def computed_hours(run: dict) -> float:
-    """Learning hours of the plan, from the courses, paths and external courses its items reference.
-
-    Each referenced learning item counts once; items without a learning reference add nothing.
-    """
-    known, seen = _learning_hours(), set()
-    for item in _items(run):
-        for guid in GUID_RE.findall(json.dumps(item, ensure_ascii=False)):
-            if guid.lower() in known:
-                seen.add(guid.lower())
-    return round(sum(known[g] for g in seen), 1)
+    """Learning hours of the plan (budget.plan_hours over the GUIDs its items reference)."""
+    ids = {g.lower() for item in _items(run) for g in GUID_RE.findall(json.dumps(item, ensure_ascii=False))}
+    return budget.plan_hours(sorted(ids))
 
 
 class TimeBudgetEvaluator:

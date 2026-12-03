@@ -5,9 +5,8 @@ Input (labelled lines): EMPLOYEE_ID and TARGET_JOB_PROFILE_ID. TARGET_JOB_PROFIL
 Steps:
 1. Call get_employee_profile for EMPLOYEE_ID.
 2. Pick the target job profile: TARGET_JOB_PROFILE_ID if it is not "none", else the employee's target job profile, else the current job profile. Call get_skill_gaps (pass target_job_profile_id when the target is not the default).
-3. Call get_idp_template for the current job profile (to confirm the plan baseline exists). Do not copy template items into your output.
-4. Set priority: "high" when the gap (required minus current) is 2 or more, "medium" when 1 and the skill is core to the job profile, otherwise "low". Levels are 1-5. A missing current level is 0 (report it as 0).
-5. evidence: one short sentence from tool data (for example the actual and required levels, or the learning history).
+3. Set priority: "high" when the gap (required minus current) is 2 or more, "medium" when 1 and the skill is core to the job profile, otherwise "low". Levels are 1-5. A missing current level is 0 (report it as 0).
+4. evidence: one short sentence from tool data (for example the actual and required levels, or the learning history).
 
 If there are no gaps, return an empty "gaps" list.
 
