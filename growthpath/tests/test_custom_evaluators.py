@@ -69,18 +69,43 @@ def test_cert_coverage():
     assert CertCoverageEvaluator()(run=run, case={"expected_cert_actions": {}})["cert_coverage"] == 1.0
 
 
-def test_time_budget_pass_and_fail():
-    case = {"employee": "maya-chen"}  # 40 h/week -> 4 h/week -> 52 h over 13 weeks
-    assert TimeBudgetEvaluator()(run=run_with([item("a")], total_hours=52), case=case)["within_time_budget"] == 1
-    out = TimeBudgetEvaluator()(run=run_with([item("a")], total_hours=53), case=case)
-    assert out["within_time_budget"] == 0 and out["budget_hours"] == 52
+def _course(slug, table="sb_learningcoursetemplate"):
+    return item(slug, f"course {make_id(table, slug)}")
 
 
-def test_time_budget_explicit_hours_and_fallback_sum():
-    case = {"weekly_hours": 20}  # 2 h/week -> 26 h
-    run = run_with([item("a", x_hours=20), item("b", x_hours=10)])
-    run["idp"].pop("total_hours")
-    assert TimeBudgetEvaluator()(run=run, case=case)["within_time_budget"] == 0
+def test_time_budget_computed_from_references():
+    case = {"employee": "maya-chen"}  # middle-backend-engineer 40 h/week -> 52 h budget
+    # python-advanced 16 h + system-design-basics 14 h + advanced-sql-performance 12 h = 42 h
+    items = [_course("python-advanced"), _course("system-design-basics"),
+             item("SQL", "x", x_learningcoursetemplateid=make_id("sb_learningcoursetemplate", "advanced-sql-performance")),
+             item("Check-in with manager", "no learning reference")]
+    out = TimeBudgetEvaluator()(run=run_with(items, total_hours=10), case=case)
+    assert out["total_hours"] == 42.0 and out["self_reported_hours"] == 10.0  # self-report is not trusted
+    assert out["within_time_budget"] == 1 and out["budget_hours"] == 52.0
+
+
+def test_time_budget_fail_ignores_understated_total():
+    case = {"employee": "maya-chen"}
+    ext = make_id("x_external_catalog", "ext-system-design-2")
+    items = [_course("python-advanced"), _course("kubernetes-administration"),  # 16 + 20
+             _course("backend-architecture-path", "sb_learningpathtemplate"),  # 36 h path
+             item("Ext", "x", x_externalcourseid=ext)]
+    out = TimeBudgetEvaluator()(run=run_with(items, total_hours=4), case=case)
+    assert out["within_time_budget"] == 0 and out["total_hours"] > 52
+
+
+def test_time_budget_never_raises_on_bad_values():
+    run = run_with([item("a")], total_hours="n/a")
+    out = TimeBudgetEvaluator()(run=run, case={"weekly_hours": 20})
+    assert out["self_reported_hours"] is None and out["within_time_budget"] == 1 and out["budget_hours"] == 26.0
+    assert TimeBudgetEvaluator()(run={"idp": None}, case={})["within_time_budget"] == 0
+
+
+def test_time_budget_uses_profile_hours_per_week(monkeypatch):
+    from growthpath.evaluation import custom_evaluators as ce
+    monkeypatch.setattr(ce, "_weekly_hours", lambda case: 10.0)
+    out = TimeBudgetEvaluator()(run=run_with([_course("python-advanced")]), case={})
+    assert out["budget_hours"] == 13.0 and out["within_time_budget"] == 0  # 16 h > 13 h
 
 
 def test_no_completed_recommended_pass_and_fail():
@@ -123,3 +148,11 @@ def test_build_row_and_helpers():
     assert set(failures(per)) == {"a", "b"}
     assert [c["case_id"] for c in select(load_dataset(), "edge-no-gaps", None)] == ["edge-no-gaps"]
     assert len(select(load_dataset(), None, 3)) == 3
+
+
+def test_dataset_matches_derivation_from_data():
+    from growthpath.evaluation.derive import build_dataset
+    assert load_dataset() == build_dataset()
+    by_id = {r["case_id"]: r for r in load_dataset()}
+    assert by_id["persona-maya-chen"]["expected_cert_actions"] == {"system-design-professional": "obtain"}
+    assert by_id["persona-daniel-okafor"]["expected_cert_actions"] == {"data-engineering-professional": "obtain"}

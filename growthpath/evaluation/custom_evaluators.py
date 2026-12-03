@@ -117,30 +117,66 @@ class CertCoverageEvaluator:
 
 
 def _weekly_hours(case: dict) -> float:
+    """Weekly work hours: case override, else the contact's job profile sb_workhoursperweek, else 40."""
     if case.get("weekly_hours"):
         return float(case["weekly_hours"])
     try:
         from growthpath.tools import resolve_contact
-        return float(resolve_contact(case["employee"]).get("sb_workhoursperweek")
-                     or config.DEFAULT_WORK_HOURS_PER_WEEK)
+        profile_id = resolve_contact(case["employee"])["sb_jobprofileid"]["id"]
+        profile = next(p for p in _table("sb_jobprofile") if p["sb_jobprofileid"] == profile_id)
+        return float(profile.get("sb_workhoursperweek") or config.DEFAULT_WORK_HOURS_PER_WEEK)
     except Exception:
         return float(config.DEFAULT_WORK_HOURS_PER_WEEK)
 
 
+@lru_cache(maxsize=None)
+def _learning_hours() -> dict[str, float]:
+    """GUID -> hours for course templates, path templates (sb_duration is minutes) and external courses."""
+    hours: dict[str, float] = {}
+    for table in ("sb_learningcoursetemplate", "sb_learningpathtemplate"):
+        for r in _table(table):
+            hours[r[f"{table}id"].lower()] = float(r.get("sb_duration") or 0) / 60
+    for r in _table("x_external_catalog"):
+        hours[r["x_externalcourseid"].lower()] = float(r.get("duration_hours") or 0)
+    return hours
+
+
+def _number(v) -> float | None:
+    try:
+        return None if v is None or isinstance(v, bool) else float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def computed_hours(run: dict) -> float:
+    """Learning hours of the plan, from the courses, paths and external courses its items reference.
+
+    Each referenced learning item counts once; items without a learning reference add nothing.
+    """
+    known, seen = _learning_hours(), set()
+    for item in _items(run):
+        for guid in GUID_RE.findall(json.dumps(item, ensure_ascii=False)):
+            if guid.lower() in known:
+                seen.add(guid.lower())
+    return round(sum(known[g] for g in seen), 1)
+
+
 class TimeBudgetEvaluator:
-    """1 when total learning hours <= 10% of the weekly work hours x 13 weeks."""
+    """1 when computed learning hours <= 10% of the weekly work hours x 13 weeks.
+
+    The hours are computed from the item references, not from the composer's self-reported total_hours
+    (reported next to it as self_reported_hours).
+    """
 
     def __call__(self, *, run: dict, case: dict) -> dict:
         budget = round(_weekly_hours(case) * config.BUDGET_SHARE * HORIZON_WEEKS, 1)
         idp = run.get("idp")
         if not idp:
             return {"within_time_budget": 1 if case.get("expect_error") else 0,
-                    "total_hours": None, "budget_hours": budget}
-        total = idp.get("total_hours")
-        if total is None:
-            total = sum(float(i.get("x_hours") or 0) for i in _items(run))
-        return {"within_time_budget": 1 if float(total) <= budget else 0,
-                "total_hours": float(total), "budget_hours": budget}
+                    "total_hours": None, "self_reported_hours": None, "budget_hours": budget}
+        total = computed_hours(run)
+        return {"within_time_budget": 1 if total <= budget else 0, "total_hours": total,
+                "self_reported_hours": _number(idp.get("total_hours")), "budget_hours": budget}
 
 
 class NoCompletedRecommendedEvaluator:
