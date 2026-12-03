@@ -13,6 +13,17 @@ PROMPTS_DIR = Path(__file__).resolve().parent / "prompts"
 AGENT_TEMPERATURE = 0.2  # gpt-4.1-mini agents only; o4-mini (reasoning) takes no temperature
 
 
+# Labelled input lines the orchestrator sends to each agent (prompts must name them).
+INPUT_LABELS: dict[str, list[str]] = {
+    "skills-gap-analyst": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID"],
+    "learning-curator": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON"],
+    "mentor-matcher": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON"],
+    "certification-guardian": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON"],
+    "pdp-composer": ["EMPLOYEE_ID", "TARGET_JOB_PROFILE_ID", "GAPS_JSON", "LEARNING_JSON", "MENTORS_JSON",
+                     "CERTIFICATIONS_JSON", "IDP_TEMPLATE_JSON", "AS_OF_DATE", "STAGE_ERRORS", "RULE"],
+}
+
+
 @dataclass
 class AgentSpec:
     name: str

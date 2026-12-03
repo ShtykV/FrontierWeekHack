@@ -208,11 +208,17 @@ def get_idp_template(job_profile_id: str) -> dict:
         raise LookupError(f"no IDP template for job profile {p['x_slug']}")
     tid = tpl[_pk("sb_individualdevelopmentplantemplate")]
     items = [{"id": i[_pk("sb_individualdevelopmentplanitemtemplate")], "name": i["sb_name"],
-              "method": i["sb_developmentmethodid"]["name"], "duration_days": i["sb_durationdays"],
+              "method": i["sb_developmentmethodid"]["name"],
+              "x_itemtemplateid": i[_pk("sb_individualdevelopmentplanitemtemplate")],
+              "sb_developmentmethodid": i["sb_developmentmethodid"], "duration_days": i["sb_durationdays"],
               "start_offset_days": i["sb_startdateoffsetdays"], "required": i["sb_isrequired"]}
              for i in _load("sb_individualdevelopmentplanitemtemplate") if _lid(i, "sb_idptemplateid") == tid]
+    methods = [{"id": m[_pk("sb_developmentmethod")], "logicalname": "sb_developmentmethod",
+                "name": m["sb_name"], "slug": m["x_slug"]} for m in _load("sb_developmentmethod")]
     return {"template": {"id": tid, "name": tpl["sb_name"], "job_profile_id": pid,
-                         "objective": tpl["sb_idpobjectiveid"]["name"]}, "items": items}
+                         "objective": tpl["sb_idpobjectiveid"]["name"],
+                         "sb_idpobjectiveid": tpl["sb_idpobjectiveid"]},
+            "items": items, "development_methods": methods}
 
 
 @_safe
@@ -362,7 +368,7 @@ TOOL_SCHEMAS: dict[str, dict] = {
 TOOL_DESCRIPTIONS: dict[str, str] = {
     "get_employee_profile": "Get an employee profile: contact, current and target job profile, actual skill levels, learning history and mentor.",
     "get_skill_gaps": "List skill gaps (delta > 0) between actual levels and the target job profile, largest first.",
-    "get_idp_template": "Get the IDP template and its item templates for a job profile.",
+    "get_idp_template": "Get the IDP template (with objective lookup), its item templates (with x_itemtemplateid and method lookup) and the list of development methods for a job profile.",
     "find_internal_learning": "Find internal course and path templates that teach the given skills, with this employee's history status. Completed ones have exclude=true.",
     "search_external_catalog": "Search the external course catalog by skill slugs.",
     "find_mentors": "Find colleagues with spare mentor capacity whose level meets the required level for the given skills.",

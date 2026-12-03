@@ -161,3 +161,14 @@ def test_mentors_explicit_target_profile():
     res = call("find_mentors", employee="daniel-okafor", skill_ids=[sid("system-design")],
                target_job_profile_id=t)["mentors"]
     assert res and all(m["required_level"] == 4 for m in res)
+
+
+def test_idp_template_has_method_lookups_and_objective():
+    t = call("get_idp_template", job_profile_id=make_id("sb_jobprofile", "devops-engineer"))
+    assert t["template"]["sb_idpobjectiveid"]["id"]
+    for i in t["items"]:
+        assert i["x_itemtemplateid"] == i["id"]
+        assert i["sb_developmentmethodid"]["logicalname"] == "sb_developmentmethod"
+    slugs = {m["slug"] for m in t["development_methods"]}
+    assert {"internal-course", "learning-path", "external-course", "mentoring", "certification",
+            "on-the-job-project"} <= slugs

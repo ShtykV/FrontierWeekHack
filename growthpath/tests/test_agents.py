@@ -67,3 +67,19 @@ def test_curator_prompt_rules():
     text = (agents.PROMPTS_DIR / agents.AGENT_SPECS["learning-curator"].prompt_file).read_text(encoding="utf-8")
     for needle in ("path", "module", "completed", "progress", "citation"):
         assert needle in text.lower()
+
+
+def test_prompts_name_every_orchestrator_label():
+    from growthpath import orchestrator
+    src = Path(orchestrator.__file__).read_text(encoding="utf-8")
+    assert set(agents.INPUT_LABELS) == set(agents.AGENT_SPECS)
+    for name, labels in agents.INPUT_LABELS.items():
+        text = (agents.PROMPTS_DIR / agents.AGENT_SPECS[name].prompt_file).read_text(encoding="utf-8")
+        for label in labels:
+            assert label in text, (name, label)
+            assert label in src, label  # orchestrator really sends it
+
+
+def test_gap_prompt_carries_current_profile():
+    text = (agents.PROMPTS_DIR / "skills_gap_analyst.md").read_text(encoding="utf-8")
+    assert "current_job_profile_id" in text and '"none"' in text

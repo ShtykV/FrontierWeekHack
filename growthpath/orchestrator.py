@@ -127,8 +127,8 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
             for n in names:
                 stage(n, with_gaps)
 
-        profile_id = (target_job_profile_id or (contact.get("sb_jobprofileid") or {}).get("id")
-                      or gap.data.get("job_profile_id"))
+        # The baseline template is always the CURRENT job profile (what the validator checks).
+        profile_id = (contact.get("sb_jobprofileid") or {}).get("id")
         template = get_idp_template(profile_id) if profile_id else json.dumps(
             {"error": "no job profile for template"})
         parts = base + [
