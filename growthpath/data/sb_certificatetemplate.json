@@ -1,0 +1,146 @@
+[
+  {
+    "sb_certificatetemplateid": "a7f81f72-c4af-5097-bd92-9bede5fdef9e",
+    "x_slug": "cloud-security-associate",
+    "sb_name": "Cloud Security Associate",
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_validityperiodmonth": 24,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "17a74fdc-437c-533a-bad0-12e9f807df14",
+    "x_slug": "kubernetes-operator",
+    "sb_name": "Kubernetes Operator",
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_validityperiodmonth": 24,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "16aba22c-3575-5faa-a82a-b1515956a7b4",
+    "x_slug": "terraform-associate",
+    "sb_name": "Terraform Associate",
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_validityperiodmonth": 24,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "661b2dc8-2f44-5060-841c-71ecfc88f7d5",
+    "x_slug": "contoso-cloud-practitioner",
+    "sb_name": "Contoso Cloud Practitioner",
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_validityperiodmonth": 24,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "b0c5273e-35e6-51ec-b55f-329c4f53f912",
+    "x_slug": "data-engineering-professional",
+    "sb_name": "Data Engineering Professional",
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_validityperiodmonth": 36,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "f6cc8680-2185-5d80-83b9-c511ea353fa1",
+    "x_slug": "sql-expert",
+    "sb_name": "SQL Expert",
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_validityperiodmonth": null,
+    "sb_perpetual": true
+  },
+  {
+    "sb_certificatetemplateid": "1a7e1c8d-26b5-5b90-9551-633d884d595a",
+    "x_slug": "test-automation-professional",
+    "sb_name": "Test Automation Professional",
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_validityperiodmonth": 24,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "27a2e099-b0e9-5ac3-bb15-e358af05491e",
+    "x_slug": "secure-coding-practitioner",
+    "sb_name": "Secure Coding Practitioner",
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_validityperiodmonth": null,
+    "sb_perpetual": true
+  },
+  {
+    "sb_certificatetemplateid": "de8f4bea-c63e-54c7-9d7c-6a0fe314a87b",
+    "x_slug": "system-design-professional",
+    "sb_name": "System Design Professional",
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_validityperiodmonth": 36,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "da38d5d6-2623-515d-b6b6-4d40567f5916",
+    "x_slug": "agile-delivery-lead",
+    "sb_name": "Agile Delivery Lead",
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_validityperiodmonth": 36,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "a51703a0-143f-5a79-876c-ac0f8f174e26",
+    "x_slug": "observability-engineer",
+    "sb_name": "Observability Engineer",
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_validityperiodmonth": 24,
+    "sb_perpetual": false
+  },
+  {
+    "sb_certificatetemplateid": "59b68905-9c51-509b-ade8-92ac40808215",
+    "x_slug": "incident-commander",
+    "sb_name": "Incident Commander",
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_validityperiodmonth": 24,
+    "sb_perpetual": false
+  }
+]

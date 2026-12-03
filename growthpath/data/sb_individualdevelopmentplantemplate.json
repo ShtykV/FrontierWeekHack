@@ -1,0 +1,77 @@
+[
+  {
+    "sb_individualdevelopmentplantemplateid": "edb25701-7dde-5504-9888-4e604213002b",
+    "x_slug": "middle-backend-engineer-idp",
+    "sb_name": "Middle Backend Engineer development plan",
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_idpobjectiveid": {
+      "id": "2c46086a-5b5e-5830-8824-5701e7073294",
+      "logicalname": "sb_idpobjective",
+      "name": "Promotion"
+    }
+  },
+  {
+    "sb_individualdevelopmentplantemplateid": "662c8e4f-ba7d-54de-a0ac-5f910164c8a8",
+    "x_slug": "senior-backend-engineer-idp",
+    "sb_name": "Senior Backend Engineer development plan",
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_idpobjectiveid": {
+      "id": "b70b5447-3730-5e83-9699-5f61c4cd6f36",
+      "logicalname": "sb_idpobjective",
+      "name": "Role change"
+    }
+  },
+  {
+    "sb_individualdevelopmentplantemplateid": "2b7085b0-e904-5d69-9c5e-c66a657f6d88",
+    "x_slug": "qa-engineer-idp",
+    "sb_name": "QA Engineer development plan",
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_idpobjectiveid": {
+      "id": "b70b5447-3730-5e83-9699-5f61c4cd6f36",
+      "logicalname": "sb_idpobjective",
+      "name": "Role change"
+    }
+  },
+  {
+    "sb_individualdevelopmentplantemplateid": "25d97c3e-b3f7-57e0-934a-fc212c54cd30",
+    "x_slug": "data-engineer-idp",
+    "sb_name": "Data Engineer development plan",
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_idpobjectiveid": {
+      "id": "2c46086a-5b5e-5830-8824-5701e7073294",
+      "logicalname": "sb_idpobjective",
+      "name": "Promotion"
+    }
+  },
+  {
+    "sb_individualdevelopmentplantemplateid": "e099c242-dc12-5f24-94c7-205cabf26bf0",
+    "x_slug": "devops-engineer-idp",
+    "sb_name": "DevOps Engineer development plan",
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_idpobjectiveid": {
+      "id": "928544ad-720a-54a8-99c5-f8b25acefcea",
+      "logicalname": "sb_idpobjective",
+      "name": "Certification renewal"
+    }
+  }
+]

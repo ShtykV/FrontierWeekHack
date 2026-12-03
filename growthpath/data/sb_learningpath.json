@@ -1,0 +1,86 @@
+[
+  {
+    "sb_learningpathid": "57345326-8824-57dd-ab4c-de8bd319d550",
+    "x_slug": "grace-adeyemi--backend-architecture-path",
+    "sb_name": "Backend Architecture Path",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "cb52cb8d-f9e3-5d84-8408-ca73ea129822",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Backend Architecture Path"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 33,
+    "sb_completiondate": null,
+    "sb_enddate": "2027-02-28T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningpathid": "92ae12a6-904d-5746-94d5-154a383ef53d",
+    "x_slug": "tomas-berg--data-engineering-path",
+    "sb_name": "Data Engineering Path",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Data Engineering Path"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 25,
+    "sb_completiondate": null,
+    "sb_enddate": "2027-03-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningpathid": "45bed745-d9b0-5137-b0de-9ac1d253a07a",
+    "x_slug": "ines-costa--devops-reliability-path",
+    "sb_name": "DevOps Reliability Path",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 30,
+    "sb_completiondate": null,
+    "sb_enddate": "2027-03-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningpathid": "2b648928-ce4c-5ba6-817f-4986cb0880b7",
+    "x_slug": "ana-silva--quality-engineering-path",
+    "sb_name": "Quality Engineering Path",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "04abd7bd-7a3e-5c27-880a-f595516b8f4e",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Quality Engineering Path"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-07-30T00:00:00Z",
+    "sb_enddate": "2026-08-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  }
+]

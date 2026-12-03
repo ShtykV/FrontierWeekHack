@@ -1,0 +1,57 @@
+[
+  {
+    "sb_gradeid": "d078842d-c257-542d-bee3-991848c8529d",
+    "x_slug": "proficiency-1",
+    "sb_name": "1 - Novice",
+    "sb_value": 1,
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_gradeid": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+    "x_slug": "proficiency-2",
+    "sb_name": "2 - Beginner",
+    "sb_value": 2,
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_gradeid": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+    "x_slug": "proficiency-3",
+    "sb_name": "3 - Competent",
+    "sb_value": 3,
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_gradeid": "368b726c-b5da-5c21-a296-76a53033a972",
+    "x_slug": "proficiency-4",
+    "sb_name": "4 - Advanced",
+    "sb_value": 4,
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_gradeid": "8f32cca4-284a-5e67-8f5b-ae6be331b5e9",
+    "x_slug": "proficiency-5",
+    "sb_name": "5 - Expert",
+    "sb_value": 5,
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  }
+]

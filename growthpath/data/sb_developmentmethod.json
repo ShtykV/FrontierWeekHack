@@ -1,0 +1,32 @@
+[
+  {
+    "sb_developmentmethodid": "e321a8b4-cc8e-5c14-bb9f-b260d8a44f25",
+    "x_slug": "internal-course",
+    "sb_name": "Internal course"
+  },
+  {
+    "sb_developmentmethodid": "f75599dd-1d2a-5e1a-983a-8f0c5e91094a",
+    "x_slug": "learning-path",
+    "sb_name": "Learning path"
+  },
+  {
+    "sb_developmentmethodid": "fde2be2e-0b92-5031-9e3e-957b9656843f",
+    "x_slug": "external-course",
+    "sb_name": "External course"
+  },
+  {
+    "sb_developmentmethodid": "a6d4a7d3-fea0-5806-b063-4405536c8cb1",
+    "x_slug": "mentoring",
+    "sb_name": "Mentoring"
+  },
+  {
+    "sb_developmentmethodid": "c9a2b7cd-4b74-5972-a252-02cf658f1fc4",
+    "x_slug": "certification",
+    "sb_name": "Certification"
+  },
+  {
+    "sb_developmentmethodid": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+    "x_slug": "on-the-job-project",
+    "sb_name": "On-the-job project"
+  }
+]

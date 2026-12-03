@@ -1,0 +1,1127 @@
+[
+  {
+    "sb_learningmoduletemplateid": "23ba93a2-94e3-561f-a1f9-e0a9e8a814cd",
+    "x_slug": "python-advanced--m1",
+    "sb_name": "Concurrency and asyncio",
+    "sb_description": "Concurrency and asyncio in Python Advanced.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6a1f98c-0079-5c1f-944f-870da14abb0f",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Python Advanced"
+    },
+    "sb_duration": 320,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "f0b5b584-e5ff-5ffb-800e-746d44f8ace3",
+    "x_slug": "python-advanced--m2",
+    "sb_name": "Packaging and typing",
+    "sb_description": "Packaging and typing in Python Advanced.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6a1f98c-0079-5c1f-944f-870da14abb0f",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Python Advanced"
+    },
+    "sb_duration": 320,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "621d5895-c520-5a77-bb9c-8319f0238f4c",
+    "x_slug": "python-advanced--m3",
+    "sb_name": "Performance profiling",
+    "sb_description": "Performance profiling in Python Advanced.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6a1f98c-0079-5c1f-944f-870da14abb0f",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Python Advanced"
+    },
+    "sb_duration": 320,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "ca86a28e-23e0-5de7-b2ad-e54c7d0b7f14",
+    "x_slug": "distributed-systems-fundamentals--m1",
+    "sb_name": "Consistency and consensus",
+    "sb_description": "Consistency and consensus in Distributed Systems Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Distributed Systems Fundamentals"
+    },
+    "sb_duration": 240,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "82213e73-b32b-519b-992c-8400f5eb4af3",
+    "x_slug": "distributed-systems-fundamentals--m2",
+    "sb_name": "Messaging and queues",
+    "sb_description": "Messaging and queues in Distributed Systems Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Distributed Systems Fundamentals"
+    },
+    "sb_duration": 240,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "43774b6f-d49a-566c-bb22-0c411c76d481",
+    "x_slug": "distributed-systems-fundamentals--m3",
+    "sb_name": "Failure handling patterns",
+    "sb_description": "Failure handling patterns in Distributed Systems Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Distributed Systems Fundamentals"
+    },
+    "sb_duration": 240,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "929d2668-6e87-54d9-a919-f77b80172228",
+    "x_slug": "api-design-rest--m1",
+    "sb_name": "Resource modeling",
+    "sb_description": "Resource modeling in REST API Design.",
+    "sb_learningcoursetemplateid": {
+      "id": "2b8e5d1d-d785-5825-8e7d-687de3a95df6",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "REST API Design"
+    },
+    "sb_duration": 200,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "6754761f-6d2d-5191-a6f9-2bd022a088b1",
+    "x_slug": "api-design-rest--m2",
+    "sb_name": "Versioning and compatibility",
+    "sb_description": "Versioning and compatibility in REST API Design.",
+    "sb_learningcoursetemplateid": {
+      "id": "2b8e5d1d-d785-5825-8e7d-687de3a95df6",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "REST API Design"
+    },
+    "sb_duration": 200,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "c4e9dd4a-e18d-50a5-9aa7-e788fe232d62",
+    "x_slug": "api-design-rest--m3",
+    "sb_name": "API security and rate limits",
+    "sb_description": "API security and rate limits in REST API Design.",
+    "sb_learningcoursetemplateid": {
+      "id": "2b8e5d1d-d785-5825-8e7d-687de3a95df6",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "REST API Design"
+    },
+    "sb_duration": 200,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "0161bc82-b132-542c-bcf7-afd0f3ff1688",
+    "x_slug": "system-design-basics--m1",
+    "sb_name": "Requirements and capacity planning",
+    "sb_description": "Requirements and capacity planning in System Design Basics.",
+    "sb_learningcoursetemplateid": {
+      "id": "8c61c04d-5f43-507e-a3a5-c325324413f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "System Design Basics"
+    },
+    "sb_duration": 280,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "8bcd7237-c8ae-59e2-b05c-5580a0e9af1f",
+    "x_slug": "system-design-basics--m2",
+    "sb_name": "Scaling and caching",
+    "sb_description": "Scaling and caching in System Design Basics.",
+    "sb_learningcoursetemplateid": {
+      "id": "8c61c04d-5f43-507e-a3a5-c325324413f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "System Design Basics"
+    },
+    "sb_duration": 280,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "e1c49d57-cd8f-53c3-9d75-b4a911a4c122",
+    "x_slug": "system-design-basics--m3",
+    "sb_name": "Design review workshop",
+    "sb_description": "Design review workshop in System Design Basics.",
+    "sb_learningcoursetemplateid": {
+      "id": "8c61c04d-5f43-507e-a3a5-c325324413f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "System Design Basics"
+    },
+    "sb_duration": 280,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "6c0bce25-35b2-52d0-96d0-3eef2c7377b9",
+    "x_slug": "code-review-practices--m1",
+    "sb_name": "Giving useful feedback",
+    "sb_description": "Giving useful feedback in Code Review Practices.",
+    "sb_learningcoursetemplateid": {
+      "id": "4fd0dd95-d966-5f05-8840-11f2d8c9122c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Code Review Practices"
+    },
+    "sb_duration": 120,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "e0db4ba7-05da-5ad0-a6d9-d26306c5ee56",
+    "x_slug": "code-review-practices--m2",
+    "sb_name": "Reviewing for design",
+    "sb_description": "Reviewing for design in Code Review Practices.",
+    "sb_learningcoursetemplateid": {
+      "id": "4fd0dd95-d966-5f05-8840-11f2d8c9122c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Code Review Practices"
+    },
+    "sb_duration": 120,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "61654878-0cee-5dbd-a855-54a4f72fd31e",
+    "x_slug": "code-review-practices--m3",
+    "sb_name": "Review automation",
+    "sb_description": "Review automation in Code Review Practices.",
+    "sb_learningcoursetemplateid": {
+      "id": "4fd0dd95-d966-5f05-8840-11f2d8c9122c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Code Review Practices"
+    },
+    "sb_duration": 120,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "074017db-f6ea-5264-a89c-0a9ed27b059a",
+    "x_slug": "sql-for-analytics--m1",
+    "sb_name": "Joins and aggregations",
+    "sb_description": "Joins and aggregations in SQL for Analytics.",
+    "sb_learningcoursetemplateid": {
+      "id": "a8431dda-0853-514e-a727-af0fd40aac46",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "SQL for Analytics"
+    },
+    "sb_duration": 240,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "ba1637b2-b5c1-503b-a18f-0b01a366a14d",
+    "x_slug": "sql-for-analytics--m2",
+    "sb_name": "Window functions",
+    "sb_description": "Window functions in SQL for Analytics.",
+    "sb_learningcoursetemplateid": {
+      "id": "a8431dda-0853-514e-a727-af0fd40aac46",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "SQL for Analytics"
+    },
+    "sb_duration": 240,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "6077b2b0-e335-5694-803a-0c4eb494b317",
+    "x_slug": "sql-for-analytics--m3",
+    "sb_name": "Query plans basics",
+    "sb_description": "Query plans basics in SQL for Analytics.",
+    "sb_learningcoursetemplateid": {
+      "id": "a8431dda-0853-514e-a727-af0fd40aac46",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "SQL for Analytics"
+    },
+    "sb_duration": 240,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "20c7cd24-d4e9-5b39-b100-244e4ebf6cd1",
+    "x_slug": "advanced-sql-performance--m1",
+    "sb_name": "Indexing strategies",
+    "sb_description": "Indexing strategies in Advanced SQL Performance.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6b01618-12c9-54e7-96be-54c29f5a282c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Advanced SQL Performance"
+    },
+    "sb_duration": 240,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "76c312aa-32e2-5d3b-8764-0bd5ee1541ee",
+    "x_slug": "advanced-sql-performance--m2",
+    "sb_name": "Partitioning",
+    "sb_description": "Partitioning in Advanced SQL Performance.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6b01618-12c9-54e7-96be-54c29f5a282c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Advanced SQL Performance"
+    },
+    "sb_duration": 240,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "d6726784-6baf-538f-a765-0eabd20cf207",
+    "x_slug": "advanced-sql-performance--m3",
+    "sb_name": "Tuning slow queries",
+    "sb_description": "Tuning slow queries in Advanced SQL Performance.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6b01618-12c9-54e7-96be-54c29f5a282c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Advanced SQL Performance"
+    },
+    "sb_duration": 240,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "daa835c7-e504-5f5a-906c-1846044e229b",
+    "x_slug": "data-modeling-essentials--m1",
+    "sb_name": "Normalization and keys",
+    "sb_description": "Normalization and keys in Data Modeling Essentials.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6f06d58-cbdb-5eea-b198-5fd78629c82e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Modeling Essentials"
+    },
+    "sb_duration": 280,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "e092c2de-d785-5cbd-a539-3386a72a8fb9",
+    "x_slug": "data-modeling-essentials--m2",
+    "sb_name": "Dimensional modeling",
+    "sb_description": "Dimensional modeling in Data Modeling Essentials.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6f06d58-cbdb-5eea-b198-5fd78629c82e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Modeling Essentials"
+    },
+    "sb_duration": 280,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "91c03af5-77c0-5e75-be00-205b7eaccc75",
+    "x_slug": "data-modeling-essentials--m3",
+    "sb_name": "Modeling for the lakehouse",
+    "sb_description": "Modeling for the lakehouse in Data Modeling Essentials.",
+    "sb_learningcoursetemplateid": {
+      "id": "a6f06d58-cbdb-5eea-b198-5fd78629c82e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Modeling Essentials"
+    },
+    "sb_duration": 280,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "26b323e7-233b-5ddc-952e-36f0702f377b",
+    "x_slug": "spark-fundamentals--m1",
+    "sb_name": "DataFrames and transformations",
+    "sb_description": "DataFrames and transformations in Spark Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "1a8ac1fc-276e-5788-9668-380b7ef74b32",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Spark Fundamentals"
+    },
+    "sb_duration": 320,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "13502612-76cd-5769-abaf-70f158621e74",
+    "x_slug": "spark-fundamentals--m2",
+    "sb_name": "Joins and shuffles",
+    "sb_description": "Joins and shuffles in Spark Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "1a8ac1fc-276e-5788-9668-380b7ef74b32",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Spark Fundamentals"
+    },
+    "sb_duration": 320,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "fe528b74-df52-5fe5-ab5d-7a2c073d837f",
+    "x_slug": "spark-fundamentals--m3",
+    "sb_name": "Spark job tuning",
+    "sb_description": "Spark job tuning in Spark Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "1a8ac1fc-276e-5788-9668-380b7ef74b32",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Spark Fundamentals"
+    },
+    "sb_duration": 320,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "5774b340-2253-5f87-a43b-a33108c78e79",
+    "x_slug": "data-quality-testing--m1",
+    "sb_name": "Data contracts",
+    "sb_description": "Data contracts in Data Quality Testing.",
+    "sb_learningcoursetemplateid": {
+      "id": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Quality Testing"
+    },
+    "sb_duration": 160,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "0f7af2c6-b5d5-5a4b-8b80-8fc08dbfe270",
+    "x_slug": "data-quality-testing--m2",
+    "sb_name": "Validation rules",
+    "sb_description": "Validation rules in Data Quality Testing.",
+    "sb_learningcoursetemplateid": {
+      "id": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Quality Testing"
+    },
+    "sb_duration": 160,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "e7ab04c0-5c14-5dff-907c-7c6ca1cfb3b8",
+    "x_slug": "data-quality-testing--m3",
+    "sb_name": "Monitoring data drift",
+    "sb_description": "Monitoring data drift in Data Quality Testing.",
+    "sb_learningcoursetemplateid": {
+      "id": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Quality Testing"
+    },
+    "sb_duration": 160,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "2aa11a39-e35f-5d07-ad7e-59d88241e58f",
+    "x_slug": "test-automation-with-pytest--m1",
+    "sb_name": "Fixtures and parametrization",
+    "sb_description": "Fixtures and parametrization in Test Automation with pytest.",
+    "sb_learningcoursetemplateid": {
+      "id": "068a2e83-8d60-5a20-902a-252f2a473c95",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Automation with pytest"
+    },
+    "sb_duration": 240,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "22fc8081-93bf-5720-8c42-051d87e58b85",
+    "x_slug": "test-automation-with-pytest--m2",
+    "sb_name": "API and UI test layers",
+    "sb_description": "API and UI test layers in Test Automation with pytest.",
+    "sb_learningcoursetemplateid": {
+      "id": "068a2e83-8d60-5a20-902a-252f2a473c95",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Automation with pytest"
+    },
+    "sb_duration": 240,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "d8fe4acc-d481-5713-9eab-13b9fc856b7e",
+    "x_slug": "test-automation-with-pytest--m3",
+    "sb_name": "Flaky test hygiene",
+    "sb_description": "Flaky test hygiene in Test Automation with pytest.",
+    "sb_learningcoursetemplateid": {
+      "id": "068a2e83-8d60-5a20-902a-252f2a473c95",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Automation with pytest"
+    },
+    "sb_duration": 240,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "1e3c833e-53af-5bbe-88e2-c8c213cdc633",
+    "x_slug": "performance-testing-k6--m1",
+    "sb_name": "Load models",
+    "sb_description": "Load models in Performance Testing with k6.",
+    "sb_learningcoursetemplateid": {
+      "id": "7824344c-be5d-546b-930c-c1f98a0eca5b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Performance Testing with k6"
+    },
+    "sb_duration": 160,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "b6372880-91d1-5294-bc04-a77b836d0c12",
+    "x_slug": "performance-testing-k6--m2",
+    "sb_name": "Writing k6 scripts",
+    "sb_description": "Writing k6 scripts in Performance Testing with k6.",
+    "sb_learningcoursetemplateid": {
+      "id": "7824344c-be5d-546b-930c-c1f98a0eca5b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Performance Testing with k6"
+    },
+    "sb_duration": 160,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "56c25fab-448b-544a-ab91-062cd5dedd8b",
+    "x_slug": "performance-testing-k6--m3",
+    "sb_name": "Reading the results",
+    "sb_description": "Reading the results in Performance Testing with k6.",
+    "sb_learningcoursetemplateid": {
+      "id": "7824344c-be5d-546b-930c-c1f98a0eca5b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Performance Testing with k6"
+    },
+    "sb_duration": 160,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "94c2a973-ffb1-596b-8b4e-7f3ba0961e7e",
+    "x_slug": "test-design-techniques--m1",
+    "sb_name": "Equivalence and boundaries",
+    "sb_description": "Equivalence and boundaries in Test Design Techniques.",
+    "sb_learningcoursetemplateid": {
+      "id": "c3fc9b3b-13ea-579b-ac60-357d8f743690",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Design Techniques"
+    },
+    "sb_duration": 160,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "5b5558fb-2a27-54cc-afd9-a3459282f57e",
+    "x_slug": "test-design-techniques--m2",
+    "sb_name": "Risk-based testing",
+    "sb_description": "Risk-based testing in Test Design Techniques.",
+    "sb_learningcoursetemplateid": {
+      "id": "c3fc9b3b-13ea-579b-ac60-357d8f743690",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Design Techniques"
+    },
+    "sb_duration": 160,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "6d722416-bbb5-5985-aa9e-ef648226d97f",
+    "x_slug": "test-design-techniques--m3",
+    "sb_name": "Exploratory sessions",
+    "sb_description": "Exploratory sessions in Test Design Techniques.",
+    "sb_learningcoursetemplateid": {
+      "id": "c3fc9b3b-13ea-579b-ac60-357d8f743690",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Design Techniques"
+    },
+    "sb_duration": 160,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "3a3500fd-8ce0-5fc4-91b0-9dd3e6593827",
+    "x_slug": "docker-essentials--m1",
+    "sb_name": "Images and layers",
+    "sb_description": "Images and layers in Docker Essentials.",
+    "sb_learningcoursetemplateid": {
+      "id": "63b39e29-784a-59bd-b592-0ff60e70f3f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Docker Essentials"
+    },
+    "sb_duration": 160,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "e032dc2a-1b91-5db8-bfd4-1afdd1b19ae8",
+    "x_slug": "docker-essentials--m2",
+    "sb_name": "Networking and volumes",
+    "sb_description": "Networking and volumes in Docker Essentials.",
+    "sb_learningcoursetemplateid": {
+      "id": "63b39e29-784a-59bd-b592-0ff60e70f3f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Docker Essentials"
+    },
+    "sb_duration": 160,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "be59b789-8149-5a2f-872c-ad9344c301f3",
+    "x_slug": "docker-essentials--m3",
+    "sb_name": "Secure container builds",
+    "sb_description": "Secure container builds in Docker Essentials.",
+    "sb_learningcoursetemplateid": {
+      "id": "63b39e29-784a-59bd-b592-0ff60e70f3f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Docker Essentials"
+    },
+    "sb_duration": 160,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "74d69712-7daf-54d6-9eaa-f5f7c66621fa",
+    "x_slug": "kubernetes-administration--m1",
+    "sb_name": "Cluster architecture",
+    "sb_description": "Cluster architecture in Kubernetes Administration.",
+    "sb_learningcoursetemplateid": {
+      "id": "860611c8-14ea-58b4-b51d-fa534bfc20e7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Kubernetes Administration"
+    },
+    "sb_duration": 400,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "46206b74-4e23-5597-ac41-4794f43ad8f7",
+    "x_slug": "kubernetes-administration--m2",
+    "sb_name": "Workloads and scheduling",
+    "sb_description": "Workloads and scheduling in Kubernetes Administration.",
+    "sb_learningcoursetemplateid": {
+      "id": "860611c8-14ea-58b4-b51d-fa534bfc20e7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Kubernetes Administration"
+    },
+    "sb_duration": 400,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "9cf3201c-44e9-510c-95c4-27af33d9ad0a",
+    "x_slug": "kubernetes-administration--m3",
+    "sb_name": "Cluster operations and upgrades",
+    "sb_description": "Cluster operations and upgrades in Kubernetes Administration.",
+    "sb_learningcoursetemplateid": {
+      "id": "860611c8-14ea-58b4-b51d-fa534bfc20e7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Kubernetes Administration"
+    },
+    "sb_duration": 400,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "819fd09e-4da8-5686-b77b-2164ccbca02e",
+    "x_slug": "terraform-infrastructure-as-code--m1",
+    "sb_name": "Providers and state",
+    "sb_description": "Providers and state in Terraform Infrastructure as Code.",
+    "sb_learningcoursetemplateid": {
+      "id": "69c82000-2dd7-508e-9f1b-ddc264c154d9",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Terraform Infrastructure as Code"
+    },
+    "sb_duration": 280,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "fad4525f-2f3b-5e9e-a82d-ed4f73989058",
+    "x_slug": "terraform-infrastructure-as-code--m2",
+    "sb_name": "Modules",
+    "sb_description": "Modules in Terraform Infrastructure as Code.",
+    "sb_learningcoursetemplateid": {
+      "id": "69c82000-2dd7-508e-9f1b-ddc264c154d9",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Terraform Infrastructure as Code"
+    },
+    "sb_duration": 280,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "8eae2118-52cf-5cf4-9e65-af9512ab2a3d",
+    "x_slug": "terraform-infrastructure-as-code--m3",
+    "sb_name": "Testing and pipelines for IaC",
+    "sb_description": "Testing and pipelines for IaC in Terraform Infrastructure as Code.",
+    "sb_learningcoursetemplateid": {
+      "id": "69c82000-2dd7-508e-9f1b-ddc264c154d9",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Terraform Infrastructure as Code"
+    },
+    "sb_duration": 280,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "8d7690f2-93a5-5afc-82e9-5b8eefb96fc0",
+    "x_slug": "ci-cd-pipelines--m1",
+    "sb_name": "Pipeline design",
+    "sb_description": "Pipeline design in CI/CD Pipelines.",
+    "sb_learningcoursetemplateid": {
+      "id": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "CI/CD Pipelines"
+    },
+    "sb_duration": 200,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "ca111e9c-45e1-58d7-ae51-4866e51ddea9",
+    "x_slug": "ci-cd-pipelines--m2",
+    "sb_name": "Release strategies",
+    "sb_description": "Release strategies in CI/CD Pipelines.",
+    "sb_learningcoursetemplateid": {
+      "id": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "CI/CD Pipelines"
+    },
+    "sb_duration": 200,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "3f68099f-2970-518a-a8b6-d63ef96dbdba",
+    "x_slug": "ci-cd-pipelines--m3",
+    "sb_name": "Pipeline security",
+    "sb_description": "Pipeline security in CI/CD Pipelines.",
+    "sb_learningcoursetemplateid": {
+      "id": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "CI/CD Pipelines"
+    },
+    "sb_duration": 200,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "8661ec85-58a5-57ee-b07a-2e0b89ce7477",
+    "x_slug": "observability-with-opentelemetry--m1",
+    "sb_name": "Traces, metrics and logs",
+    "sb_description": "Traces, metrics and logs in Observability with OpenTelemetry.",
+    "sb_learningcoursetemplateid": {
+      "id": "2efd694f-4631-59f5-aa67-0b61f010ab62",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_duration": 200,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "e2600d8a-92fd-5b17-a8bd-d572c333d96b",
+    "x_slug": "observability-with-opentelemetry--m2",
+    "sb_name": "Instrumenting services",
+    "sb_description": "Instrumenting services in Observability with OpenTelemetry.",
+    "sb_learningcoursetemplateid": {
+      "id": "2efd694f-4631-59f5-aa67-0b61f010ab62",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_duration": 200,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "1bf69a24-0c69-53f1-9cdb-1f285ddef7b5",
+    "x_slug": "observability-with-opentelemetry--m3",
+    "sb_name": "Alerting and SLOs",
+    "sb_description": "Alerting and SLOs in Observability with OpenTelemetry.",
+    "sb_learningcoursetemplateid": {
+      "id": "2efd694f-4631-59f5-aa67-0b61f010ab62",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_duration": 200,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "e37a1912-a5c8-51c3-a6b4-5e20e56500e6",
+    "x_slug": "azure-cloud-fundamentals--m1",
+    "sb_name": "Core services",
+    "sb_description": "Core services in Azure Cloud Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Azure Cloud Fundamentals"
+    },
+    "sb_duration": 200,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "15442389-e52a-54f5-95b4-8df877fa0923",
+    "x_slug": "azure-cloud-fundamentals--m2",
+    "sb_name": "Identity and networking",
+    "sb_description": "Identity and networking in Azure Cloud Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Azure Cloud Fundamentals"
+    },
+    "sb_duration": 200,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "ed36aadc-be14-55e0-bdae-fd93ffe0b3db",
+    "x_slug": "azure-cloud-fundamentals--m3",
+    "sb_name": "Cost management",
+    "sb_description": "Cost management in Azure Cloud Fundamentals.",
+    "sb_learningcoursetemplateid": {
+      "id": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Azure Cloud Fundamentals"
+    },
+    "sb_duration": 200,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "1c6e18fb-a048-53c2-ad22-55858e2ecec5",
+    "x_slug": "cloud-security-basics--m1",
+    "sb_name": "Shared responsibility",
+    "sb_description": "Shared responsibility in Cloud Security Basics.",
+    "sb_learningcoursetemplateid": {
+      "id": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Cloud Security Basics"
+    },
+    "sb_duration": 200,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "75f7f3d1-5125-5dd2-bf11-a46d3e101573",
+    "x_slug": "cloud-security-basics--m2",
+    "sb_name": "Identity and access",
+    "sb_description": "Identity and access in Cloud Security Basics.",
+    "sb_learningcoursetemplateid": {
+      "id": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Cloud Security Basics"
+    },
+    "sb_duration": 200,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "aa87bd21-7475-51d1-9993-a83fc7b6f0db",
+    "x_slug": "cloud-security-basics--m3",
+    "sb_name": "Network and data protection",
+    "sb_description": "Network and data protection in Cloud Security Basics.",
+    "sb_learningcoursetemplateid": {
+      "id": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Cloud Security Basics"
+    },
+    "sb_duration": 200,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "783242fd-6e28-572d-9f64-e228884f0c52",
+    "x_slug": "secrets-management--m1",
+    "sb_name": "Vault patterns",
+    "sb_description": "Vault patterns in Secrets Management.",
+    "sb_learningcoursetemplateid": {
+      "id": "3c35521e-6e7c-57a7-8457-a6617ed341cf",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Secrets Management"
+    },
+    "sb_duration": 120,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "6e34514d-cf84-5faa-8ba9-ee8fa4692f1a",
+    "x_slug": "secrets-management--m2",
+    "sb_name": "Rotation and leasing",
+    "sb_description": "Rotation and leasing in Secrets Management.",
+    "sb_learningcoursetemplateid": {
+      "id": "3c35521e-6e7c-57a7-8457-a6617ed341cf",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Secrets Management"
+    },
+    "sb_duration": 120,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "22cfe2c3-14ec-566e-aec3-f2a659af018f",
+    "x_slug": "secrets-management--m3",
+    "sb_name": "Secrets in pipelines",
+    "sb_description": "Secrets in pipelines in Secrets Management.",
+    "sb_learningcoursetemplateid": {
+      "id": "3c35521e-6e7c-57a7-8457-a6617ed341cf",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Secrets Management"
+    },
+    "sb_duration": 120,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "36b8327a-2233-54c0-bdae-721061c89e8e",
+    "x_slug": "threat-modeling-workshop--m1",
+    "sb_name": "STRIDE basics",
+    "sb_description": "STRIDE basics in Threat Modeling Workshop.",
+    "sb_learningcoursetemplateid": {
+      "id": "a2980f9a-c9da-59a5-bcae-ee34563c27ff",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Threat Modeling Workshop"
+    },
+    "sb_duration": 160,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "62850992-606a-5d27-a47e-d6b3579b8f8b",
+    "x_slug": "threat-modeling-workshop--m2",
+    "sb_name": "Modeling a real service",
+    "sb_description": "Modeling a real service in Threat Modeling Workshop.",
+    "sb_learningcoursetemplateid": {
+      "id": "a2980f9a-c9da-59a5-bcae-ee34563c27ff",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Threat Modeling Workshop"
+    },
+    "sb_duration": 160,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "1796c1c5-5208-56d4-8c97-7e5a79a176c5",
+    "x_slug": "threat-modeling-workshop--m3",
+    "sb_name": "Mitigation planning",
+    "sb_description": "Mitigation planning in Threat Modeling Workshop.",
+    "sb_learningcoursetemplateid": {
+      "id": "a2980f9a-c9da-59a5-bcae-ee34563c27ff",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Threat Modeling Workshop"
+    },
+    "sb_duration": 160,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "11baf159-b598-5531-b379-104c841015ce",
+    "x_slug": "mentoring-skills--m1",
+    "sb_name": "Setting goals together",
+    "sb_description": "Setting goals together in Mentoring Skills.",
+    "sb_learningcoursetemplateid": {
+      "id": "5f8510c3-7d73-547f-8399-ed3415ca74c7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Mentoring Skills"
+    },
+    "sb_duration": 160,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "95944746-45d0-5c16-9e92-08cd0dfc30c9",
+    "x_slug": "mentoring-skills--m2",
+    "sb_name": "Coaching conversations",
+    "sb_description": "Coaching conversations in Mentoring Skills.",
+    "sb_learningcoursetemplateid": {
+      "id": "5f8510c3-7d73-547f-8399-ed3415ca74c7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Mentoring Skills"
+    },
+    "sb_duration": 160,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "4788467d-6623-5d6b-b1de-e865e61ebe1b",
+    "x_slug": "mentoring-skills--m3",
+    "sb_name": "Giving feedback",
+    "sb_description": "Giving feedback in Mentoring Skills.",
+    "sb_learningcoursetemplateid": {
+      "id": "5f8510c3-7d73-547f-8399-ed3415ca74c7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Mentoring Skills"
+    },
+    "sb_duration": 160,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "4f9f5502-8810-5e4c-ae05-b89bd7067c97",
+    "x_slug": "effective-communication--m1",
+    "sb_name": "Writing for engineers",
+    "sb_description": "Writing for engineers in Effective Communication.",
+    "sb_learningcoursetemplateid": {
+      "id": "afec13bb-65f7-5335-9844-c41102b0169b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Effective Communication"
+    },
+    "sb_duration": 120,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "085351a4-722c-5986-a97a-6c6d67797bd2",
+    "x_slug": "effective-communication--m2",
+    "sb_name": "Presenting technical ideas",
+    "sb_description": "Presenting technical ideas in Effective Communication.",
+    "sb_learningcoursetemplateid": {
+      "id": "afec13bb-65f7-5335-9844-c41102b0169b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Effective Communication"
+    },
+    "sb_duration": 120,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "34f020c8-8b73-596c-a8f5-f93d111b3410",
+    "x_slug": "effective-communication--m3",
+    "sb_name": "Handling disagreement",
+    "sb_description": "Handling disagreement in Effective Communication.",
+    "sb_learningcoursetemplateid": {
+      "id": "afec13bb-65f7-5335-9844-c41102b0169b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Effective Communication"
+    },
+    "sb_duration": 120,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  },
+  {
+    "sb_learningmoduletemplateid": "4bbb6d23-4527-5057-b3ed-5a0da0d73130",
+    "x_slug": "incident-response-playbook--m1",
+    "sb_name": "On-call fundamentals",
+    "sb_description": "On-call fundamentals in Incident Response Playbook.",
+    "sb_learningcoursetemplateid": {
+      "id": "c571fbe4-aeb3-5926-891f-30de3d27831e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Incident Response Playbook"
+    },
+    "sb_duration": 160,
+    "sb_order": 1,
+    "sb_coursetypecode": 3,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "b49a206c-f966-5fa0-9631-d87182d7467b",
+    "x_slug": "incident-response-playbook--m2",
+    "sb_name": "Running an incident",
+    "sb_description": "Running an incident in Incident Response Playbook.",
+    "sb_learningcoursetemplateid": {
+      "id": "c571fbe4-aeb3-5926-891f-30de3d27831e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Incident Response Playbook"
+    },
+    "sb_duration": 160,
+    "sb_order": 2,
+    "sb_coursetypecode": 1,
+    "sb_passingpercent": null
+  },
+  {
+    "sb_learningmoduletemplateid": "510c5e02-07e2-5c5e-8b51-65404cdf6b35",
+    "x_slug": "incident-response-playbook--m3",
+    "sb_name": "Blameless postmortems",
+    "sb_description": "Blameless postmortems in Incident Response Playbook.",
+    "sb_learningcoursetemplateid": {
+      "id": "c571fbe4-aeb3-5926-891f-30de3d27831e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Incident Response Playbook"
+    },
+    "sb_duration": 160,
+    "sb_order": 3,
+    "sb_coursetypecode": 2,
+    "sb_passingpercent": 80
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "sb_skillid": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+    "x_slug": "python",
+    "sb_name": "Python",
+    "sb_description": "Python proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "2293a21c-b828-5664-ac4b-963a3f4bfc92",
+      "logicalname": "sb_competency",
+      "name": "Backend Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+    "x_slug": "api-design",
+    "sb_name": "API Design",
+    "sb_description": "API Design proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "2293a21c-b828-5664-ac4b-963a3f4bfc92",
+      "logicalname": "sb_competency",
+      "name": "Backend Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "cf58c44b-e546-5778-9951-c88d9234d632",
+    "x_slug": "system-design",
+    "sb_name": "System Design",
+    "sb_description": "System Design proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "2293a21c-b828-5664-ac4b-963a3f4bfc92",
+      "logicalname": "sb_competency",
+      "name": "Backend Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+    "x_slug": "distributed-systems",
+    "sb_name": "Distributed Systems",
+    "sb_description": "Distributed Systems proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "2293a21c-b828-5664-ac4b-963a3f4bfc92",
+      "logicalname": "sb_competency",
+      "name": "Backend Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+    "x_slug": "code-review",
+    "sb_name": "Code Review",
+    "sb_description": "Code Review proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "2293a21c-b828-5664-ac4b-963a3f4bfc92",
+      "logicalname": "sb_competency",
+      "name": "Backend Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "b13f2a62-a491-52f9-8872-633ab315014a",
+    "x_slug": "sql",
+    "sb_name": "SQL",
+    "sb_description": "SQL proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "b9417852-bf8a-5702-b317-ca6ba5b0c695",
+      "logicalname": "sb_competency",
+      "name": "Data Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "991d45ea-d86d-5d49-9854-6a101ac6c948",
+    "x_slug": "data-modeling",
+    "sb_name": "Data Modeling",
+    "sb_description": "Data Modeling proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "b9417852-bf8a-5702-b317-ca6ba5b0c695",
+      "logicalname": "sb_competency",
+      "name": "Data Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "ed388571-c801-54fe-9d90-476f6d73f697",
+    "x_slug": "etl-pipelines",
+    "sb_name": "ETL Pipelines",
+    "sb_description": "ETL Pipelines proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "b9417852-bf8a-5702-b317-ca6ba5b0c695",
+      "logicalname": "sb_competency",
+      "name": "Data Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "64051d3f-7f66-5ea7-be92-0f135a5f7728",
+    "x_slug": "spark",
+    "sb_name": "Apache Spark",
+    "sb_description": "Apache Spark proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "b9417852-bf8a-5702-b317-ca6ba5b0c695",
+      "logicalname": "sb_competency",
+      "name": "Data Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "62a62021-2047-5d8c-871e-52cb76e947c2",
+    "x_slug": "data-quality",
+    "sb_name": "Data Quality",
+    "sb_description": "Data Quality proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "b9417852-bf8a-5702-b317-ca6ba5b0c695",
+      "logicalname": "sb_competency",
+      "name": "Data Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "e2dc560c-2e58-5f16-9504-df60162abdc0",
+    "x_slug": "test-automation",
+    "sb_name": "Test Automation",
+    "sb_description": "Test Automation proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "15568f9b-94e0-5f5f-b248-4f7cd71b5468",
+      "logicalname": "sb_competency",
+      "name": "Quality Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "c9a48074-33a6-5713-a91f-14148105c289",
+    "x_slug": "performance-testing",
+    "sb_name": "Performance Testing",
+    "sb_description": "Performance Testing proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "15568f9b-94e0-5f5f-b248-4f7cd71b5468",
+      "logicalname": "sb_competency",
+      "name": "Quality Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "63e0ac0b-a04b-56ad-aaff-25d6eb191f3f",
+    "x_slug": "test-design",
+    "sb_name": "Test Design",
+    "sb_description": "Test Design proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "15568f9b-94e0-5f5f-b248-4f7cd71b5468",
+      "logicalname": "sb_competency",
+      "name": "Quality Engineering"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "a58569d2-2074-59fa-a076-ce616d935d07",
+    "x_slug": "docker",
+    "sb_name": "Docker",
+    "sb_description": "Docker proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "8cb8c3c7-1ce9-5149-9bbf-f462bbbd1bcc",
+      "logicalname": "sb_competency",
+      "name": "DevOps and Cloud"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
+    "x_slug": "kubernetes",
+    "sb_name": "Kubernetes",
+    "sb_description": "Kubernetes proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "8cb8c3c7-1ce9-5149-9bbf-f462bbbd1bcc",
+      "logicalname": "sb_competency",
+      "name": "DevOps and Cloud"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "ce8d3f8c-4ac2-5b59-9033-f85b37eb338c",
+    "x_slug": "terraform",
+    "sb_name": "Terraform",
+    "sb_description": "Terraform proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "8cb8c3c7-1ce9-5149-9bbf-f462bbbd1bcc",
+      "logicalname": "sb_competency",
+      "name": "DevOps and Cloud"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+    "x_slug": "ci-cd",
+    "sb_name": "CI/CD",
+    "sb_description": "CI/CD proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "8cb8c3c7-1ce9-5149-9bbf-f462bbbd1bcc",
+      "logicalname": "sb_competency",
+      "name": "DevOps and Cloud"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+    "x_slug": "observability",
+    "sb_name": "Observability",
+    "sb_description": "Observability proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "8cb8c3c7-1ce9-5149-9bbf-f462bbbd1bcc",
+      "logicalname": "sb_competency",
+      "name": "DevOps and Cloud"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "1d3c2bd7-3052-59e3-89f4-73bae43f6938",
+    "x_slug": "cloud-azure",
+    "sb_name": "Azure Cloud",
+    "sb_description": "Azure Cloud proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "8cb8c3c7-1ce9-5149-9bbf-f462bbbd1bcc",
+      "logicalname": "sb_competency",
+      "name": "DevOps and Cloud"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "8506b1f5-1adc-57a0-86ad-8547a5829909",
+    "x_slug": "incident-response",
+    "sb_name": "Incident Response",
+    "sb_description": "Incident Response proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "8cb8c3c7-1ce9-5149-9bbf-f462bbbd1bcc",
+      "logicalname": "sb_competency",
+      "name": "DevOps and Cloud"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
+    "x_slug": "cloud-security",
+    "sb_name": "Cloud Security",
+    "sb_description": "Cloud Security proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "fa2ce07e-0b7b-58e5-b148-ac4810772c8f",
+      "logicalname": "sb_competency",
+      "name": "Security"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "f5bf59c6-10bd-566e-a722-b1085b5133fd",
+    "x_slug": "secrets-management",
+    "sb_name": "Secrets Management",
+    "sb_description": "Secrets Management proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "fa2ce07e-0b7b-58e5-b148-ac4810772c8f",
+      "logicalname": "sb_competency",
+      "name": "Security"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "c0555e3f-8bfb-5439-8983-6eee42fe683d",
+    "x_slug": "threat-modeling",
+    "sb_name": "Threat Modeling",
+    "sb_description": "Threat Modeling proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "fa2ce07e-0b7b-58e5-b148-ac4810772c8f",
+      "logicalname": "sb_competency",
+      "name": "Security"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+    "x_slug": "mentoring",
+    "sb_name": "Mentoring",
+    "sb_description": "Mentoring proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "91028dfa-1766-5fb6-8561-74c4ffe851c1",
+      "logicalname": "sb_competency",
+      "name": "Soft Skills"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  },
+  {
+    "sb_skillid": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+    "x_slug": "communication",
+    "sb_name": "Communication",
+    "sb_description": "Communication proficiency for Contoso engineers.",
+    "sb_competencyid": {
+      "id": "91028dfa-1766-5fb6-8561-74c4ffe851c1",
+      "logicalname": "sb_competency",
+      "name": "Soft Skills"
+    },
+    "sb_scaleid": {
+      "id": "9b7f0f06-b8b0-52e1-929e-dc3746535242",
+      "logicalname": "sb_scale",
+      "name": "Proficiency 1-5"
+    }
+  }
+]

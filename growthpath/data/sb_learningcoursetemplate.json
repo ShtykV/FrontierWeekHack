@@ -1,0 +1,402 @@
+[
+  {
+    "sb_learningcoursetemplateid": "a6a1f98c-0079-5c1f-944f-870da14abb0f",
+    "x_slug": "python-advanced",
+    "sb_name": "Python Advanced",
+    "sb_description": "Python Advanced: concurrency and asyncio, packaging and typing, performance profiling. Reaches level 4 in Python.",
+    "sb_learningpathtemplateid": null,
+    "sb_duration": 960,
+    "sb_order": 0,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.6,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e",
+    "x_slug": "distributed-systems-fundamentals",
+    "sb_name": "Distributed Systems Fundamentals",
+    "sb_description": "Distributed Systems Fundamentals: consistency and consensus, messaging and queues, failure handling patterns. Reaches level 3 in Distributed Systems.",
+    "sb_learningpathtemplateid": {
+      "id": "cb52cb8d-f9e3-5d84-8408-ca73ea129822",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Backend Architecture Path"
+    },
+    "sb_duration": 720,
+    "sb_order": 1,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.2,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "2b8e5d1d-d785-5825-8e7d-687de3a95df6",
+    "x_slug": "api-design-rest",
+    "sb_name": "REST API Design",
+    "sb_description": "REST API Design: resource modeling, versioning and compatibility, api security and rate limits. Reaches level 4 in API Design.",
+    "sb_learningpathtemplateid": {
+      "id": "cb52cb8d-f9e3-5d84-8408-ca73ea129822",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Backend Architecture Path"
+    },
+    "sb_duration": 600,
+    "sb_order": 2,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.0,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "8c61c04d-5f43-507e-a3a5-c325324413f0",
+    "x_slug": "system-design-basics",
+    "sb_name": "System Design Basics",
+    "sb_description": "System Design Basics: requirements and capacity planning, scaling and caching, design review workshop. Reaches level 3 in System Design.",
+    "sb_learningpathtemplateid": {
+      "id": "cb52cb8d-f9e3-5d84-8408-ca73ea129822",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Backend Architecture Path"
+    },
+    "sb_duration": 840,
+    "sb_order": 3,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.4,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "4fd0dd95-d966-5f05-8840-11f2d8c9122c",
+    "x_slug": "code-review-practices",
+    "sb_name": "Code Review Practices",
+    "sb_description": "Code Review Practices: giving useful feedback, reviewing for design, review automation. Reaches level 3 in Code Review.",
+    "sb_learningpathtemplateid": null,
+    "sb_duration": 360,
+    "sb_order": 0,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.6,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "a8431dda-0853-514e-a727-af0fd40aac46",
+    "x_slug": "sql-for-analytics",
+    "sb_name": "SQL for Analytics",
+    "sb_description": "SQL for Analytics: joins and aggregations, window functions, query plans basics. Reaches level 3 in SQL.",
+    "sb_learningpathtemplateid": {
+      "id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Data Engineering Path"
+    },
+    "sb_duration": 720,
+    "sb_order": 1,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.2,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "a6b01618-12c9-54e7-96be-54c29f5a282c",
+    "x_slug": "advanced-sql-performance",
+    "sb_name": "Advanced SQL Performance",
+    "sb_description": "Advanced SQL Performance: indexing strategies, partitioning, tuning slow queries. Reaches level 4 in SQL.",
+    "sb_learningpathtemplateid": {
+      "id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Data Engineering Path"
+    },
+    "sb_duration": 720,
+    "sb_order": 2,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.2,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "a6f06d58-cbdb-5eea-b198-5fd78629c82e",
+    "x_slug": "data-modeling-essentials",
+    "sb_name": "Data Modeling Essentials",
+    "sb_description": "Data Modeling Essentials: normalization and keys, dimensional modeling, modeling for the lakehouse. Reaches level 3 in Data Modeling.",
+    "sb_learningpathtemplateid": {
+      "id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Data Engineering Path"
+    },
+    "sb_duration": 840,
+    "sb_order": 3,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.4,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "1a8ac1fc-276e-5788-9668-380b7ef74b32",
+    "x_slug": "spark-fundamentals",
+    "sb_name": "Spark Fundamentals",
+    "sb_description": "Spark Fundamentals: dataframes and transformations, joins and shuffles, spark job tuning. Reaches level 3 in Apache Spark.",
+    "sb_learningpathtemplateid": {
+      "id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Data Engineering Path"
+    },
+    "sb_duration": 960,
+    "sb_order": 4,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.6,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5",
+    "x_slug": "data-quality-testing",
+    "sb_name": "Data Quality Testing",
+    "sb_description": "Data Quality Testing: data contracts, validation rules, monitoring data drift. Reaches level 3 in Data Quality.",
+    "sb_learningpathtemplateid": null,
+    "sb_duration": 480,
+    "sb_order": 0,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.8,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "068a2e83-8d60-5a20-902a-252f2a473c95",
+    "x_slug": "test-automation-with-pytest",
+    "sb_name": "Test Automation with pytest",
+    "sb_description": "Test Automation with pytest: fixtures and parametrization, api and ui test layers, flaky test hygiene. Reaches level 3 in Test Automation.",
+    "sb_learningpathtemplateid": {
+      "id": "04abd7bd-7a3e-5c27-880a-f595516b8f4e",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Quality Engineering Path"
+    },
+    "sb_duration": 720,
+    "sb_order": 1,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.2,
+    "sb_certificatetemplateid": {
+      "id": "1a7e1c8d-26b5-5b90-9551-633d884d595a",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Test Automation Professional"
+    }
+  },
+  {
+    "sb_learningcoursetemplateid": "7824344c-be5d-546b-930c-c1f98a0eca5b",
+    "x_slug": "performance-testing-k6",
+    "sb_name": "Performance Testing with k6",
+    "sb_description": "Performance Testing with k6: load models, writing k6 scripts, reading the results. Reaches level 3 in Performance Testing.",
+    "sb_learningpathtemplateid": {
+      "id": "04abd7bd-7a3e-5c27-880a-f595516b8f4e",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Quality Engineering Path"
+    },
+    "sb_duration": 480,
+    "sb_order": 2,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.8,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "c3fc9b3b-13ea-579b-ac60-357d8f743690",
+    "x_slug": "test-design-techniques",
+    "sb_name": "Test Design Techniques",
+    "sb_description": "Test Design Techniques: equivalence and boundaries, risk-based testing, exploratory sessions. Reaches level 4 in Test Design.",
+    "sb_learningpathtemplateid": {
+      "id": "04abd7bd-7a3e-5c27-880a-f595516b8f4e",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Quality Engineering Path"
+    },
+    "sb_duration": 480,
+    "sb_order": 3,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.8,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "63b39e29-784a-59bd-b592-0ff60e70f3f0",
+    "x_slug": "docker-essentials",
+    "sb_name": "Docker Essentials",
+    "sb_description": "Docker Essentials: images and layers, networking and volumes, secure container builds. Reaches level 3 in Docker.",
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "sb_duration": 480,
+    "sb_order": 1,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.8,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "860611c8-14ea-58b4-b51d-fa534bfc20e7",
+    "x_slug": "kubernetes-administration",
+    "sb_name": "Kubernetes Administration",
+    "sb_description": "Kubernetes Administration: cluster architecture, workloads and scheduling, cluster operations and upgrades. Reaches level 3 in Kubernetes.",
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "sb_duration": 1200,
+    "sb_order": 2,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.0,
+    "sb_certificatetemplateid": {
+      "id": "17a74fdc-437c-533a-bad0-12e9f807df14",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Kubernetes Operator"
+    }
+  },
+  {
+    "sb_learningcoursetemplateid": "69c82000-2dd7-508e-9f1b-ddc264c154d9",
+    "x_slug": "terraform-infrastructure-as-code",
+    "sb_name": "Terraform Infrastructure as Code",
+    "sb_description": "Terraform Infrastructure as Code: providers and state, modules, testing and pipelines for iac. Reaches level 3 in Terraform.",
+    "sb_learningpathtemplateid": null,
+    "sb_duration": 840,
+    "sb_order": 0,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.4,
+    "sb_certificatetemplateid": {
+      "id": "16aba22c-3575-5faa-a82a-b1515956a7b4",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Terraform Associate"
+    }
+  },
+  {
+    "sb_learningcoursetemplateid": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1",
+    "x_slug": "ci-cd-pipelines",
+    "sb_name": "CI/CD Pipelines",
+    "sb_description": "CI/CD Pipelines: pipeline design, release strategies, pipeline security. Reaches level 3 in CI/CD.",
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "sb_duration": 600,
+    "sb_order": 3,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.0,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "2efd694f-4631-59f5-aa67-0b61f010ab62",
+    "x_slug": "observability-with-opentelemetry",
+    "sb_name": "Observability with OpenTelemetry",
+    "sb_description": "Observability with OpenTelemetry: traces, metrics and logs, instrumenting services, alerting and slos. Reaches level 3 in Observability.",
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "sb_duration": 600,
+    "sb_order": 4,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.0,
+    "sb_certificatetemplateid": {
+      "id": "a51703a0-143f-5a79-876c-ac0f8f174e26",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Observability Engineer"
+    }
+  },
+  {
+    "sb_learningcoursetemplateid": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243",
+    "x_slug": "azure-cloud-fundamentals",
+    "sb_name": "Azure Cloud Fundamentals",
+    "sb_description": "Azure Cloud Fundamentals: core services, identity and networking, cost management. Reaches level 3 in Azure Cloud.",
+    "sb_learningpathtemplateid": null,
+    "sb_duration": 600,
+    "sb_order": 0,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.0,
+    "sb_certificatetemplateid": {
+      "id": "661b2dc8-2f44-5060-841c-71ecfc88f7d5",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Contoso Cloud Practitioner"
+    }
+  },
+  {
+    "sb_learningcoursetemplateid": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235",
+    "x_slug": "cloud-security-basics",
+    "sb_name": "Cloud Security Basics",
+    "sb_description": "Cloud Security Basics: shared responsibility, identity and access, network and data protection. Reaches level 3 in Cloud Security.",
+    "sb_learningpathtemplateid": {
+      "id": "32a586ea-7a17-5687-8e50-372d7f0833ca",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Cloud Security Path"
+    },
+    "sb_duration": 600,
+    "sb_order": 1,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.0,
+    "sb_certificatetemplateid": {
+      "id": "a7f81f72-c4af-5097-bd92-9bede5fdef9e",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Cloud Security Associate"
+    }
+  },
+  {
+    "sb_learningcoursetemplateid": "3c35521e-6e7c-57a7-8457-a6617ed341cf",
+    "x_slug": "secrets-management",
+    "sb_name": "Secrets Management",
+    "sb_description": "Secrets Management: vault patterns, rotation and leasing, secrets in pipelines. Reaches level 3 in Secrets Management.",
+    "sb_learningpathtemplateid": {
+      "id": "32a586ea-7a17-5687-8e50-372d7f0833ca",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Cloud Security Path"
+    },
+    "sb_duration": 360,
+    "sb_order": 2,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.6,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "a2980f9a-c9da-59a5-bcae-ee34563c27ff",
+    "x_slug": "threat-modeling-workshop",
+    "sb_name": "Threat Modeling Workshop",
+    "sb_description": "Threat Modeling Workshop: stride basics, modeling a real service, mitigation planning. Reaches level 3 in Threat Modeling.",
+    "sb_learningpathtemplateid": {
+      "id": "32a586ea-7a17-5687-8e50-372d7f0833ca",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Cloud Security Path"
+    },
+    "sb_duration": 480,
+    "sb_order": 3,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.8,
+    "sb_certificatetemplateid": {
+      "id": "27a2e099-b0e9-5ac3-bb15-e358af05491e",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Secure Coding Practitioner"
+    }
+  },
+  {
+    "sb_learningcoursetemplateid": "5f8510c3-7d73-547f-8399-ed3415ca74c7",
+    "x_slug": "mentoring-skills",
+    "sb_name": "Mentoring Skills",
+    "sb_description": "Mentoring Skills: setting goals together, coaching conversations, giving feedback. Reaches level 3 in Mentoring.",
+    "sb_learningpathtemplateid": null,
+    "sb_duration": 480,
+    "sb_order": 0,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.8,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "afec13bb-65f7-5335-9844-c41102b0169b",
+    "x_slug": "effective-communication",
+    "sb_name": "Effective Communication",
+    "sb_description": "Effective Communication: writing for engineers, presenting technical ideas, handling disagreement. Reaches level 3 in Communication.",
+    "sb_learningpathtemplateid": null,
+    "sb_duration": 360,
+    "sb_order": 0,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.6,
+    "sb_certificatetemplateid": null
+  },
+  {
+    "sb_learningcoursetemplateid": "c571fbe4-aeb3-5926-891f-30de3d27831e",
+    "x_slug": "incident-response-playbook",
+    "sb_name": "Incident Response Playbook",
+    "sb_description": "Incident Response Playbook: on-call fundamentals, running an incident, blameless postmortems. Reaches level 3 in Incident Response.",
+    "sb_learningpathtemplateid": null,
+    "sb_duration": 480,
+    "sb_order": 0,
+    "sb_modulessequencing": true,
+    "sb_averagerating": 4.8,
+    "sb_certificatetemplateid": {
+      "id": "59b68905-9c51-509b-ade8-92ac40808215",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Incident Commander"
+    }
+  }
+]

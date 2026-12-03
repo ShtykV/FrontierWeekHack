@@ -1,0 +1,200 @@
+[
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "b1717e6d-ab6f-5723-a262-27db9f01109e",
+    "x_slug": "middle-backend-engineer-idp--i1",
+    "sb_name": "Quarterly development check-in with manager",
+    "sb_idptemplateid": {
+      "id": "edb25701-7dde-5504-9888-4e604213002b",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "Middle Backend Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 90,
+    "sb_startdateoffsetdays": 0,
+    "sb_isrequired": true
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "1a497daa-7c85-5f65-b58c-a5cf036b3c9e",
+    "x_slug": "middle-backend-engineer-idp--i2",
+    "sb_name": "Lead one design review for a team service",
+    "sb_idptemplateid": {
+      "id": "edb25701-7dde-5504-9888-4e604213002b",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "Middle Backend Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 30,
+    "sb_startdateoffsetdays": 30,
+    "sb_isrequired": false
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "266f2cfd-3864-5479-8cf5-8d62d398b6ae",
+    "x_slug": "senior-backend-engineer-idp--i1",
+    "sb_name": "Quarterly development check-in with manager",
+    "sb_idptemplateid": {
+      "id": "662c8e4f-ba7d-54de-a0ac-5f910164c8a8",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "Senior Backend Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 90,
+    "sb_startdateoffsetdays": 0,
+    "sb_isrequired": true
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "9eb59eae-6475-5188-aadf-263768ad2028",
+    "x_slug": "senior-backend-engineer-idp--i2",
+    "sb_name": "Mentor one engineer for a quarter",
+    "sb_idptemplateid": {
+      "id": "662c8e4f-ba7d-54de-a0ac-5f910164c8a8",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "Senior Backend Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "a6d4a7d3-fea0-5806-b063-4405536c8cb1",
+      "logicalname": "sb_developmentmethod",
+      "name": "Mentoring"
+    },
+    "sb_durationdays": 90,
+    "sb_startdateoffsetdays": 0,
+    "sb_isrequired": false
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "007c258f-048a-57e4-894c-a19735516ff5",
+    "x_slug": "qa-engineer-idp--i1",
+    "sb_name": "Quarterly development check-in with manager",
+    "sb_idptemplateid": {
+      "id": "2b7085b0-e904-5d69-9c5e-c66a657f6d88",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "QA Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 90,
+    "sb_startdateoffsetdays": 0,
+    "sb_isrequired": true
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "5129dc68-f94d-5f78-af24-8c96ec72ad32",
+    "x_slug": "qa-engineer-idp--i2",
+    "sb_name": "Release quality review with the team",
+    "sb_idptemplateid": {
+      "id": "2b7085b0-e904-5d69-9c5e-c66a657f6d88",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "QA Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 30,
+    "sb_startdateoffsetdays": 45,
+    "sb_isrequired": true
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "496f42e4-0f8a-5ee1-a82f-c84073312097",
+    "x_slug": "data-engineer-idp--i1",
+    "sb_name": "Quarterly development check-in with manager",
+    "sb_idptemplateid": {
+      "id": "25d97c3e-b3f7-57e0-934a-fc212c54cd30",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "Data Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 90,
+    "sb_startdateoffsetdays": 0,
+    "sb_isrequired": true
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "b420c0a8-6321-56dc-bb6e-d2202b18cf38",
+    "x_slug": "data-engineer-idp--i2",
+    "sb_name": "Data quality improvement project",
+    "sb_idptemplateid": {
+      "id": "25d97c3e-b3f7-57e0-934a-fc212c54cd30",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "Data Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 45,
+    "sb_startdateoffsetdays": 30,
+    "sb_isrequired": false
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "e2ed2dd4-d296-5da4-a1af-5f3ab6bbefd5",
+    "x_slug": "devops-engineer-idp--i1",
+    "sb_name": "Quarterly development check-in with manager",
+    "sb_idptemplateid": {
+      "id": "e099c242-dc12-5f24-94c7-205cabf26bf0",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "DevOps Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 90,
+    "sb_startdateoffsetdays": 0,
+    "sb_isrequired": true
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "b6ca345c-2e29-57f7-b60c-caf74f54e088",
+    "x_slug": "devops-engineer-idp--i2",
+    "sb_name": "Renew expiring certifications",
+    "sb_idptemplateid": {
+      "id": "e099c242-dc12-5f24-94c7-205cabf26bf0",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "DevOps Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "c9a2b7cd-4b74-5972-a252-02cf658f1fc4",
+      "logicalname": "sb_developmentmethod",
+      "name": "Certification"
+    },
+    "sb_durationdays": 60,
+    "sb_startdateoffsetdays": 0,
+    "sb_isrequired": true
+  },
+  {
+    "sb_individualdevelopmentplanitemtemplateid": "52b3c699-1c3d-5a22-8b5b-cfd21accb0c6",
+    "x_slug": "devops-engineer-idp--i3",
+    "sb_name": "Run one incident game day",
+    "sb_idptemplateid": {
+      "id": "e099c242-dc12-5f24-94c7-205cabf26bf0",
+      "logicalname": "sb_individualdevelopmentplantemplate",
+      "name": "DevOps Engineer development plan"
+    },
+    "sb_developmentmethodid": {
+      "id": "f93f541a-bb27-5b5d-8373-5a1bb5b6968b",
+      "logicalname": "sb_developmentmethod",
+      "name": "On-the-job project"
+    },
+    "sb_durationdays": 14,
+    "sb_startdateoffsetdays": 45,
+    "sb_isrequired": false
+  }
+]

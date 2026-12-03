@@ -1,0 +1,69 @@
+[
+  {
+    "sb_learningpathtemplateid": "cb52cb8d-f9e3-5d84-8408-ca73ea129822",
+    "x_slug": "backend-architecture-path",
+    "sb_name": "Backend Architecture Path",
+    "sb_description": "From distributed systems to system design for backend engineers.",
+    "sb_duration": 2160,
+    "sb_coursessequencing": true,
+    "sb_averagerating": 4.2,
+    "sb_certificatetemplateid": null,
+    "sb_ispublic": true
+  },
+  {
+    "sb_learningpathtemplateid": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+    "x_slug": "data-engineering-path",
+    "sb_name": "Data Engineering Path",
+    "sb_description": "SQL, data modeling and Spark for engineers moving into data.",
+    "sb_duration": 3240,
+    "sb_coursessequencing": true,
+    "sb_averagerating": 4.3,
+    "sb_certificatetemplateid": null,
+    "sb_ispublic": true
+  },
+  {
+    "sb_learningpathtemplateid": "04abd7bd-7a3e-5c27-880a-f595516b8f4e",
+    "x_slug": "quality-engineering-path",
+    "sb_name": "Quality Engineering Path",
+    "sb_description": "Test automation, performance and test design.",
+    "sb_duration": 1680,
+    "sb_coursessequencing": true,
+    "sb_averagerating": 4.6000000000000005,
+    "sb_certificatetemplateid": {
+      "id": "1a7e1c8d-26b5-5b90-9551-633d884d595a",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Test Automation Professional"
+    },
+    "sb_ispublic": true
+  },
+  {
+    "sb_learningpathtemplateid": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+    "x_slug": "devops-reliability-path",
+    "sb_name": "DevOps Reliability Path",
+    "sb_description": "Containers, Kubernetes, delivery pipelines and observability.",
+    "sb_duration": 2880,
+    "sb_coursessequencing": true,
+    "sb_averagerating": 4.5,
+    "sb_certificatetemplateid": {
+      "id": "17a74fdc-437c-533a-bad0-12e9f807df14",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Kubernetes Operator"
+    },
+    "sb_ispublic": true
+  },
+  {
+    "sb_learningpathtemplateid": "32a586ea-7a17-5687-8e50-372d7f0833ca",
+    "x_slug": "cloud-security-path",
+    "sb_name": "Cloud Security Path",
+    "sb_description": "Security basics, secrets and threat modeling for cloud teams.",
+    "sb_duration": 1440,
+    "sb_coursessequencing": true,
+    "sb_averagerating": 4.6000000000000005,
+    "sb_certificatetemplateid": {
+      "id": "a7f81f72-c4af-5097-bd92-9bede5fdef9e",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Cloud Security Associate"
+    },
+    "sb_ispublic": true
+  }
+]

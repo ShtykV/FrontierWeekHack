@@ -1,0 +1,12 @@
+[
+  {
+    "sb_issuingorganizationid": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+    "x_slug": "contoso-cloud-institute",
+    "sb_name": "Contoso Cloud Institute"
+  },
+  {
+    "sb_issuingorganizationid": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+    "x_slug": "woodgrove-certification-board",
+    "sb_name": "Woodgrove Certification Board"
+  }
+]

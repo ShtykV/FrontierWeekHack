@@ -1,0 +1,653 @@
+[
+  {
+    "x_externalcourseid": "f77845a7-f815-5fef-969d-89b3ee2cea9e",
+    "x_slug": "ext-python-1",
+    "title": "Python Patterns for Services",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "python"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 149,
+    "url": "https://example.com/catalog/python-1"
+  },
+  {
+    "x_externalcourseid": "8618fe1d-3141-5262-b9e5-38a67b87f90d",
+    "x_slug": "ext-python-2",
+    "title": "Production Python Masterclass",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "python"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/python-2"
+  },
+  {
+    "x_externalcourseid": "3b0c4610-5931-5071-9818-8dfc69a900ae",
+    "x_slug": "ext-api-design-1",
+    "title": "Designing Web APIs",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "api-design"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/api-design-1"
+  },
+  {
+    "x_externalcourseid": "81c41ab3-8589-5685-8b52-2a5f5fde9486",
+    "x_slug": "ext-api-design-2",
+    "title": "API Governance at Scale",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "api-design"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 399,
+    "url": "https://example.com/catalog/api-design-2"
+  },
+  {
+    "x_externalcourseid": "fcd5568e-25ef-57de-8762-0e03f9e1598e",
+    "x_slug": "ext-system-design-1",
+    "title": "System Design Foundations",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "system-design"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/system-design-1"
+  },
+  {
+    "x_externalcourseid": "6d1cb73f-1fbf-5112-8e55-d6728534e77f",
+    "x_slug": "ext-system-design-2",
+    "title": "Designing Large-Scale Systems",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "system-design"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/system-design-2"
+  },
+  {
+    "x_externalcourseid": "f43dc3bd-38f7-54c3-98c9-8f98c94851ee",
+    "x_slug": "ext-distributed-systems-1",
+    "title": "Distributed Systems in Practice",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "distributed-systems"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 199,
+    "url": "https://example.com/catalog/distributed-systems-1"
+  },
+  {
+    "x_externalcourseid": "4ad9e5f4-a5dd-5449-95c8-7870a2151118",
+    "x_slug": "ext-distributed-systems-2",
+    "title": "Consensus and Replication Deep Dive",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "distributed-systems"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/distributed-systems-2"
+  },
+  {
+    "x_externalcourseid": "3632581f-d84c-5ae5-9f97-c03cfa12cc78",
+    "x_slug": "ext-code-review-1",
+    "title": "Effective Code Reviews",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "code-review"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/code-review-1"
+  },
+  {
+    "x_externalcourseid": "bb6eed5c-79cf-5af1-8be3-e2722041552a",
+    "x_slug": "ext-code-review-2",
+    "title": "Engineering Standards and Review Culture",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "code-review"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 449,
+    "url": "https://example.com/catalog/code-review-2"
+  },
+  {
+    "x_externalcourseid": "a8aedebd-ad95-59be-9685-e0eecf8150e8",
+    "x_slug": "ext-sql-1",
+    "title": "SQL Fundamentals Bootcamp",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "sql"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 149,
+    "url": "https://example.com/catalog/sql-1"
+  },
+  {
+    "x_externalcourseid": "fc685c68-2478-5d14-a4fc-b3bafd652b16",
+    "x_slug": "ext-sql-2",
+    "title": "Advanced SQL and Query Optimization",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "sql"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/sql-2"
+  },
+  {
+    "x_externalcourseid": "099754e6-2d17-58cb-923e-a74a6828cbae",
+    "x_slug": "ext-data-modeling-1",
+    "title": "Practical Data Modeling",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "data-modeling"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/data-modeling-1"
+  },
+  {
+    "x_externalcourseid": "eb8cfd35-30d8-5da8-85be-22c0a11c87b6",
+    "x_slug": "ext-data-modeling-2",
+    "title": "Dimensional Modeling for Lakehouses",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "data-modeling"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 399,
+    "url": "https://example.com/catalog/data-modeling-2"
+  },
+  {
+    "x_externalcourseid": "abc10dce-749f-56a5-b3ab-7d647b6a8b0f",
+    "x_slug": "ext-etl-pipelines-1",
+    "title": "Building ETL Pipelines with Azure Data Factory",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "etl-pipelines"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/etl-pipelines-1"
+  },
+  {
+    "x_externalcourseid": "948ca409-c3a9-5b0e-9fee-a3ca9f965bc0",
+    "x_slug": "ext-etl-pipelines-2",
+    "title": "Streaming and Batch Pipelines Masterclass",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "etl-pipelines",
+      "data-modeling"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/etl-pipelines-2"
+  },
+  {
+    "x_externalcourseid": "bcd6b92b-9c1b-542d-989e-cb07c2ab7843",
+    "x_slug": "ext-spark-1",
+    "title": "Spark for Data Engineers",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "spark"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 199,
+    "url": "https://example.com/catalog/spark-1"
+  },
+  {
+    "x_externalcourseid": "4e7c7a6e-f866-5ed0-8227-f4e57273583b",
+    "x_slug": "ext-spark-2",
+    "title": "Optimizing Spark at Scale",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "spark"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/spark-2"
+  },
+  {
+    "x_externalcourseid": "f83da712-bd53-5ba4-83ab-3e65ff226f2a",
+    "x_slug": "ext-data-quality-1",
+    "title": "Data Quality in Pipelines",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "data-quality"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/data-quality-1"
+  },
+  {
+    "x_externalcourseid": "4aa07b40-d235-5738-9948-8dfe9d4d3d4c",
+    "x_slug": "ext-data-quality-2",
+    "title": "Data Contracts and Observability",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "data-quality"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 449,
+    "url": "https://example.com/catalog/data-quality-2"
+  },
+  {
+    "x_externalcourseid": "0496d691-28ce-5186-8b70-86595e98e0b3",
+    "x_slug": "ext-test-automation-1",
+    "title": "Test Automation Foundations",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "test-automation"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 149,
+    "url": "https://example.com/catalog/test-automation-1"
+  },
+  {
+    "x_externalcourseid": "565cb52e-9d23-503e-955c-1017a3b3906c",
+    "x_slug": "ext-test-automation-2",
+    "title": "Scalable Test Frameworks",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "test-automation"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/test-automation-2"
+  },
+  {
+    "x_externalcourseid": "a268abc1-5699-589d-81df-9775dbd99b90",
+    "x_slug": "ext-performance-testing-1",
+    "title": "Load Testing Essentials",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "performance-testing"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/performance-testing-1"
+  },
+  {
+    "x_externalcourseid": "f572edd7-23cf-5b21-b79b-1d3955e0fd9a",
+    "x_slug": "ext-performance-testing-2",
+    "title": "Performance Engineering Workshop",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "performance-testing"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 399,
+    "url": "https://example.com/catalog/performance-testing-2"
+  },
+  {
+    "x_externalcourseid": "2d9464a2-2a7e-5778-b334-945a80aa5b49",
+    "x_slug": "ext-test-design-1",
+    "title": "Test Design Basics",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "test-design"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/test-design-1"
+  },
+  {
+    "x_externalcourseid": "8b513d29-0f99-5115-85fb-e391548df402",
+    "x_slug": "ext-test-design-2",
+    "title": "Risk-Based Testing in Depth",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "test-design"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/test-design-2"
+  },
+  {
+    "x_externalcourseid": "cb0756ad-fd95-5abe-bdcd-08950e26d71f",
+    "x_slug": "ext-docker-1",
+    "title": "Containers from Scratch",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "docker"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 199,
+    "url": "https://example.com/catalog/docker-1"
+  },
+  {
+    "x_externalcourseid": "b7c42adc-c37f-5d60-b67f-b3d0132601fc",
+    "x_slug": "ext-docker-2",
+    "title": "Container Security and Optimization",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "docker"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/docker-2"
+  },
+  {
+    "x_externalcourseid": "d1e7ac31-46b0-528c-b426-50191cb29c47",
+    "x_slug": "ext-kubernetes-1",
+    "title": "Kubernetes for Operators",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "kubernetes"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/kubernetes-1"
+  },
+  {
+    "x_externalcourseid": "fbd06283-f278-5769-8504-894b22e7a969",
+    "x_slug": "ext-kubernetes-2",
+    "title": "Kubernetes Troubleshooting Lab",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "kubernetes"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 449,
+    "url": "https://example.com/catalog/kubernetes-2"
+  },
+  {
+    "x_externalcourseid": "68d0478c-9046-5a46-84f1-fdc65adc985e",
+    "x_slug": "ext-terraform-1",
+    "title": "Infrastructure as Code with Terraform",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "terraform"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 149,
+    "url": "https://example.com/catalog/terraform-1"
+  },
+  {
+    "x_externalcourseid": "dde0c488-95ce-5c5b-a916-a3c63d078dee",
+    "x_slug": "ext-terraform-2",
+    "title": "Terraform Modules and Governance",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "terraform"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/terraform-2"
+  },
+  {
+    "x_externalcourseid": "63436f2f-f99a-58e4-9563-3c533b174a55",
+    "x_slug": "ext-ci-cd-1",
+    "title": "Delivery Pipelines Basics",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "ci-cd"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/ci-cd-1"
+  },
+  {
+    "x_externalcourseid": "30073a5b-d259-5a91-94b8-1725fc325d02",
+    "x_slug": "ext-ci-cd-2",
+    "title": "Progressive Delivery and Release Engineering",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "ci-cd"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 399,
+    "url": "https://example.com/catalog/ci-cd-2"
+  },
+  {
+    "x_externalcourseid": "d01eee7a-10f9-5e93-96c6-5394e2698154",
+    "x_slug": "ext-observability-1",
+    "title": "Observability Foundations",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "observability"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/observability-1"
+  },
+  {
+    "x_externalcourseid": "c2a7ff9a-0d4e-5173-bee8-f16879ca9250",
+    "x_slug": "ext-observability-2",
+    "title": "SLOs and Alerting Design",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "observability"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/observability-2"
+  },
+  {
+    "x_externalcourseid": "4e656b1e-76f3-5db5-8d38-618d7e4f36b2",
+    "x_slug": "ext-cloud-azure-1",
+    "title": "Azure Fundamentals Workshop",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "cloud-azure"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 199,
+    "url": "https://example.com/catalog/cloud-azure-1"
+  },
+  {
+    "x_externalcourseid": "c9e81297-22d2-53a8-ad18-71e896953ef9",
+    "x_slug": "ext-cloud-azure-2",
+    "title": "Azure Architecture Patterns",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "cloud-azure"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/cloud-azure-2"
+  },
+  {
+    "x_externalcourseid": "bb76beac-1de8-50f4-becd-1ebad0e04e39",
+    "x_slug": "ext-incident-response-1",
+    "title": "On-Call Essentials",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "incident-response"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/incident-response-1"
+  },
+  {
+    "x_externalcourseid": "cc9833cb-af7b-561f-b21c-523c0ee56d8d",
+    "x_slug": "ext-incident-response-2",
+    "title": "Incident Command Simulation",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "incident-response"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 449,
+    "url": "https://example.com/catalog/incident-response-2"
+  },
+  {
+    "x_externalcourseid": "6add75d6-db9a-51ab-98ba-14deedaf4aab",
+    "x_slug": "ext-cloud-security-1",
+    "title": "Cloud Security Fundamentals",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "cloud-security"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 149,
+    "url": "https://example.com/catalog/cloud-security-1"
+  },
+  {
+    "x_externalcourseid": "2be3aea5-3cb1-52f1-86db-2273ce0afa1e",
+    "x_slug": "ext-cloud-security-2",
+    "title": "Cloud Security Architecture",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "cloud-security"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/cloud-security-2"
+  },
+  {
+    "x_externalcourseid": "7a6d99da-bca2-50f9-863a-a1facfe83987",
+    "x_slug": "ext-secrets-management-1",
+    "title": "Managing Secrets in the Cloud",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "secrets-management"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/secrets-management-1"
+  },
+  {
+    "x_externalcourseid": "aea5cc1e-0478-5def-99a2-6a366c48901d",
+    "x_slug": "ext-secrets-management-2",
+    "title": "Zero-Trust Secrets Workshop",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "secrets-management"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 399,
+    "url": "https://example.com/catalog/secrets-management-2"
+  },
+  {
+    "x_externalcourseid": "2c855c3f-162e-5064-80fe-2d22acf72961",
+    "x_slug": "ext-threat-modeling-1",
+    "title": "Threat Modeling for Developers",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "threat-modeling"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/threat-modeling-1"
+  },
+  {
+    "x_externalcourseid": "fbb3917d-fe44-5765-bfde-83e91ca3a386",
+    "x_slug": "ext-threat-modeling-2",
+    "title": "Advanced Threat Modeling Lab",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "threat-modeling"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 249,
+    "url": "https://example.com/catalog/threat-modeling-2"
+  },
+  {
+    "x_externalcourseid": "587df27e-5277-5fee-b8c3-7352dc76a0d3",
+    "x_slug": "ext-mentoring-1",
+    "title": "Becoming a Great Mentor",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "mentoring"
+    ],
+    "level": 3,
+    "duration_hours": 16,
+    "cost_usd": 199,
+    "url": "https://example.com/catalog/mentoring-1"
+  },
+  {
+    "x_externalcourseid": "6dddd22a-55d4-52c6-9193-b3dcdd3b046b",
+    "x_slug": "ext-mentoring-2",
+    "title": "Coaching Technical Teams",
+    "provider": "Tailspin Skills",
+    "skill_slugs": [
+      "mentoring"
+    ],
+    "level": 4,
+    "duration_hours": 24,
+    "cost_usd": 349,
+    "url": "https://example.com/catalog/mentoring-2"
+  },
+  {
+    "x_externalcourseid": "f24fea7e-05ad-51d8-a526-2eb4cfcf4672",
+    "x_slug": "ext-communication-1",
+    "title": "Communication for Engineers",
+    "provider": "Northwind Academy",
+    "skill_slugs": [
+      "communication"
+    ],
+    "level": 3,
+    "duration_hours": 8,
+    "cost_usd": 299,
+    "url": "https://example.com/catalog/communication-1"
+  },
+  {
+    "x_externalcourseid": "3486384c-673d-5a6f-9b8b-8601611b5139",
+    "x_slug": "ext-communication-2",
+    "title": "Influence Without Authority",
+    "provider": "Fabrikam Learning",
+    "skill_slugs": [
+      "communication"
+    ],
+    "level": 4,
+    "duration_hours": 16,
+    "cost_usd": 449,
+    "url": "https://example.com/catalog/communication-2"
+  }
+]

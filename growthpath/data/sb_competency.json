@@ -1,0 +1,38 @@
+[
+  {
+    "sb_competencyid": "2293a21c-b828-5664-ac4b-963a3f4bfc92",
+    "x_slug": "backend-engineering",
+    "sb_name": "Backend Engineering",
+    "sb_description": "Backend Engineering skills at Contoso."
+  },
+  {
+    "sb_competencyid": "b9417852-bf8a-5702-b317-ca6ba5b0c695",
+    "x_slug": "data-engineering",
+    "sb_name": "Data Engineering",
+    "sb_description": "Data Engineering skills at Contoso."
+  },
+  {
+    "sb_competencyid": "15568f9b-94e0-5f5f-b248-4f7cd71b5468",
+    "x_slug": "quality-engineering",
+    "sb_name": "Quality Engineering",
+    "sb_description": "Quality Engineering skills at Contoso."
+  },
+  {
+    "sb_competencyid": "8cb8c3c7-1ce9-5149-9bbf-f462bbbd1bcc",
+    "x_slug": "devops-and-cloud",
+    "sb_name": "DevOps and Cloud",
+    "sb_description": "DevOps and Cloud skills at Contoso."
+  },
+  {
+    "sb_competencyid": "fa2ce07e-0b7b-58e5-b148-ac4810772c8f",
+    "x_slug": "security",
+    "sb_name": "Security",
+    "sb_description": "Security skills at Contoso."
+  },
+  {
+    "sb_competencyid": "91028dfa-1766-5fb6-8561-74c4ffe851c1",
+    "x_slug": "soft-skills",
+    "sb_name": "Soft Skills",
+    "sb_description": "Soft Skills skills at Contoso."
+  }
+]

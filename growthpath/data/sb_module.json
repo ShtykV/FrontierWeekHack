@@ -1,0 +1,2348 @@
+[
+  {
+    "sb_moduleid": "b7b573dc-e63f-502f-b468-06fa404d85f9",
+    "x_slug": "maya-chen--python-advanced--m1",
+    "sb_name": "Concurrency and asyncio",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "e6a7a671-337e-56e6-b050-67cb12d4cd33",
+      "logicalname": "sb_learningcourse",
+      "name": "Python Advanced"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "23ba93a2-94e3-561f-a1f9-e0a9e8a814cd",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Concurrency and asyncio"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "f90b0d6a-4670-5984-83a7-940045c5bfa3",
+    "x_slug": "maya-chen--python-advanced--m2",
+    "sb_name": "Packaging and typing",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "e6a7a671-337e-56e6-b050-67cb12d4cd33",
+      "logicalname": "sb_learningcourse",
+      "name": "Python Advanced"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "f0b5b584-e5ff-5ffb-800e-746d44f8ace3",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Packaging and typing"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "74cc9674-6d68-58cc-9e7e-1bffc2373d1a",
+    "x_slug": "maya-chen--python-advanced--m3",
+    "sb_name": "Performance profiling",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "e6a7a671-337e-56e6-b050-67cb12d4cd33",
+      "logicalname": "sb_learningcourse",
+      "name": "Python Advanced"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "621d5895-c520-5a77-bb9c-8319f0238f4c",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Performance profiling"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "f9c34b84-41eb-54fc-88df-33a8c2ffe8ef",
+    "x_slug": "maya-chen--distributed-systems-fundamentals--m1",
+    "sb_name": "Consistency and consensus",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "4776d31c-b6e3-55ed-8b7f-74758e823fa6",
+      "logicalname": "sb_learningcourse",
+      "name": "Distributed Systems Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "ca86a28e-23e0-5de7-b2ad-e54c7d0b7f14",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Consistency and consensus"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "fbb70dce-ae2f-5500-9775-ab8814c706c9",
+    "x_slug": "maya-chen--distributed-systems-fundamentals--m2",
+    "sb_name": "Messaging and queues",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "4776d31c-b6e3-55ed-8b7f-74758e823fa6",
+      "logicalname": "sb_learningcourse",
+      "name": "Distributed Systems Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "82213e73-b32b-519b-992c-8400f5eb4af3",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Messaging and queues"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "7d729e01-572c-58fc-802e-60385b4812c7",
+    "x_slug": "maya-chen--distributed-systems-fundamentals--m3",
+    "sb_name": "Failure handling patterns",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "4776d31c-b6e3-55ed-8b7f-74758e823fa6",
+      "logicalname": "sb_learningcourse",
+      "name": "Distributed Systems Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "43774b6f-d49a-566c-bb22-0c411c76d481",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Failure handling patterns"
+    },
+    "statuscode": 108550001,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "9b380b9a-737b-55c3-b206-e3bd043d08da",
+    "x_slug": "maya-chen--effective-communication--m1",
+    "sb_name": "Writing for engineers",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "3b9aa2c6-96dc-5f75-9491-0d30d2eb0f37",
+      "logicalname": "sb_learningcourse",
+      "name": "Effective Communication"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "4f9f5502-8810-5e4c-ae05-b89bd7067c97",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Writing for engineers"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "b262a891-6ba4-55ac-a182-9c50ca9a98cd",
+    "x_slug": "maya-chen--effective-communication--m2",
+    "sb_name": "Presenting technical ideas",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "3b9aa2c6-96dc-5f75-9491-0d30d2eb0f37",
+      "logicalname": "sb_learningcourse",
+      "name": "Effective Communication"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "085351a4-722c-5986-a97a-6c6d67797bd2",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Presenting technical ideas"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "8366e43c-7bbc-5a04-8a7a-be2f45787e24",
+    "x_slug": "maya-chen--effective-communication--m3",
+    "sb_name": "Handling disagreement",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcourseid": {
+      "id": "3b9aa2c6-96dc-5f75-9491-0d30d2eb0f37",
+      "logicalname": "sb_learningcourse",
+      "name": "Effective Communication"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "34f020c8-8b73-596c-a8f5-f93d111b3410",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Handling disagreement"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "b0bc367c-e39b-5df6-9d4a-eea074b9664e",
+    "x_slug": "daniel-okafor--test-automation-with-pytest--m1",
+    "sb_name": "Fixtures and parametrization",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "106ce26b-bc0f-5ec7-ae78-0cfd37cbc437",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Automation with pytest"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "2aa11a39-e35f-5d07-ad7e-59d88241e58f",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Fixtures and parametrization"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "1afb4a91-6aea-57c5-84e9-15197749c0cd",
+    "x_slug": "daniel-okafor--test-automation-with-pytest--m2",
+    "sb_name": "API and UI test layers",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "106ce26b-bc0f-5ec7-ae78-0cfd37cbc437",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Automation with pytest"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "22fc8081-93bf-5720-8c42-051d87e58b85",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "API and UI test layers"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "1e31bbe3-34a9-5702-b996-bd06500a8c06",
+    "x_slug": "daniel-okafor--test-automation-with-pytest--m3",
+    "sb_name": "Flaky test hygiene",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "106ce26b-bc0f-5ec7-ae78-0cfd37cbc437",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Automation with pytest"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "d8fe4acc-d481-5713-9eab-13b9fc856b7e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Flaky test hygiene"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "ea959e5b-c86d-5c96-921b-dedcd17326c4",
+    "x_slug": "daniel-okafor--test-design-techniques--m1",
+    "sb_name": "Equivalence and boundaries",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "fac852ee-2b88-5d15-89ff-49f4f49c4ce7",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Design Techniques"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "94c2a973-ffb1-596b-8b4e-7f3ba0961e7e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Equivalence and boundaries"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "dcc86718-1034-5f45-a234-8416367f1925",
+    "x_slug": "daniel-okafor--test-design-techniques--m2",
+    "sb_name": "Risk-based testing",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "fac852ee-2b88-5d15-89ff-49f4f49c4ce7",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Design Techniques"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "5b5558fb-2a27-54cc-afd9-a3459282f57e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Risk-based testing"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "7327f77a-8715-585d-b917-da27801cd9a7",
+    "x_slug": "daniel-okafor--test-design-techniques--m3",
+    "sb_name": "Exploratory sessions",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "fac852ee-2b88-5d15-89ff-49f4f49c4ce7",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Design Techniques"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "6d722416-bbb5-5985-aa9e-ef648226d97f",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Exploratory sessions"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "ee37fb3f-9551-5e37-81f6-8f8480558661",
+    "x_slug": "daniel-okafor--performance-testing-k6--m1",
+    "sb_name": "Load models",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "57390c9c-32e7-587d-bf49-5a628f99b005",
+      "logicalname": "sb_learningcourse",
+      "name": "Performance Testing with k6"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "1e3c833e-53af-5bbe-88e2-c8c213cdc633",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Load models"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "c6246bc8-6108-53bd-b0f8-51c2649ae5ef",
+    "x_slug": "daniel-okafor--performance-testing-k6--m2",
+    "sb_name": "Writing k6 scripts",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "57390c9c-32e7-587d-bf49-5a628f99b005",
+      "logicalname": "sb_learningcourse",
+      "name": "Performance Testing with k6"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "b6372880-91d1-5294-bc04-a77b836d0c12",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Writing k6 scripts"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "b7fdbdc4-b42b-5bbc-a608-6b0a8aa46e31",
+    "x_slug": "daniel-okafor--performance-testing-k6--m3",
+    "sb_name": "Reading the results",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcourseid": {
+      "id": "57390c9c-32e7-587d-bf49-5a628f99b005",
+      "logicalname": "sb_learningcourse",
+      "name": "Performance Testing with k6"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "56c25fab-448b-544a-ab91-062cd5dedd8b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Reading the results"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "9ef76eff-96f1-5aff-94bd-881ba9a42dba",
+    "x_slug": "sofia-novak--docker-essentials--m1",
+    "sb_name": "Images and layers",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "56be6a31-fb44-5940-ba29-9e42d5f09bee",
+      "logicalname": "sb_learningcourse",
+      "name": "Docker Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "3a3500fd-8ce0-5fc4-91b0-9dd3e6593827",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Images and layers"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "8a367ed3-5019-5c49-8829-2adf7e6bac6f",
+    "x_slug": "sofia-novak--docker-essentials--m2",
+    "sb_name": "Networking and volumes",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "56be6a31-fb44-5940-ba29-9e42d5f09bee",
+      "logicalname": "sb_learningcourse",
+      "name": "Docker Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e032dc2a-1b91-5db8-bfd4-1afdd1b19ae8",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Networking and volumes"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "1b3c5af7-730c-5aa7-a2da-7416e0f51bb4",
+    "x_slug": "sofia-novak--docker-essentials--m3",
+    "sb_name": "Secure container builds",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "56be6a31-fb44-5940-ba29-9e42d5f09bee",
+      "logicalname": "sb_learningcourse",
+      "name": "Docker Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "be59b789-8149-5a2f-872c-ad9344c301f3",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Secure container builds"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "5f035ac1-55c7-5c73-82a4-28f4a53e8681",
+    "x_slug": "sofia-novak--kubernetes-administration--m1",
+    "sb_name": "Cluster architecture",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "47e59693-a8da-57be-a794-428783bf2c08",
+      "logicalname": "sb_learningcourse",
+      "name": "Kubernetes Administration"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "74d69712-7daf-54d6-9eaa-f5f7c66621fa",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Cluster architecture"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "282e0992-6862-50c1-b2dd-dc42b5fe7638",
+    "x_slug": "sofia-novak--kubernetes-administration--m2",
+    "sb_name": "Workloads and scheduling",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "47e59693-a8da-57be-a794-428783bf2c08",
+      "logicalname": "sb_learningcourse",
+      "name": "Kubernetes Administration"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "46206b74-4e23-5597-ac41-4794f43ad8f7",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Workloads and scheduling"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "7c9d3133-174c-55bd-9445-2bb738602e2c",
+    "x_slug": "sofia-novak--kubernetes-administration--m3",
+    "sb_name": "Cluster operations and upgrades",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "47e59693-a8da-57be-a794-428783bf2c08",
+      "logicalname": "sb_learningcourse",
+      "name": "Kubernetes Administration"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "9cf3201c-44e9-510c-95c4-27af33d9ad0a",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Cluster operations and upgrades"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "01447baa-7616-5456-87de-6844894a2173",
+    "x_slug": "sofia-novak--cloud-security-basics--m1",
+    "sb_name": "Shared responsibility",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "1fd28c96-9443-520c-8615-8ce82894bd11",
+      "logicalname": "sb_learningcourse",
+      "name": "Cloud Security Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "1c6e18fb-a048-53c2-ad22-55858e2ecec5",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Shared responsibility"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "80bd750c-8c80-5711-9f93-c2087433c2b7",
+    "x_slug": "sofia-novak--cloud-security-basics--m2",
+    "sb_name": "Identity and access",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "1fd28c96-9443-520c-8615-8ce82894bd11",
+      "logicalname": "sb_learningcourse",
+      "name": "Cloud Security Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "75f7f3d1-5125-5dd2-bf11-a46d3e101573",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Identity and access"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "69ffbeae-8fa6-5dac-900d-4ddb3a2592c3",
+    "x_slug": "sofia-novak--cloud-security-basics--m3",
+    "sb_name": "Network and data protection",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "1fd28c96-9443-520c-8615-8ce82894bd11",
+      "logicalname": "sb_learningcourse",
+      "name": "Cloud Security Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "aa87bd21-7475-51d1-9993-a83fc7b6f0db",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Network and data protection"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "80c3f6a1-2976-5dc3-a66b-788c1ff574ff",
+    "x_slug": "sofia-novak--observability-with-opentelemetry--m1",
+    "sb_name": "Traces, metrics and logs",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "f4b715cf-dcbf-587e-8061-4573e8706f9c",
+      "logicalname": "sb_learningcourse",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "8661ec85-58a5-57ee-b07a-2e0b89ce7477",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Traces, metrics and logs"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "327beece-a006-5610-b324-7cffa24f8e59",
+    "x_slug": "sofia-novak--observability-with-opentelemetry--m2",
+    "sb_name": "Instrumenting services",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "f4b715cf-dcbf-587e-8061-4573e8706f9c",
+      "logicalname": "sb_learningcourse",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e2600d8a-92fd-5b17-a8bd-d572c333d96b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Instrumenting services"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "3be9dbcb-9aad-527a-9cbe-229098d80e6f",
+    "x_slug": "sofia-novak--observability-with-opentelemetry--m3",
+    "sb_name": "Alerting and SLOs",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcourseid": {
+      "id": "f4b715cf-dcbf-587e-8061-4573e8706f9c",
+      "logicalname": "sb_learningcourse",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "1bf69a24-0c69-53f1-9cdb-1f285ddef7b5",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Alerting and SLOs"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "b9340144-56f9-5401-a891-35cf3f990456",
+    "x_slug": "liam-park--mentoring-skills--m1",
+    "sb_name": "Setting goals together",
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_learningcourseid": {
+      "id": "eb5a8041-dcd8-55c0-be85-4e2a056ef1af",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "11baf159-b598-5531-b379-104c841015ce",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Setting goals together"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "1e88943a-0b54-5817-9202-175088e420ae",
+    "x_slug": "liam-park--mentoring-skills--m2",
+    "sb_name": "Coaching conversations",
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_learningcourseid": {
+      "id": "eb5a8041-dcd8-55c0-be85-4e2a056ef1af",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "95944746-45d0-5c16-9e92-08cd0dfc30c9",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Coaching conversations"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "89c09b20-1ef2-5616-ba94-6c92f596c6ca",
+    "x_slug": "liam-park--mentoring-skills--m3",
+    "sb_name": "Giving feedback",
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_learningcourseid": {
+      "id": "eb5a8041-dcd8-55c0-be85-4e2a056ef1af",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "4788467d-6623-5d6b-b1de-e865e61ebe1b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Giving feedback"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "56358486-90de-52e8-9ac6-3297800ec59c",
+    "x_slug": "liam-park--observability-with-opentelemetry--m1",
+    "sb_name": "Traces, metrics and logs",
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_learningcourseid": {
+      "id": "4d8b55d0-2053-56d6-ac2e-543a9b2c4481",
+      "logicalname": "sb_learningcourse",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "8661ec85-58a5-57ee-b07a-2e0b89ce7477",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Traces, metrics and logs"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "f1f61e5d-9a97-5a43-b0f3-c203d78d2006",
+    "x_slug": "liam-park--observability-with-opentelemetry--m2",
+    "sb_name": "Instrumenting services",
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_learningcourseid": {
+      "id": "4d8b55d0-2053-56d6-ac2e-543a9b2c4481",
+      "logicalname": "sb_learningcourse",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e2600d8a-92fd-5b17-a8bd-d572c333d96b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Instrumenting services"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "58383f90-f448-5e12-b594-51bd4e36b674",
+    "x_slug": "liam-park--observability-with-opentelemetry--m3",
+    "sb_name": "Alerting and SLOs",
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_learningcourseid": {
+      "id": "4d8b55d0-2053-56d6-ac2e-543a9b2c4481",
+      "logicalname": "sb_learningcourse",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "1bf69a24-0c69-53f1-9cdb-1f285ddef7b5",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Alerting and SLOs"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "4f791ea1-0c1a-5c2d-9359-2a149bacbb82",
+    "x_slug": "elena-rossi--mentoring-skills--m1",
+    "sb_name": "Setting goals together",
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_learningcourseid": {
+      "id": "2041b7a2-d295-5ed8-ae55-699d94397c7b",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "11baf159-b598-5531-b379-104c841015ce",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Setting goals together"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "215e865f-44aa-528f-bfb5-e6740ae16ba0",
+    "x_slug": "elena-rossi--mentoring-skills--m2",
+    "sb_name": "Coaching conversations",
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_learningcourseid": {
+      "id": "2041b7a2-d295-5ed8-ae55-699d94397c7b",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "95944746-45d0-5c16-9e92-08cd0dfc30c9",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Coaching conversations"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "3e1d594a-b6ca-56ea-b84d-7f09bbf6dd99",
+    "x_slug": "elena-rossi--mentoring-skills--m3",
+    "sb_name": "Giving feedback",
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_learningcourseid": {
+      "id": "2041b7a2-d295-5ed8-ae55-699d94397c7b",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "4788467d-6623-5d6b-b1de-e865e61ebe1b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Giving feedback"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "37238f6d-71f6-5ae9-9ab1-6c321213ba3a",
+    "x_slug": "elena-rossi--effective-communication--m1",
+    "sb_name": "Writing for engineers",
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_learningcourseid": {
+      "id": "bdeac5d7-adf4-5aa6-8f7f-35cf4abb6255",
+      "logicalname": "sb_learningcourse",
+      "name": "Effective Communication"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "4f9f5502-8810-5e4c-ae05-b89bd7067c97",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Writing for engineers"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "9e90eda0-92dc-530f-8c4f-61e7e1f4fc2e",
+    "x_slug": "elena-rossi--effective-communication--m2",
+    "sb_name": "Presenting technical ideas",
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_learningcourseid": {
+      "id": "bdeac5d7-adf4-5aa6-8f7f-35cf4abb6255",
+      "logicalname": "sb_learningcourse",
+      "name": "Effective Communication"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "085351a4-722c-5986-a97a-6c6d67797bd2",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Presenting technical ideas"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "6b6d351f-ddb5-51a7-9666-6251487b5b48",
+    "x_slug": "elena-rossi--effective-communication--m3",
+    "sb_name": "Handling disagreement",
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_learningcourseid": {
+      "id": "bdeac5d7-adf4-5aa6-8f7f-35cf4abb6255",
+      "logicalname": "sb_learningcourse",
+      "name": "Effective Communication"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "34f020c8-8b73-596c-a8f5-f93d111b3410",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Handling disagreement"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "64e591c6-1f55-5c36-a65c-824336d54a82",
+    "x_slug": "omar-haddad--system-design-basics--m1",
+    "sb_name": "Requirements and capacity planning",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "0ac5c0e4-fe44-5a47-9291-05d5e7c12813",
+      "logicalname": "sb_learningcourse",
+      "name": "System Design Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "0161bc82-b132-542c-bcf7-afd0f3ff1688",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Requirements and capacity planning"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "c7f60cc5-d8fb-5e39-a242-9860dc7ceefa",
+    "x_slug": "omar-haddad--system-design-basics--m2",
+    "sb_name": "Scaling and caching",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "0ac5c0e4-fe44-5a47-9291-05d5e7c12813",
+      "logicalname": "sb_learningcourse",
+      "name": "System Design Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "8bcd7237-c8ae-59e2-b05c-5580a0e9af1f",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Scaling and caching"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "177bc90b-6840-5bf0-a685-7ae8c1fb3cbd",
+    "x_slug": "omar-haddad--system-design-basics--m3",
+    "sb_name": "Design review workshop",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "0ac5c0e4-fe44-5a47-9291-05d5e7c12813",
+      "logicalname": "sb_learningcourse",
+      "name": "System Design Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e1c49d57-cd8f-53c3-9d75-b4a911a4c122",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Design review workshop"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "16d08bff-158c-51e5-8750-a5aa658eb36a",
+    "x_slug": "omar-haddad--code-review-practices--m1",
+    "sb_name": "Giving useful feedback",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "9a0ab87d-ff46-50ab-b5d6-bc7ccf87425f",
+      "logicalname": "sb_learningcourse",
+      "name": "Code Review Practices"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "6c0bce25-35b2-52d0-96d0-3eef2c7377b9",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Giving useful feedback"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "e1361ab6-1585-55b6-87bf-f0af2375bd41",
+    "x_slug": "omar-haddad--code-review-practices--m2",
+    "sb_name": "Reviewing for design",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "9a0ab87d-ff46-50ab-b5d6-bc7ccf87425f",
+      "logicalname": "sb_learningcourse",
+      "name": "Code Review Practices"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e0db4ba7-05da-5ad0-a6d9-d26306c5ee56",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Reviewing for design"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "b33599a8-e2fe-5971-a731-4641eddb0b8d",
+    "x_slug": "omar-haddad--code-review-practices--m3",
+    "sb_name": "Review automation",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "9a0ab87d-ff46-50ab-b5d6-bc7ccf87425f",
+      "logicalname": "sb_learningcourse",
+      "name": "Code Review Practices"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "61654878-0cee-5dbd-a855-54a4f72fd31e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Review automation"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "fd83e3d4-f2ff-5187-a34c-b25bd9439fc5",
+    "x_slug": "omar-haddad--mentoring-skills--m1",
+    "sb_name": "Setting goals together",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "f7de4cef-efbe-5a83-8961-bd4e22c4edbb",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "11baf159-b598-5531-b379-104c841015ce",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Setting goals together"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "5166f40d-1748-58f9-b6d7-7afbc206bdcb",
+    "x_slug": "omar-haddad--mentoring-skills--m2",
+    "sb_name": "Coaching conversations",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "f7de4cef-efbe-5a83-8961-bd4e22c4edbb",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "95944746-45d0-5c16-9e92-08cd0dfc30c9",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Coaching conversations"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "ab84e1ec-bcce-5352-919b-4ee0189a2834",
+    "x_slug": "omar-haddad--mentoring-skills--m3",
+    "sb_name": "Giving feedback",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcourseid": {
+      "id": "f7de4cef-efbe-5a83-8961-bd4e22c4edbb",
+      "logicalname": "sb_learningcourse",
+      "name": "Mentoring Skills"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "4788467d-6623-5d6b-b1de-e865e61ebe1b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Giving feedback"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "59fa1822-45ff-5909-9f83-375a559ac080",
+    "x_slug": "priya-nair--advanced-sql-performance--m1",
+    "sb_name": "Indexing strategies",
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_learningcourseid": {
+      "id": "37a0c2c0-81d3-5abb-b120-88ce2b537f63",
+      "logicalname": "sb_learningcourse",
+      "name": "Advanced SQL Performance"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "20c7cd24-d4e9-5b39-b100-244e4ebf6cd1",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Indexing strategies"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "bd60ff85-7a6d-5b3c-a291-5d7b92b6356c",
+    "x_slug": "priya-nair--advanced-sql-performance--m2",
+    "sb_name": "Partitioning",
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_learningcourseid": {
+      "id": "37a0c2c0-81d3-5abb-b120-88ce2b537f63",
+      "logicalname": "sb_learningcourse",
+      "name": "Advanced SQL Performance"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "76c312aa-32e2-5d3b-8764-0bd5ee1541ee",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Partitioning"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "16eaa73a-f62d-5d6d-97ac-c5612b19b799",
+    "x_slug": "priya-nair--advanced-sql-performance--m3",
+    "sb_name": "Tuning slow queries",
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_learningcourseid": {
+      "id": "37a0c2c0-81d3-5abb-b120-88ce2b537f63",
+      "logicalname": "sb_learningcourse",
+      "name": "Advanced SQL Performance"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "d6726784-6baf-538f-a765-0eabd20cf207",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Tuning slow queries"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "d7fd401a-bb2d-5c47-a851-c86aeeb9f1b0",
+    "x_slug": "priya-nair--data-modeling-essentials--m1",
+    "sb_name": "Normalization and keys",
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_learningcourseid": {
+      "id": "9194ddc9-c1c8-55bf-8f07-535c28b9e37e",
+      "logicalname": "sb_learningcourse",
+      "name": "Data Modeling Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "daa835c7-e504-5f5a-906c-1846044e229b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Normalization and keys"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "6a0ed6b6-1b80-5369-b390-8c17db7b641f",
+    "x_slug": "priya-nair--data-modeling-essentials--m2",
+    "sb_name": "Dimensional modeling",
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_learningcourseid": {
+      "id": "9194ddc9-c1c8-55bf-8f07-535c28b9e37e",
+      "logicalname": "sb_learningcourse",
+      "name": "Data Modeling Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e092c2de-d785-5cbd-a539-3386a72a8fb9",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Dimensional modeling"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "d812610f-4a92-59b1-90e4-499e17d2675d",
+    "x_slug": "priya-nair--data-modeling-essentials--m3",
+    "sb_name": "Modeling for the lakehouse",
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_learningcourseid": {
+      "id": "9194ddc9-c1c8-55bf-8f07-535c28b9e37e",
+      "logicalname": "sb_learningcourse",
+      "name": "Data Modeling Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "91c03af5-77c0-5e75-be00-205b7eaccc75",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Modeling for the lakehouse"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "15f7ae78-d7bd-59c2-9608-9f7407bdb255",
+    "x_slug": "tomas-berg--sql-for-analytics--m1",
+    "sb_name": "Joins and aggregations",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "760ae800-ce06-5ffe-90be-337f1e98c353",
+      "logicalname": "sb_learningcourse",
+      "name": "SQL for Analytics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "074017db-f6ea-5264-a89c-0a9ed27b059a",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Joins and aggregations"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "c700bad1-1267-554f-9a1a-e6b43ae0013c",
+    "x_slug": "tomas-berg--sql-for-analytics--m2",
+    "sb_name": "Window functions",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "760ae800-ce06-5ffe-90be-337f1e98c353",
+      "logicalname": "sb_learningcourse",
+      "name": "SQL for Analytics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "ba1637b2-b5c1-503b-a18f-0b01a366a14d",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Window functions"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "e70e6da6-51b3-5abb-842a-a5be9e6a5037",
+    "x_slug": "tomas-berg--sql-for-analytics--m3",
+    "sb_name": "Query plans basics",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "760ae800-ce06-5ffe-90be-337f1e98c353",
+      "logicalname": "sb_learningcourse",
+      "name": "SQL for Analytics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "6077b2b0-e335-5694-803a-0c4eb494b317",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Query plans basics"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "d9cc9d5d-55b9-5f84-9d84-bc42a0cf64d6",
+    "x_slug": "tomas-berg--spark-fundamentals--m1",
+    "sb_name": "DataFrames and transformations",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "57d6168a-afa0-51ba-9dbc-4c06391d822b",
+      "logicalname": "sb_learningcourse",
+      "name": "Spark Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "26b323e7-233b-5ddc-952e-36f0702f377b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "DataFrames and transformations"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "969b899c-a0cd-5361-af6d-7e3f3f783c4b",
+    "x_slug": "tomas-berg--spark-fundamentals--m2",
+    "sb_name": "Joins and shuffles",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "57d6168a-afa0-51ba-9dbc-4c06391d822b",
+      "logicalname": "sb_learningcourse",
+      "name": "Spark Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "13502612-76cd-5769-abaf-70f158621e74",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Joins and shuffles"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": true
+  },
+  {
+    "sb_moduleid": "36ed35d4-26d8-5899-88b4-7be0930420b2",
+    "x_slug": "tomas-berg--spark-fundamentals--m3",
+    "sb_name": "Spark job tuning",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "57d6168a-afa0-51ba-9dbc-4c06391d822b",
+      "logicalname": "sb_learningcourse",
+      "name": "Spark Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "fe528b74-df52-5fe5-ab5d-7a2c073d837f",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Spark job tuning"
+    },
+    "statuscode": 108550001,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": true
+  },
+  {
+    "sb_moduleid": "082bf82a-0837-53cb-9b2a-2663f9061338",
+    "x_slug": "tomas-berg--data-quality-testing--m1",
+    "sb_name": "Data contracts",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "4e5c4fc2-649d-5178-b6bd-ea50eb675dfe",
+      "logicalname": "sb_learningcourse",
+      "name": "Data Quality Testing"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "5774b340-2253-5f87-a43b-a33108c78e79",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Data contracts"
+    },
+    "statuscode": 108550001,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "88bc4c4a-1c70-5da5-98f9-257e920b74f9",
+    "x_slug": "tomas-berg--data-quality-testing--m2",
+    "sb_name": "Validation rules",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "4e5c4fc2-649d-5178-b6bd-ea50eb675dfe",
+      "logicalname": "sb_learningcourse",
+      "name": "Data Quality Testing"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "0f7af2c6-b5d5-5a4b-8b80-8fc08dbfe270",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Validation rules"
+    },
+    "statuscode": 108550001,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "a137ccd9-ba4a-514f-8352-f7826c2c00aa",
+    "x_slug": "tomas-berg--data-quality-testing--m3",
+    "sb_name": "Monitoring data drift",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcourseid": {
+      "id": "4e5c4fc2-649d-5178-b6bd-ea50eb675dfe",
+      "logicalname": "sb_learningcourse",
+      "name": "Data Quality Testing"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e7ab04c0-5c14-5dff-907c-7c6ca1cfb3b8",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Monitoring data drift"
+    },
+    "statuscode": 108550001,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "799ad51c-3e51-5f27-8733-6acf7b0d2bdc",
+    "x_slug": "ana-silva--test-automation-with-pytest--m1",
+    "sb_name": "Fixtures and parametrization",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningcourseid": {
+      "id": "a8dca1cc-4c31-537d-bcd0-f7a84bccb865",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Automation with pytest"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "2aa11a39-e35f-5d07-ad7e-59d88241e58f",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Fixtures and parametrization"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "6187264e-efb3-5d55-8a23-8307cfe1c3cf",
+    "x_slug": "ana-silva--test-automation-with-pytest--m2",
+    "sb_name": "API and UI test layers",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningcourseid": {
+      "id": "a8dca1cc-4c31-537d-bcd0-f7a84bccb865",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Automation with pytest"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "22fc8081-93bf-5720-8c42-051d87e58b85",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "API and UI test layers"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "40d5cb40-7bd5-572a-86ca-0cc83cb31916",
+    "x_slug": "ana-silva--test-automation-with-pytest--m3",
+    "sb_name": "Flaky test hygiene",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningcourseid": {
+      "id": "a8dca1cc-4c31-537d-bcd0-f7a84bccb865",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Automation with pytest"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "d8fe4acc-d481-5713-9eab-13b9fc856b7e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Flaky test hygiene"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "94e0e10c-1788-53ea-9d87-e37fbd57832c",
+    "x_slug": "ana-silva--performance-testing-k6--m1",
+    "sb_name": "Load models",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningcourseid": {
+      "id": "786113ce-3b89-5ae4-afc1-c1696fd31e53",
+      "logicalname": "sb_learningcourse",
+      "name": "Performance Testing with k6"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "1e3c833e-53af-5bbe-88e2-c8c213cdc633",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Load models"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "212a05ec-6b57-5472-a805-3e4191161971",
+    "x_slug": "ana-silva--performance-testing-k6--m2",
+    "sb_name": "Writing k6 scripts",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningcourseid": {
+      "id": "786113ce-3b89-5ae4-afc1-c1696fd31e53",
+      "logicalname": "sb_learningcourse",
+      "name": "Performance Testing with k6"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "b6372880-91d1-5294-bc04-a77b836d0c12",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Writing k6 scripts"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "db45d27e-f73f-5f5d-b467-8b49b81c220a",
+    "x_slug": "ana-silva--performance-testing-k6--m3",
+    "sb_name": "Reading the results",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningcourseid": {
+      "id": "786113ce-3b89-5ae4-afc1-c1696fd31e53",
+      "logicalname": "sb_learningcourse",
+      "name": "Performance Testing with k6"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "56c25fab-448b-544a-ab91-062cd5dedd8b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Reading the results"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "16f410e8-d3c6-561b-86ef-a54a097c777a",
+    "x_slug": "noah-weber--test-design-techniques--m1",
+    "sb_name": "Equivalence and boundaries",
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_learningcourseid": {
+      "id": "c54da581-b9d5-510c-8c3b-ce88103e0acd",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Design Techniques"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "94c2a973-ffb1-596b-8b4e-7f3ba0961e7e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Equivalence and boundaries"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "ec7b7174-a4a5-5e4c-a9c7-1e1bc85f1959",
+    "x_slug": "noah-weber--test-design-techniques--m2",
+    "sb_name": "Risk-based testing",
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_learningcourseid": {
+      "id": "c54da581-b9d5-510c-8c3b-ce88103e0acd",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Design Techniques"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "5b5558fb-2a27-54cc-afd9-a3459282f57e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Risk-based testing"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "71b28d4d-3ffc-5f6f-b763-72eb3556068e",
+    "x_slug": "noah-weber--test-design-techniques--m3",
+    "sb_name": "Exploratory sessions",
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_learningcourseid": {
+      "id": "c54da581-b9d5-510c-8c3b-ce88103e0acd",
+      "logicalname": "sb_learningcourse",
+      "name": "Test Design Techniques"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "6d722416-bbb5-5985-aa9e-ef648226d97f",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Exploratory sessions"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "7282225a-072a-56a4-b963-672b4caf0941",
+    "x_slug": "noah-weber--ci-cd-pipelines--m1",
+    "sb_name": "Pipeline design",
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_learningcourseid": {
+      "id": "f0ee785a-8449-5190-9391-90a153d41ba7",
+      "logicalname": "sb_learningcourse",
+      "name": "CI/CD Pipelines"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "8d7690f2-93a5-5afc-82e9-5b8eefb96fc0",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Pipeline design"
+    },
+    "statuscode": 108550002,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": true
+  },
+  {
+    "sb_moduleid": "c83e5c31-f69b-54bf-b402-14ee1ac89b0d",
+    "x_slug": "noah-weber--ci-cd-pipelines--m2",
+    "sb_name": "Release strategies",
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_learningcourseid": {
+      "id": "f0ee785a-8449-5190-9391-90a153d41ba7",
+      "logicalname": "sb_learningcourse",
+      "name": "CI/CD Pipelines"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "ca111e9c-45e1-58d7-ae51-4866e51ddea9",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Release strategies"
+    },
+    "statuscode": 108550002,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": true
+  },
+  {
+    "sb_moduleid": "a666695f-1b8f-531e-864e-125d580f2d63",
+    "x_slug": "noah-weber--ci-cd-pipelines--m3",
+    "sb_name": "Pipeline security",
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_learningcourseid": {
+      "id": "f0ee785a-8449-5190-9391-90a153d41ba7",
+      "logicalname": "sb_learningcourse",
+      "name": "CI/CD Pipelines"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "3f68099f-2970-518a-a8b6-d63ef96dbdba",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Pipeline security"
+    },
+    "statuscode": 108550002,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": true
+  },
+  {
+    "sb_moduleid": "479d91f2-646c-5443-a2f6-4aaae3f8144c",
+    "x_slug": "kenji-sato--terraform-infrastructure-as-code--m1",
+    "sb_name": "Providers and state",
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_learningcourseid": {
+      "id": "0804c102-18c3-5276-84ef-a01a9cf8b023",
+      "logicalname": "sb_learningcourse",
+      "name": "Terraform Infrastructure as Code"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "819fd09e-4da8-5686-b77b-2164ccbca02e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Providers and state"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "542894fb-668a-51e5-b893-319a327e15fe",
+    "x_slug": "kenji-sato--terraform-infrastructure-as-code--m2",
+    "sb_name": "Modules",
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_learningcourseid": {
+      "id": "0804c102-18c3-5276-84ef-a01a9cf8b023",
+      "logicalname": "sb_learningcourse",
+      "name": "Terraform Infrastructure as Code"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "fad4525f-2f3b-5e9e-a82d-ed4f73989058",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Modules"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "a0d5fbf2-7abc-5cf2-bf04-9e2bb3a32b21",
+    "x_slug": "kenji-sato--terraform-infrastructure-as-code--m3",
+    "sb_name": "Testing and pipelines for IaC",
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_learningcourseid": {
+      "id": "0804c102-18c3-5276-84ef-a01a9cf8b023",
+      "logicalname": "sb_learningcourse",
+      "name": "Terraform Infrastructure as Code"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "8eae2118-52cf-5cf4-9e65-af9512ab2a3d",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Testing and pipelines for IaC"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "d8710b44-4ce5-56b4-ac66-d85323d59dd4",
+    "x_slug": "kenji-sato--incident-response-playbook--m1",
+    "sb_name": "On-call fundamentals",
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_learningcourseid": {
+      "id": "4d75494b-a536-5cd2-83c8-905e3512a8da",
+      "logicalname": "sb_learningcourse",
+      "name": "Incident Response Playbook"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "4bbb6d23-4527-5057-b3ed-5a0da0d73130",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "On-call fundamentals"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "9d304727-01d1-5034-b7d2-2d41ad760a8c",
+    "x_slug": "kenji-sato--incident-response-playbook--m2",
+    "sb_name": "Running an incident",
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_learningcourseid": {
+      "id": "4d75494b-a536-5cd2-83c8-905e3512a8da",
+      "logicalname": "sb_learningcourse",
+      "name": "Incident Response Playbook"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "b49a206c-f966-5fa0-9631-d87182d7467b",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Running an incident"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "fe4fdc02-b23f-57ef-bb8e-01e02c5d9ec8",
+    "x_slug": "kenji-sato--incident-response-playbook--m3",
+    "sb_name": "Blameless postmortems",
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_learningcourseid": {
+      "id": "4d75494b-a536-5cd2-83c8-905e3512a8da",
+      "logicalname": "sb_learningcourse",
+      "name": "Incident Response Playbook"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "510c5e02-07e2-5c5e-8b51-65404cdf6b35",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Blameless postmortems"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "1781276c-73dd-5dfb-85b9-6de181f7295f",
+    "x_slug": "ines-costa--cloud-security-basics--m1",
+    "sb_name": "Shared responsibility",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "54cb5957-9425-5f7d-a740-f45a7d40d908",
+      "logicalname": "sb_learningcourse",
+      "name": "Cloud Security Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "1c6e18fb-a048-53c2-ad22-55858e2ecec5",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Shared responsibility"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "0d5f2b93-3916-590d-94ed-1267058a30cd",
+    "x_slug": "ines-costa--cloud-security-basics--m2",
+    "sb_name": "Identity and access",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "54cb5957-9425-5f7d-a740-f45a7d40d908",
+      "logicalname": "sb_learningcourse",
+      "name": "Cloud Security Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "75f7f3d1-5125-5dd2-bf11-a46d3e101573",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Identity and access"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "34c894f8-a8b6-56f3-87cd-6c78deefcd7d",
+    "x_slug": "ines-costa--cloud-security-basics--m3",
+    "sb_name": "Network and data protection",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "54cb5957-9425-5f7d-a740-f45a7d40d908",
+      "logicalname": "sb_learningcourse",
+      "name": "Cloud Security Basics"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "aa87bd21-7475-51d1-9993-a83fc7b6f0db",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Network and data protection"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "0fc74f9e-bdb2-5034-a5ba-5d2554563fa1",
+    "x_slug": "ines-costa--docker-essentials--m1",
+    "sb_name": "Images and layers",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "64fbfa32-d8be-52a6-a24d-cca98c2bfbf6",
+      "logicalname": "sb_learningcourse",
+      "name": "Docker Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "3a3500fd-8ce0-5fc4-91b0-9dd3e6593827",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Images and layers"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "63c4de21-6d35-5ae3-a786-068cb9b32b66",
+    "x_slug": "ines-costa--docker-essentials--m2",
+    "sb_name": "Networking and volumes",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "64fbfa32-d8be-52a6-a24d-cca98c2bfbf6",
+      "logicalname": "sb_learningcourse",
+      "name": "Docker Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e032dc2a-1b91-5db8-bfd4-1afdd1b19ae8",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Networking and volumes"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "2fd26777-816b-5483-a579-5d6afe0ee84b",
+    "x_slug": "ines-costa--docker-essentials--m3",
+    "sb_name": "Secure container builds",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "64fbfa32-d8be-52a6-a24d-cca98c2bfbf6",
+      "logicalname": "sb_learningcourse",
+      "name": "Docker Essentials"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "be59b789-8149-5a2f-872c-ad9344c301f3",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Secure container builds"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "7ad6620d-dd88-5ded-b037-f7fa17a4cfd9",
+    "x_slug": "ines-costa--kubernetes-administration--m1",
+    "sb_name": "Cluster architecture",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "a3ff946e-388f-56c0-b90d-ee52223d9f3f",
+      "logicalname": "sb_learningcourse",
+      "name": "Kubernetes Administration"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "74d69712-7daf-54d6-9eaa-f5f7c66621fa",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Cluster architecture"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "b0a7139a-d8f3-5e08-93af-b6b5796dfc55",
+    "x_slug": "ines-costa--kubernetes-administration--m2",
+    "sb_name": "Workloads and scheduling",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "a3ff946e-388f-56c0-b90d-ee52223d9f3f",
+      "logicalname": "sb_learningcourse",
+      "name": "Kubernetes Administration"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "46206b74-4e23-5597-ac41-4794f43ad8f7",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Workloads and scheduling"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": true
+  },
+  {
+    "sb_moduleid": "c103791c-28fb-5325-b69f-7dbe8f737cee",
+    "x_slug": "ines-costa--kubernetes-administration--m3",
+    "sb_name": "Cluster operations and upgrades",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcourseid": {
+      "id": "a3ff946e-388f-56c0-b90d-ee52223d9f3f",
+      "logicalname": "sb_learningcourse",
+      "name": "Kubernetes Administration"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "9cf3201c-44e9-510c-95c4-27af33d9ad0a",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Cluster operations and upgrades"
+    },
+    "statuscode": 108550001,
+    "sb_progresspercentage": 0,
+    "sb_isexpired": true
+  },
+  {
+    "sb_moduleid": "025e0bae-2172-555c-b179-14df3c601d0e",
+    "x_slug": "grace-adeyemi--api-design-rest--m1",
+    "sb_name": "Resource modeling",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "d780c846-1e5a-52d7-a30f-51a44d5566d2",
+      "logicalname": "sb_learningcourse",
+      "name": "REST API Design"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "929d2668-6e87-54d9-a919-f77b80172228",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Resource modeling"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "c8a57a2f-2151-5adc-895c-730bf56d7e0a",
+    "x_slug": "grace-adeyemi--api-design-rest--m2",
+    "sb_name": "Versioning and compatibility",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "d780c846-1e5a-52d7-a30f-51a44d5566d2",
+      "logicalname": "sb_learningcourse",
+      "name": "REST API Design"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "6754761f-6d2d-5191-a6f9-2bd022a088b1",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Versioning and compatibility"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "c52418b0-5097-5dab-a430-4356d5ec845b",
+    "x_slug": "grace-adeyemi--api-design-rest--m3",
+    "sb_name": "API security and rate limits",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "d780c846-1e5a-52d7-a30f-51a44d5566d2",
+      "logicalname": "sb_learningcourse",
+      "name": "REST API Design"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "c4e9dd4a-e18d-50a5-9aa7-e788fe232d62",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "API security and rate limits"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "56077590-2555-58c4-be08-e31568f8ef82",
+    "x_slug": "grace-adeyemi--code-review-practices--m1",
+    "sb_name": "Giving useful feedback",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "09d9211b-cee8-50ac-b8a8-8b54319b94fe",
+      "logicalname": "sb_learningcourse",
+      "name": "Code Review Practices"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "6c0bce25-35b2-52d0-96d0-3eef2c7377b9",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Giving useful feedback"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "a882a45a-4202-59ad-b464-5b1df61ebf37",
+    "x_slug": "grace-adeyemi--code-review-practices--m2",
+    "sb_name": "Reviewing for design",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "09d9211b-cee8-50ac-b8a8-8b54319b94fe",
+      "logicalname": "sb_learningcourse",
+      "name": "Code Review Practices"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e0db4ba7-05da-5ad0-a6d9-d26306c5ee56",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Reviewing for design"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "a5a4a5a3-97b8-5379-996b-03d1f074b41d",
+    "x_slug": "grace-adeyemi--code-review-practices--m3",
+    "sb_name": "Review automation",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "09d9211b-cee8-50ac-b8a8-8b54319b94fe",
+      "logicalname": "sb_learningcourse",
+      "name": "Code Review Practices"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "61654878-0cee-5dbd-a855-54a4f72fd31e",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Review automation"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "5e4160aa-0c64-516c-b4a1-73292d6f317b",
+    "x_slug": "grace-adeyemi--azure-cloud-fundamentals--m1",
+    "sb_name": "Core services",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "7307bbe5-b150-5c22-ad7d-3dd29a99a317",
+      "logicalname": "sb_learningcourse",
+      "name": "Azure Cloud Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "e37a1912-a5c8-51c3-a6b4-5e20e56500e6",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Core services"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "b02be2fa-570d-5d5e-9a17-662ec525f6ac",
+    "x_slug": "grace-adeyemi--azure-cloud-fundamentals--m2",
+    "sb_name": "Identity and networking",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "7307bbe5-b150-5c22-ad7d-3dd29a99a317",
+      "logicalname": "sb_learningcourse",
+      "name": "Azure Cloud Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "15442389-e52a-54f5-95b4-8df877fa0923",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Identity and networking"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  },
+  {
+    "sb_moduleid": "235ec859-ac74-5266-bea7-f314fcc59c07",
+    "x_slug": "grace-adeyemi--azure-cloud-fundamentals--m3",
+    "sb_name": "Cost management",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcourseid": {
+      "id": "7307bbe5-b150-5c22-ad7d-3dd29a99a317",
+      "logicalname": "sb_learningcourse",
+      "name": "Azure Cloud Fundamentals"
+    },
+    "sb_learningmoduletemplateid": {
+      "id": "ed36aadc-be14-55e0-bdae-fd93ffe0b3db",
+      "logicalname": "sb_learningmoduletemplate",
+      "name": "Cost management"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_isexpired": false
+  }
+]

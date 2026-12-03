@@ -1,0 +1,37 @@
+[
+  {
+    "sb_jobprofileid": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+    "x_slug": "middle-backend-engineer",
+    "sb_name": "Middle Backend Engineer",
+    "sb_workhoursperweek": 40,
+    "sb_areasofresponsibility": "Builds and operates backend services with guidance on design."
+  },
+  {
+    "sb_jobprofileid": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+    "x_slug": "senior-backend-engineer",
+    "sb_name": "Senior Backend Engineer",
+    "sb_workhoursperweek": 40,
+    "sb_areasofresponsibility": "Owns the design of backend systems and mentors the team."
+  },
+  {
+    "sb_jobprofileid": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+    "x_slug": "qa-engineer",
+    "sb_name": "QA Engineer",
+    "sb_workhoursperweek": 40,
+    "sb_areasofresponsibility": "Designs and automates tests and guards release quality."
+  },
+  {
+    "sb_jobprofileid": "eff0003a-978f-5816-950a-0588cbaf029c",
+    "x_slug": "data-engineer",
+    "sb_name": "Data Engineer",
+    "sb_workhoursperweek": 40,
+    "sb_areasofresponsibility": "Builds reliable data pipelines and models for analytics."
+  },
+  {
+    "sb_jobprofileid": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+    "x_slug": "devops-engineer",
+    "sb_name": "DevOps Engineer",
+    "sb_workhoursperweek": 40,
+    "sb_areasofresponsibility": "Runs the delivery pipeline, cloud platform and incident response."
+  }
+]

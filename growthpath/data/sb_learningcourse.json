@@ -1,0 +1,750 @@
+[
+  {
+    "sb_learningcourseid": "e6a7a671-337e-56e6-b050-67cb12d4cd33",
+    "x_slug": "maya-chen--python-advanced",
+    "sb_name": "Python Advanced",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a6a1f98c-0079-5c1f-944f-870da14abb0f",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Python Advanced"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-05-20T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-06-30T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "4776d31c-b6e3-55ed-8b7f-74758e823fa6",
+    "x_slug": "maya-chen--distributed-systems-fundamentals",
+    "sb_name": "Distributed Systems Fundamentals",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Distributed Systems Fundamentals"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 40,
+    "sb_completiondate": null,
+    "sb_result": null,
+    "sb_enddate": "2027-01-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "3b9aa2c6-96dc-5f75-9491-0d30d2eb0f37",
+    "x_slug": "maya-chen--effective-communication",
+    "sb_name": "Effective Communication",
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "afec13bb-65f7-5335-9844-c41102b0169b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Effective Communication"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-02-12T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-03-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": true
+  },
+  {
+    "sb_learningcourseid": "106ce26b-bc0f-5ec7-ae78-0cfd37cbc437",
+    "x_slug": "daniel-okafor--test-automation-with-pytest",
+    "sb_name": "Test Automation with pytest",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "068a2e83-8d60-5a20-902a-252f2a473c95",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Automation with pytest"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-03-18T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-04-30T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "fac852ee-2b88-5d15-89ff-49f4f49c4ce7",
+    "x_slug": "daniel-okafor--test-design-techniques",
+    "sb_name": "Test Design Techniques",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "c3fc9b3b-13ea-579b-ac60-357d8f743690",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Design Techniques"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-07-02T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-08-15T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "57390c9c-32e7-587d-bf49-5a628f99b005",
+    "x_slug": "daniel-okafor--performance-testing-k6",
+    "sb_name": "Performance Testing with k6",
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "7824344c-be5d-546b-930c-c1f98a0eca5b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Performance Testing with k6"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-09-10T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-10-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "56be6a31-fb44-5940-ba29-9e42d5f09bee",
+    "x_slug": "sofia-novak--docker-essentials",
+    "sb_name": "Docker Essentials",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "63b39e29-784a-59bd-b592-0ff60e70f3f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Docker Essentials"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-01-22T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-03-01T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "47e59693-a8da-57be-a794-428783bf2c08",
+    "x_slug": "sofia-novak--kubernetes-administration",
+    "sb_name": "Kubernetes Administration",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "860611c8-14ea-58b4-b51d-fa534bfc20e7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Kubernetes Administration"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2024-10-01T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2024-11-30T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "1fd28c96-9443-520c-8615-8ce82894bd11",
+    "x_slug": "sofia-novak--cloud-security-basics",
+    "sb_name": "Cloud Security Basics",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Cloud Security Basics"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2024-12-10T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2025-01-15T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "f4b715cf-dcbf-587e-8061-4573e8706f9c",
+    "x_slug": "sofia-novak--observability-with-opentelemetry",
+    "sb_name": "Observability with OpenTelemetry",
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "2efd694f-4631-59f5-aa67-0b61f010ab62",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Observability with OpenTelemetry"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 60,
+    "sb_completiondate": null,
+    "sb_result": null,
+    "sb_enddate": "2027-01-15T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "eb5a8041-dcd8-55c0-be85-4e2a056ef1af",
+    "x_slug": "liam-park--mentoring-skills",
+    "sb_name": "Mentoring Skills",
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "5f8510c3-7d73-547f-8399-ed3415ca74c7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Mentoring Skills"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-04-04T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-05-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": true
+  },
+  {
+    "sb_learningcourseid": "4d8b55d0-2053-56d6-ac2e-543a9b2c4481",
+    "x_slug": "liam-park--observability-with-opentelemetry",
+    "sb_name": "Observability with OpenTelemetry",
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "2efd694f-4631-59f5-aa67-0b61f010ab62",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Observability with OpenTelemetry"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-08-21T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-09-30T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "2041b7a2-d295-5ed8-ae55-699d94397c7b",
+    "x_slug": "elena-rossi--mentoring-skills",
+    "sb_name": "Mentoring Skills",
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "5f8510c3-7d73-547f-8399-ed3415ca74c7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Mentoring Skills"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-01-30T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-03-15T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": true
+  },
+  {
+    "sb_learningcourseid": "bdeac5d7-adf4-5aa6-8f7f-35cf4abb6255",
+    "x_slug": "elena-rossi--effective-communication",
+    "sb_name": "Effective Communication",
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "afec13bb-65f7-5335-9844-c41102b0169b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Effective Communication"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2025-11-14T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2025-12-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": true
+  },
+  {
+    "sb_learningcourseid": "0ac5c0e4-fe44-5a47-9291-05d5e7c12813",
+    "x_slug": "omar-haddad--system-design-basics",
+    "sb_name": "System Design Basics",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "8c61c04d-5f43-507e-a3a5-c325324413f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "System Design Basics"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-02-27T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-03-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "9a0ab87d-ff46-50ab-b5d6-bc7ccf87425f",
+    "x_slug": "omar-haddad--code-review-practices",
+    "sb_name": "Code Review Practices",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "4fd0dd95-d966-5f05-8840-11f2d8c9122c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Code Review Practices"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-06-12T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-07-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "f7de4cef-efbe-5a83-8961-bd4e22c4edbb",
+    "x_slug": "omar-haddad--mentoring-skills",
+    "sb_name": "Mentoring Skills",
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "5f8510c3-7d73-547f-8399-ed3415ca74c7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Mentoring Skills"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 70,
+    "sb_completiondate": null,
+    "sb_result": null,
+    "sb_enddate": "2026-12-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": true
+  },
+  {
+    "sb_learningcourseid": "37a0c2c0-81d3-5abb-b120-88ce2b537f63",
+    "x_slug": "priya-nair--advanced-sql-performance",
+    "sb_name": "Advanced SQL Performance",
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a6b01618-12c9-54e7-96be-54c29f5a282c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Advanced SQL Performance"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-03-05T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-04-15T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "9194ddc9-c1c8-55bf-8f07-535c28b9e37e",
+    "x_slug": "priya-nair--data-modeling-essentials",
+    "sb_name": "Data Modeling Essentials",
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a6f06d58-cbdb-5eea-b198-5fd78629c82e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Modeling Essentials"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2025-12-18T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-01-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "760ae800-ce06-5ffe-90be-337f1e98c353",
+    "x_slug": "tomas-berg--sql-for-analytics",
+    "sb_name": "SQL for Analytics",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a8431dda-0853-514e-a727-af0fd40aac46",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "SQL for Analytics"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-06-25T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-07-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "57d6168a-afa0-51ba-9dbc-4c06391d822b",
+    "x_slug": "tomas-berg--spark-fundamentals",
+    "sb_name": "Spark Fundamentals",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "1a8ac1fc-276e-5788-9668-380b7ef74b32",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Spark Fundamentals"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 30,
+    "sb_completiondate": null,
+    "sb_result": null,
+    "sb_enddate": "2026-11-15T00:00:00Z",
+    "sb_isexpired": true,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "4e5c4fc2-649d-5178-b6bd-ea50eb675dfe",
+    "x_slug": "tomas-berg--data-quality-testing",
+    "sb_name": "Data Quality Testing",
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Quality Testing"
+    },
+    "statuscode": 108550001,
+    "sb_progresspercentage": 0,
+    "sb_completiondate": null,
+    "sb_result": null,
+    "sb_enddate": "2027-01-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "a8dca1cc-4c31-537d-bcd0-f7a84bccb865",
+    "x_slug": "ana-silva--test-automation-with-pytest",
+    "sb_name": "Test Automation with pytest",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "068a2e83-8d60-5a20-902a-252f2a473c95",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Automation with pytest"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2025-10-09T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2025-11-30T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "786113ce-3b89-5ae4-afc1-c1696fd31e53",
+    "x_slug": "ana-silva--performance-testing-k6",
+    "sb_name": "Performance Testing with k6",
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "7824344c-be5d-546b-930c-c1f98a0eca5b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Performance Testing with k6"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-04-22T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-05-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "c54da581-b9d5-510c-8c3b-ce88103e0acd",
+    "x_slug": "noah-weber--test-design-techniques",
+    "sb_name": "Test Design Techniques",
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "c3fc9b3b-13ea-579b-ac60-357d8f743690",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Design Techniques"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 50,
+    "sb_completiondate": null,
+    "sb_result": null,
+    "sb_enddate": "2026-12-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "f0ee785a-8449-5190-9391-90a153d41ba7",
+    "x_slug": "noah-weber--ci-cd-pipelines",
+    "sb_name": "CI/CD Pipelines",
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "CI/CD Pipelines"
+    },
+    "statuscode": 108550002,
+    "sb_progresspercentage": 10,
+    "sb_completiondate": null,
+    "sb_result": null,
+    "sb_enddate": "2026-09-30T00:00:00Z",
+    "sb_isexpired": true,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "0804c102-18c3-5276-84ef-a01a9cf8b023",
+    "x_slug": "kenji-sato--terraform-infrastructure-as-code",
+    "sb_name": "Terraform Infrastructure as Code",
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "69c82000-2dd7-508e-9f1b-ddc264c154d9",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Terraform Infrastructure as Code"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2025-01-10T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2025-02-28T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "4d75494b-a536-5cd2-83c8-905e3512a8da",
+    "x_slug": "kenji-sato--incident-response-playbook",
+    "sb_name": "Incident Response Playbook",
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "c571fbe4-aeb3-5926-891f-30de3d27831e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Incident Response Playbook"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-05-07T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-06-30T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "54cb5957-9425-5f7d-a740-f45a7d40d908",
+    "x_slug": "ines-costa--cloud-security-basics",
+    "sb_name": "Cloud Security Basics",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Cloud Security Basics"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2024-12-05T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2025-01-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "64fbfa32-d8be-52a6-a24d-cca98c2bfbf6",
+    "x_slug": "ines-costa--docker-essentials",
+    "sb_name": "Docker Essentials",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "63b39e29-784a-59bd-b592-0ff60e70f3f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Docker Essentials"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-03-27T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-04-30T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "a3ff946e-388f-56c0-b90d-ee52223d9f3f",
+    "x_slug": "ines-costa--kubernetes-administration",
+    "sb_name": "Kubernetes Administration",
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "860611c8-14ea-58b4-b51d-fa534bfc20e7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Kubernetes Administration"
+    },
+    "statuscode": 108550000,
+    "sb_progresspercentage": 35,
+    "sb_completiondate": null,
+    "sb_result": null,
+    "sb_enddate": "2026-11-30T00:00:00Z",
+    "sb_isexpired": true,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "d780c846-1e5a-52d7-a30f-51a44d5566d2",
+    "x_slug": "grace-adeyemi--api-design-rest",
+    "sb_name": "REST API Design",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "2b8e5d1d-d785-5825-8e7d-687de3a95df6",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "REST API Design"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-07-15T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-08-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "09d9211b-cee8-50ac-b8a8-8b54319b94fe",
+    "x_slug": "grace-adeyemi--code-review-practices",
+    "sb_name": "Code Review Practices",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "4fd0dd95-d966-5f05-8840-11f2d8c9122c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Code Review Practices"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2026-09-18T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2026-10-31T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  },
+  {
+    "sb_learningcourseid": "7307bbe5-b150-5c22-ad7d-3dd29a99a317",
+    "x_slug": "grace-adeyemi--azure-cloud-fundamentals",
+    "sb_name": "Azure Cloud Fundamentals",
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Azure Cloud Fundamentals"
+    },
+    "statuscode": 108550005,
+    "sb_progresspercentage": 100,
+    "sb_completiondate": "2025-01-20T00:00:00Z",
+    "sb_result": 92,
+    "sb_enddate": "2025-02-28T00:00:00Z",
+    "sb_isexpired": false,
+    "sb_selfassigned": false
+  }
+]

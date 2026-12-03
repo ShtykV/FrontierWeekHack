@@ -1,0 +1,344 @@
+[
+  {
+    "contactid": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+    "x_slug": "maya-chen",
+    "fullname": "Maya Chen",
+    "jobtitle": "Backend Engineer",
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_functionalmanagerid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 3,
+    "x_targetjobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "x_mentorcapacity": 0,
+    "x_timezone": "Europe/Warsaw"
+  },
+  {
+    "contactid": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+    "x_slug": "daniel-okafor",
+    "fullname": "Daniel Okafor",
+    "jobtitle": "QA Engineer",
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_functionalmanagerid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 4,
+    "x_targetjobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "x_mentorcapacity": 0,
+    "x_timezone": "Europe/London"
+  },
+  {
+    "contactid": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+    "x_slug": "sofia-novak",
+    "fullname": "Sofia Novak",
+    "jobtitle": "DevOps Engineer",
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_functionalmanagerid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 5,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 0,
+    "x_timezone": "Europe/Prague"
+  },
+  {
+    "contactid": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+    "x_slug": "liam-park",
+    "fullname": "Liam Park",
+    "jobtitle": "Principal Backend Engineer",
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_functionalmanagerid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 9,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 0,
+    "x_timezone": "America/New_York"
+  },
+  {
+    "contactid": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+    "x_slug": "elena-rossi",
+    "fullname": "Elena Rossi",
+    "jobtitle": "Engineering Manager, Backend",
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_administrativemanagerid": null,
+    "sb_functionalmanagerid": null,
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 8,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 2,
+    "x_timezone": "Europe/Rome"
+  },
+  {
+    "contactid": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+    "x_slug": "omar-haddad",
+    "fullname": "Omar Haddad",
+    "jobtitle": "Senior Backend Engineer",
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_functionalmanagerid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 7,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 1,
+    "x_timezone": "Europe/Warsaw"
+  },
+  {
+    "contactid": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+    "x_slug": "priya-nair",
+    "fullname": "Priya Nair",
+    "jobtitle": "Lead Data Engineer",
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_administrativemanagerid": null,
+    "sb_functionalmanagerid": null,
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 6,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 1,
+    "x_timezone": "Asia/Kolkata"
+  },
+  {
+    "contactid": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+    "x_slug": "tomas-berg",
+    "fullname": "Tomas Berg",
+    "jobtitle": "Data Engineer",
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_functionalmanagerid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_mentorid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_employmentdurationyears": 2,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 0,
+    "x_timezone": "Europe/Stockholm"
+  },
+  {
+    "contactid": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+    "x_slug": "ana-silva",
+    "fullname": "Ana Silva",
+    "jobtitle": "QA Engineer",
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_functionalmanagerid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 4,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 1,
+    "x_timezone": "Europe/Lisbon"
+  },
+  {
+    "contactid": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+    "x_slug": "noah-weber",
+    "fullname": "Noah Weber",
+    "jobtitle": "QA Engineer",
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_functionalmanagerid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_mentorid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_employmentdurationyears": 1,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 0,
+    "x_timezone": "Europe/Berlin"
+  },
+  {
+    "contactid": "aa419f53-5183-503e-9314-f107f4921896",
+    "x_slug": "kenji-sato",
+    "fullname": "Kenji Sato",
+    "jobtitle": "DevOps Team Lead",
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_administrativemanagerid": null,
+    "sb_functionalmanagerid": null,
+    "sb_mentorid": null,
+    "sb_employmentdurationyears": 7,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 1,
+    "x_timezone": "Asia/Tokyo"
+  },
+  {
+    "contactid": "664fd23f-c249-5f8d-954b-bfc48b242365",
+    "x_slug": "ines-costa",
+    "fullname": "Ines Costa",
+    "jobtitle": "DevOps Engineer",
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_functionalmanagerid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_mentorid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_employmentdurationyears": 2,
+    "x_targetjobprofileid": null,
+    "x_mentorcapacity": 0,
+    "x_timezone": "Europe/Lisbon"
+  },
+  {
+    "contactid": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+    "x_slug": "grace-adeyemi",
+    "fullname": "Grace Adeyemi",
+    "jobtitle": "Backend Engineer",
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_administrativemanagerid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_functionalmanagerid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_mentorid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_employmentdurationyears": 3,
+    "x_targetjobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "x_mentorcapacity": 0,
+    "x_timezone": "Africa/Lagos"
+  }
+]

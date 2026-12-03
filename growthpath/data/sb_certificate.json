@@ -1,0 +1,277 @@
+[
+  {
+    "sb_certificateid": "afc59283-c447-5ca9-b53f-672e17ee1bb3",
+    "x_slug": "sofia-novak--cloud-security-associate",
+    "sb_name": "Cloud Security Associate",
+    "sb_contactid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_certificatetemplateid": {
+      "id": "a7f81f72-c4af-5097-bd92-9bede5fdef9e",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Cloud Security Associate"
+    },
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_dateofissue": "2024-12-28T00:00:00Z",
+    "sb_expirationdate": "2026-12-28T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "418240ce-b32c-5216-995a-0ef017508fc3",
+    "x_slug": "sofia-novak--kubernetes-operator",
+    "sb_name": "Kubernetes Operator",
+    "sb_contactid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_certificatetemplateid": {
+      "id": "17a74fdc-437c-533a-bad0-12e9f807df14",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Kubernetes Operator"
+    },
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_dateofissue": "2024-10-15T00:00:00Z",
+    "sb_expirationdate": "2026-10-15T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "0fd347a8-4cf3-5b36-8b95-6bf8ae1bdf68",
+    "x_slug": "sofia-novak--contoso-cloud-practitioner",
+    "sb_name": "Contoso Cloud Practitioner",
+    "sb_contactid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_certificatetemplateid": {
+      "id": "661b2dc8-2f44-5060-841c-71ecfc88f7d5",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Contoso Cloud Practitioner"
+    },
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_dateofissue": "2025-03-01T00:00:00Z",
+    "sb_expirationdate": "2027-03-01T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "dfaf6a45-f265-515b-8ae8-94da9001bef3",
+    "x_slug": "ines-costa--cloud-security-associate",
+    "sb_name": "Cloud Security Associate",
+    "sb_contactid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_certificatetemplateid": {
+      "id": "a7f81f72-c4af-5097-bd92-9bede5fdef9e",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Cloud Security Associate"
+    },
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_dateofissue": "2024-12-15T00:00:00Z",
+    "sb_expirationdate": "2026-12-15T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "d93d20df-7d65-5155-9d4e-4b34ed4ed86d",
+    "x_slug": "kenji-sato--terraform-associate",
+    "sb_name": "Terraform Associate",
+    "sb_contactid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_certificatetemplateid": {
+      "id": "16aba22c-3575-5faa-a82a-b1515956a7b4",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Terraform Associate"
+    },
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_dateofissue": "2025-01-20T00:00:00Z",
+    "sb_expirationdate": "2027-01-20T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "17fb0a19-fd54-52aa-98c0-a9071f0bd2cb",
+    "x_slug": "kenji-sato--kubernetes-operator",
+    "sb_name": "Kubernetes Operator",
+    "sb_contactid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_certificatetemplateid": {
+      "id": "17a74fdc-437c-533a-bad0-12e9f807df14",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Kubernetes Operator"
+    },
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_dateofissue": "2025-09-10T00:00:00Z",
+    "sb_expirationdate": "2027-09-10T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "756300e7-771b-544b-809e-99218cce6093",
+    "x_slug": "grace-adeyemi--contoso-cloud-practitioner",
+    "sb_name": "Contoso Cloud Practitioner",
+    "sb_contactid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_certificatetemplateid": {
+      "id": "661b2dc8-2f44-5060-841c-71ecfc88f7d5",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Contoso Cloud Practitioner"
+    },
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_dateofissue": "2025-01-31T00:00:00Z",
+    "sb_expirationdate": "2027-01-31T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "bbe3ef42-7c05-5809-832b-77d1d0f7f7ec",
+    "x_slug": "priya-nair--data-engineering-professional",
+    "sb_name": "Data Engineering Professional",
+    "sb_contactid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_certificatetemplateid": {
+      "id": "b0c5273e-35e6-51ec-b55f-329c4f53f912",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Data Engineering Professional"
+    },
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_dateofissue": "2025-06-01T00:00:00Z",
+    "sb_expirationdate": "2028-06-01T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "dc5d16d3-5718-5f7c-8fa4-616a48fb28f5",
+    "x_slug": "omar-haddad--system-design-professional",
+    "sb_name": "System Design Professional",
+    "sb_contactid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_certificatetemplateid": {
+      "id": "de8f4bea-c63e-54c7-9d7c-6a0fe314a87b",
+      "logicalname": "sb_certificatetemplate",
+      "name": "System Design Professional"
+    },
+    "sb_issuedbyid": {
+      "id": "99af26bc-f1b0-5a4f-b4a6-027a242e4888",
+      "logicalname": "sb_issuingorganization",
+      "name": "Contoso Cloud Institute"
+    },
+    "sb_dateofissue": "2025-05-12T00:00:00Z",
+    "sb_expirationdate": "2028-05-12T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "9f08304a-4939-5f22-adc6-21ba342a785a",
+    "x_slug": "ana-silva--test-automation-professional",
+    "sb_name": "Test Automation Professional",
+    "sb_contactid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_certificatetemplateid": {
+      "id": "1a7e1c8d-26b5-5b90-9551-633d884d595a",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Test Automation Professional"
+    },
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_dateofissue": "2025-02-14T00:00:00Z",
+    "sb_expirationdate": "2027-02-14T00:00:00Z",
+    "sb_perpetual": false,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  },
+  {
+    "sb_certificateid": "6e3600de-e2b6-5365-bb30-df034bcf468e",
+    "x_slug": "maya-chen--secure-coding-practitioner",
+    "sb_name": "Secure Coding Practitioner",
+    "sb_contactid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_certificatetemplateid": {
+      "id": "27a2e099-b0e9-5ac3-bb15-e358af05491e",
+      "logicalname": "sb_certificatetemplate",
+      "name": "Secure Coding Practitioner"
+    },
+    "sb_issuedbyid": {
+      "id": "f2ee6d2a-984e-5b74-b59d-982e52234149",
+      "logicalname": "sb_issuingorganization",
+      "name": "Woodgrove Certification Board"
+    },
+    "sb_dateofissue": "2025-08-20T00:00:00Z",
+    "sb_expirationdate": null,
+    "sb_perpetual": true,
+    "sb_learningcourseid": null,
+    "statuscode": 1
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "sb_idpobjectiveid": "2c46086a-5b5e-5830-8824-5701e7073294",
+    "x_slug": "promotion",
+    "sb_name": "Promotion"
+  },
+  {
+    "sb_idpobjectiveid": "b70b5447-3730-5e83-9699-5f61c4cd6f36",
+    "x_slug": "role-change",
+    "sb_name": "Role change"
+  },
+  {
+    "sb_idpobjectiveid": "9934857b-69ed-5c4b-85ec-d1411d7478b2",
+    "x_slug": "onboarding",
+    "sb_name": "Onboarding"
+  },
+  {
+    "sb_idpobjectiveid": "928544ad-720a-54a8-99c5-f8b25acefcea",
+    "x_slug": "certification-renewal",
+    "sb_name": "Certification renewal"
+  }
+]

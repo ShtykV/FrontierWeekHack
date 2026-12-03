@@ -1,0 +1,81 @@
+[
+  {
+    "x_certification_requirementsid": "3e382bf0-7203-5b94-99a5-d3ec45fecd8a",
+    "x_slug": "middle-backend-engineer-certs",
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "certificate_templates": []
+  },
+  {
+    "x_certification_requirementsid": "d8d70560-da9f-547f-b47d-941e9ada22bf",
+    "x_slug": "senior-backend-engineer-certs",
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "certificate_templates": [
+      {
+        "id": "de8f4bea-c63e-54c7-9d7c-6a0fe314a87b",
+        "logicalname": "sb_certificatetemplate",
+        "name": "System Design Professional"
+      }
+    ]
+  },
+  {
+    "x_certification_requirementsid": "62699c9e-4964-54f2-a211-3a63ea46982b",
+    "x_slug": "qa-engineer-certs",
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "certificate_templates": [
+      {
+        "id": "1a7e1c8d-26b5-5b90-9551-633d884d595a",
+        "logicalname": "sb_certificatetemplate",
+        "name": "Test Automation Professional"
+      }
+    ]
+  },
+  {
+    "x_certification_requirementsid": "ef6b937b-1a85-519c-a206-2c1ebc7bcad9",
+    "x_slug": "data-engineer-certs",
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "certificate_templates": [
+      {
+        "id": "b0c5273e-35e6-51ec-b55f-329c4f53f912",
+        "logicalname": "sb_certificatetemplate",
+        "name": "Data Engineering Professional"
+      }
+    ]
+  },
+  {
+    "x_certification_requirementsid": "e9e1b753-1f86-5f9f-a8af-bb006e190ef2",
+    "x_slug": "devops-engineer-certs",
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "certificate_templates": [
+      {
+        "id": "a7f81f72-c4af-5097-bd92-9bede5fdef9e",
+        "logicalname": "sb_certificatetemplate",
+        "name": "Cloud Security Associate"
+      },
+      {
+        "id": "17a74fdc-437c-533a-bad0-12e9f807df14",
+        "logicalname": "sb_certificatetemplate",
+        "name": "Kubernetes Operator"
+      }
+    ]
+  }
+]

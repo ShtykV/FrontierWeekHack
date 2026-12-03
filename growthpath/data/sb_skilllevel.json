@@ -1,0 +1,3726 @@
+[
+  {
+    "sb_skilllevelid": "0b309654-1f60-546e-8c61-be539769ea1f",
+    "x_slug": "req--middle-backend-engineer--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "6e240fa5-9d8b-5844-8963-b8d85682b5d2",
+    "x_slug": "req--middle-backend-engineer--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "166b7b6b-fde7-5bc6-8087-27b00d53ca19",
+    "x_slug": "req--middle-backend-engineer--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "ea9b5d18-2943-56ff-b152-69565fb34389",
+    "x_slug": "req--middle-backend-engineer--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "df7e16da-698a-5927-98ab-fa9a21f49f07",
+    "x_slug": "req--middle-backend-engineer--code-review",
+    "sb_skillid": {
+      "id": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+      "logicalname": "sb_skill",
+      "name": "Code Review"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "90eba5ae-9065-5b71-b9b5-cd93886877e5",
+    "x_slug": "req--middle-backend-engineer--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "b8cc6fcf-4a75-5e9d-bd24-f565fb6dc9e9",
+    "x_slug": "req--middle-backend-engineer--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "6962b887-243a-5fcf-8a9d-d167d6238468",
+    "x_slug": "req--middle-backend-engineer--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "e24bab3c-7d57-5b31-9a6f-7bca02977f2b",
+    "x_slug": "req--middle-backend-engineer--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "fa3eedca-f4c8-5586-853c-bfbcc5e773f5",
+    "x_slug": "req--middle-backend-engineer--mentoring",
+    "sb_skillid": {
+      "id": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+      "logicalname": "sb_skill",
+      "name": "Mentoring"
+    },
+    "sb_jobprofileid": {
+      "id": "a1bc31f3-6f0a-5d9f-a3c1-7d62c9aef6aa",
+      "logicalname": "sb_jobprofile",
+      "name": "Middle Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "d078842d-c257-542d-bee3-991848c8529d",
+      "logicalname": "sb_grade",
+      "name": "1 - Novice"
+    }
+  },
+  {
+    "sb_skilllevelid": "46b258db-7e78-5aa2-a8d5-8528be4094af",
+    "x_slug": "req--senior-backend-engineer--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "26cd5430-444d-5315-80d6-daf25ce3cc42",
+    "x_slug": "req--senior-backend-engineer--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "1600469c-bb6d-59f5-af16-9826e037bdb8",
+    "x_slug": "req--senior-backend-engineer--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "c83a62bb-cd50-57e2-8f67-9ce41697f368",
+    "x_slug": "req--senior-backend-engineer--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "e5bdfe03-05e0-5f5e-b4cd-368a1547eab8",
+    "x_slug": "req--senior-backend-engineer--code-review",
+    "sb_skillid": {
+      "id": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+      "logicalname": "sb_skill",
+      "name": "Code Review"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "d3efde03-ff04-58bb-bbd8-f4cf7b57eb85",
+    "x_slug": "req--senior-backend-engineer--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "2501564f-cdee-5130-9d07-3eb6cf676eff",
+    "x_slug": "req--senior-backend-engineer--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "158f0dcd-97bf-53e2-8d98-9b966d7eab84",
+    "x_slug": "req--senior-backend-engineer--mentoring",
+    "sb_skillid": {
+      "id": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+      "logicalname": "sb_skill",
+      "name": "Mentoring"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "02d63006-b183-57ef-a246-5033939c95d5",
+    "x_slug": "req--senior-backend-engineer--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_jobprofileid": {
+      "id": "1b095a24-27e7-54c8-95e5-6be36b7611b7",
+      "logicalname": "sb_jobprofile",
+      "name": "Senior Backend Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "c9f1f740-16cd-5e0c-9068-f64a11d46f7a",
+    "x_slug": "req--qa-engineer--test-design",
+    "sb_skillid": {
+      "id": "63e0ac0b-a04b-56ad-aaff-25d6eb191f3f",
+      "logicalname": "sb_skill",
+      "name": "Test Design"
+    },
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "e2da91c2-d7c0-5b12-85b7-408a47af6af7",
+    "x_slug": "req--qa-engineer--test-automation",
+    "sb_skillid": {
+      "id": "e2dc560c-2e58-5f16-9504-df60162abdc0",
+      "logicalname": "sb_skill",
+      "name": "Test Automation"
+    },
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "65c342ed-a06a-5f32-9be9-15334462c7fc",
+    "x_slug": "req--qa-engineer--performance-testing",
+    "sb_skillid": {
+      "id": "c9a48074-33a6-5713-a91f-14148105c289",
+      "logicalname": "sb_skill",
+      "name": "Performance Testing"
+    },
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "48c5d456-54b1-52f0-b4ae-73d8205fcff2",
+    "x_slug": "req--qa-engineer--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "000c8b99-2517-517d-898b-a9e5be6cf4d6",
+    "x_slug": "req--qa-engineer--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "3079f601-7ebd-5920-adc5-901fe1998c43",
+    "x_slug": "req--qa-engineer--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "60dda506-5f36-551e-abdb-321f7562f0d6",
+    "x_slug": "req--qa-engineer--data-quality",
+    "sb_skillid": {
+      "id": "62a62021-2047-5d8c-871e-52cb76e947c2",
+      "logicalname": "sb_skill",
+      "name": "Data Quality"
+    },
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "dec2f315-b67d-5e9f-b3df-966d75b7a80e",
+    "x_slug": "req--qa-engineer--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_jobprofileid": {
+      "id": "9ae1fc8e-175a-5b2c-af2d-b0dfca5a1615",
+      "logicalname": "sb_jobprofile",
+      "name": "QA Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "fe1f56bc-51fa-5b1a-8348-4b098006e624",
+    "x_slug": "req--data-engineer--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "4b63e5f3-0300-5218-9748-a7aa979519bf",
+    "x_slug": "req--data-engineer--data-modeling",
+    "sb_skillid": {
+      "id": "991d45ea-d86d-5d49-9854-6a101ac6c948",
+      "logicalname": "sb_skill",
+      "name": "Data Modeling"
+    },
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "5f107bf0-9a88-5ab1-8ccf-231f0b09e55f",
+    "x_slug": "req--data-engineer--etl-pipelines",
+    "sb_skillid": {
+      "id": "ed388571-c801-54fe-9d90-476f6d73f697",
+      "logicalname": "sb_skill",
+      "name": "ETL Pipelines"
+    },
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "10733c25-cd34-5a2f-b2b8-5c76c074b218",
+    "x_slug": "req--data-engineer--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "fecd865b-55b1-586e-b8c4-52536b03f2fd",
+    "x_slug": "req--data-engineer--spark",
+    "sb_skillid": {
+      "id": "64051d3f-7f66-5ea7-be92-0f135a5f7728",
+      "logicalname": "sb_skill",
+      "name": "Apache Spark"
+    },
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "a4a8e503-c794-5cbe-9bc9-a65103aeace4",
+    "x_slug": "req--data-engineer--data-quality",
+    "sb_skillid": {
+      "id": "62a62021-2047-5d8c-871e-52cb76e947c2",
+      "logicalname": "sb_skill",
+      "name": "Data Quality"
+    },
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "b330b410-9df1-541b-b34c-c7e6ced1ce70",
+    "x_slug": "req--data-engineer--cloud-azure",
+    "sb_skillid": {
+      "id": "1d3c2bd7-3052-59e3-89f4-73bae43f6938",
+      "logicalname": "sb_skill",
+      "name": "Azure Cloud"
+    },
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "c5d2a206-f3d1-5f56-8027-55ea9e7e8f77",
+    "x_slug": "req--data-engineer--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_jobprofileid": {
+      "id": "eff0003a-978f-5816-950a-0588cbaf029c",
+      "logicalname": "sb_jobprofile",
+      "name": "Data Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "df243f89-efff-58a5-a06a-aeae40e63201",
+    "x_slug": "req--devops-engineer--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "b7eb1453-9830-5af1-bb56-cf7a489cbfb3",
+    "x_slug": "req--devops-engineer--kubernetes",
+    "sb_skillid": {
+      "id": "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
+      "logicalname": "sb_skill",
+      "name": "Kubernetes"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "047e1531-8b8c-5f1f-b8fc-3c1321833eab",
+    "x_slug": "req--devops-engineer--terraform",
+    "sb_skillid": {
+      "id": "ce8d3f8c-4ac2-5b59-9033-f85b37eb338c",
+      "logicalname": "sb_skill",
+      "name": "Terraform"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "a850d492-d375-5aa8-a0d2-b716c040b096",
+    "x_slug": "req--devops-engineer--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "75eab02b-a3fa-5430-ae95-88ffa2f2d92a",
+    "x_slug": "req--devops-engineer--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "23da4430-43c7-5a80-9e3a-b91716a5afbc",
+    "x_slug": "req--devops-engineer--cloud-azure",
+    "sb_skillid": {
+      "id": "1d3c2bd7-3052-59e3-89f4-73bae43f6938",
+      "logicalname": "sb_skill",
+      "name": "Azure Cloud"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "298794b0-d930-5ddb-9212-cf00da7758e6",
+    "x_slug": "req--devops-engineer--cloud-security",
+    "sb_skillid": {
+      "id": "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
+      "logicalname": "sb_skill",
+      "name": "Cloud Security"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "8e6e183b-84d7-56d4-af9a-b5ebdf5601be",
+    "x_slug": "req--devops-engineer--incident-response",
+    "sb_skillid": {
+      "id": "8506b1f5-1adc-57a0-86ad-8547a5829909",
+      "logicalname": "sb_skill",
+      "name": "Incident Response"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "445b483a-301e-5fdc-90e2-b5fa3460a5bc",
+    "x_slug": "req--devops-engineer--secrets-management",
+    "sb_skillid": {
+      "id": "f5bf59c6-10bd-566e-a722-b1085b5133fd",
+      "logicalname": "sb_skill",
+      "name": "Secrets Management"
+    },
+    "sb_jobprofileid": {
+      "id": "b5dc9bbd-83b0-59ab-89a6-578776680f65",
+      "logicalname": "sb_jobprofile",
+      "name": "DevOps Engineer"
+    },
+    "sb_requiredgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "f3cfc315-dad1-50fa-8f95-50eccef02bde",
+    "x_slug": "act--maya-chen--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "a3729343-51b1-5172-a2f5-6133881c5249",
+    "x_slug": "act--maya-chen--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "02fb7ca4-8c8e-5956-84fc-019c750a1cea",
+    "x_slug": "act--maya-chen--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "9bc0b239-bd01-5e5d-8085-6a8a54322780",
+    "x_slug": "act--maya-chen--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "d79fabfc-64a9-5481-86de-1342eecfe140",
+    "x_slug": "act--maya-chen--code-review",
+    "sb_skillid": {
+      "id": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+      "logicalname": "sb_skill",
+      "name": "Code Review"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "dfc0908e-08c4-5e6f-a3f2-417a534ead5e",
+    "x_slug": "act--maya-chen--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "29dabf34-0c3f-5afc-b18c-13cfb2bc5d4e",
+    "x_slug": "act--maya-chen--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "5f0f315a-2b66-533a-b623-09ff36eb821a",
+    "x_slug": "act--maya-chen--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "57e61053-0d6a-5820-934b-3643298e96fc",
+    "x_slug": "act--maya-chen--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "7e8a477f-ca7d-52cf-a606-49dc03f77f98",
+    "x_slug": "act--maya-chen--mentoring",
+    "sb_skillid": {
+      "id": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+      "logicalname": "sb_skill",
+      "name": "Mentoring"
+    },
+    "sb_employeeid": {
+      "id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
+      "logicalname": "contact",
+      "name": "Maya Chen"
+    },
+    "sb_actualgradeid": {
+      "id": "d078842d-c257-542d-bee3-991848c8529d",
+      "logicalname": "sb_grade",
+      "name": "1 - Novice"
+    }
+  },
+  {
+    "sb_skilllevelid": "e51551e4-aa46-5d6c-b6ee-f60da3a230dd",
+    "x_slug": "act--daniel-okafor--test-design",
+    "sb_skillid": {
+      "id": "63e0ac0b-a04b-56ad-aaff-25d6eb191f3f",
+      "logicalname": "sb_skill",
+      "name": "Test Design"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "8f5657fb-56a8-577a-be9d-54e751ab1cb8",
+    "x_slug": "act--daniel-okafor--test-automation",
+    "sb_skillid": {
+      "id": "e2dc560c-2e58-5f16-9504-df60162abdc0",
+      "logicalname": "sb_skill",
+      "name": "Test Automation"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "afe0a71e-6b8d-50fb-880d-fabd2d788d08",
+    "x_slug": "act--daniel-okafor--performance-testing",
+    "sb_skillid": {
+      "id": "c9a48074-33a6-5713-a91f-14148105c289",
+      "logicalname": "sb_skill",
+      "name": "Performance Testing"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "65f456c4-9525-5a8b-8836-28ce564f2c21",
+    "x_slug": "act--daniel-okafor--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "1bde14f1-1d7b-5130-bb86-093067b7faf0",
+    "x_slug": "act--daniel-okafor--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "a08ef019-3a96-5e4d-9373-0aad264914da",
+    "x_slug": "act--daniel-okafor--data-modeling",
+    "sb_skillid": {
+      "id": "991d45ea-d86d-5d49-9854-6a101ac6c948",
+      "logicalname": "sb_skill",
+      "name": "Data Modeling"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "d078842d-c257-542d-bee3-991848c8529d",
+      "logicalname": "sb_grade",
+      "name": "1 - Novice"
+    }
+  },
+  {
+    "sb_skilllevelid": "ec916c45-8029-51db-b1a2-b016d2025821",
+    "x_slug": "act--daniel-okafor--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "c61e6544-ed13-5489-8a30-1e532fa39aef",
+    "x_slug": "act--daniel-okafor--data-quality",
+    "sb_skillid": {
+      "id": "62a62021-2047-5d8c-871e-52cb76e947c2",
+      "logicalname": "sb_skill",
+      "name": "Data Quality"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "beb0f78a-92d7-5b67-b3e8-b07a61f14d38",
+    "x_slug": "act--daniel-okafor--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_employeeid": {
+      "id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
+      "logicalname": "contact",
+      "name": "Daniel Okafor"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "42dd3d1d-cb56-5a5e-a14c-4045286a637b",
+    "x_slug": "act--sofia-novak--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "645231f2-6e6e-5426-bf89-4f4eeb994da6",
+    "x_slug": "act--sofia-novak--kubernetes",
+    "sb_skillid": {
+      "id": "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
+      "logicalname": "sb_skill",
+      "name": "Kubernetes"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "76f34e8d-69f1-51bf-a970-ae2fd64e0ce4",
+    "x_slug": "act--sofia-novak--terraform",
+    "sb_skillid": {
+      "id": "ce8d3f8c-4ac2-5b59-9033-f85b37eb338c",
+      "logicalname": "sb_skill",
+      "name": "Terraform"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "384a96e4-1b0e-5e90-85c1-8547db61ed1b",
+    "x_slug": "act--sofia-novak--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "791867d2-88bc-5224-a77c-eb2ec63cf705",
+    "x_slug": "act--sofia-novak--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "deb1c8ef-df53-50e7-afb1-fab27b60f2c2",
+    "x_slug": "act--sofia-novak--cloud-azure",
+    "sb_skillid": {
+      "id": "1d3c2bd7-3052-59e3-89f4-73bae43f6938",
+      "logicalname": "sb_skill",
+      "name": "Azure Cloud"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "9d32f928-2269-57c9-a020-c3a8ec8cd2ab",
+    "x_slug": "act--sofia-novak--cloud-security",
+    "sb_skillid": {
+      "id": "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
+      "logicalname": "sb_skill",
+      "name": "Cloud Security"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "7ac2cc65-38bd-5a9a-80cb-9b77f09e2322",
+    "x_slug": "act--sofia-novak--incident-response",
+    "sb_skillid": {
+      "id": "8506b1f5-1adc-57a0-86ad-8547a5829909",
+      "logicalname": "sb_skill",
+      "name": "Incident Response"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "276e5efd-5bb2-5d2a-a54d-9a595fdf4911",
+    "x_slug": "act--sofia-novak--secrets-management",
+    "sb_skillid": {
+      "id": "f5bf59c6-10bd-566e-a722-b1085b5133fd",
+      "logicalname": "sb_skill",
+      "name": "Secrets Management"
+    },
+    "sb_employeeid": {
+      "id": "25d5da69-9ba8-50db-b1ef-98eb5acd819a",
+      "logicalname": "contact",
+      "name": "Sofia Novak"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "d1a057e2-2ac2-50aa-9f36-9c022ce171d6",
+    "x_slug": "act--liam-park--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "059eaa91-331d-5b04-8e7f-cf4b68b715bb",
+    "x_slug": "act--liam-park--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "a82aa016-93e2-57f3-8fef-dd6ed8f0d269",
+    "x_slug": "act--liam-park--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "8f32cca4-284a-5e67-8f5b-ae6be331b5e9",
+      "logicalname": "sb_grade",
+      "name": "5 - Expert"
+    }
+  },
+  {
+    "sb_skilllevelid": "fd5123d0-8ffa-523a-9ec3-19bfdbc3ecf8",
+    "x_slug": "act--liam-park--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "8f32cca4-284a-5e67-8f5b-ae6be331b5e9",
+      "logicalname": "sb_grade",
+      "name": "5 - Expert"
+    }
+  },
+  {
+    "sb_skilllevelid": "9e873a33-13ab-5f0e-bfcf-70197e4e28b3",
+    "x_slug": "act--liam-park--code-review",
+    "sb_skillid": {
+      "id": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+      "logicalname": "sb_skill",
+      "name": "Code Review"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "4b39591e-bb6c-5a5c-bc37-311010c5cee6",
+    "x_slug": "act--liam-park--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "c18d108b-b168-5fa9-aeea-f9e3e5261892",
+    "x_slug": "act--liam-park--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "f415a3c1-64f4-514c-83a0-5337e336ebd9",
+    "x_slug": "act--liam-park--mentoring",
+    "sb_skillid": {
+      "id": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+      "logicalname": "sb_skill",
+      "name": "Mentoring"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "eae9f0d1-6e2b-5781-bee4-650dfb4b0d79",
+    "x_slug": "act--liam-park--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_employeeid": {
+      "id": "db3d4592-269e-5b31-8bf4-26a256b6e122",
+      "logicalname": "contact",
+      "name": "Liam Park"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "c782636c-beff-5590-b802-c82f1b6d1094",
+    "x_slug": "act--elena-rossi--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "80203971-a6c8-561a-bd12-76a106c12307",
+    "x_slug": "act--elena-rossi--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "b3a8b7f5-8c01-5b89-8dcb-683afa860fc1",
+    "x_slug": "act--elena-rossi--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "dcc2427b-371c-5b63-9341-54b7cf14dc96",
+    "x_slug": "act--elena-rossi--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "b2e5094e-3206-54e1-8b1d-9a7831a5780b",
+    "x_slug": "act--elena-rossi--code-review",
+    "sb_skillid": {
+      "id": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+      "logicalname": "sb_skill",
+      "name": "Code Review"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "57bf4678-945a-56fb-89a4-9da64e8d95cd",
+    "x_slug": "act--elena-rossi--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "700c0137-ea17-5489-87dc-fbce3120ed77",
+    "x_slug": "act--elena-rossi--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "f77d847a-3e93-5a98-b498-667725357ca5",
+    "x_slug": "act--elena-rossi--mentoring",
+    "sb_skillid": {
+      "id": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+      "logicalname": "sb_skill",
+      "name": "Mentoring"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "4e5bb929-1fbe-5df5-8143-8c4dd8fc50e0",
+    "x_slug": "act--elena-rossi--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_employeeid": {
+      "id": "d6e1400e-ccf7-5766-b5c1-06be5872ec18",
+      "logicalname": "contact",
+      "name": "Elena Rossi"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "9b4745be-b235-5068-9e62-2d6280afbc25",
+    "x_slug": "act--omar-haddad--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "144740c4-3f8f-5a71-892a-b6d0810e3095",
+    "x_slug": "act--omar-haddad--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "997de939-82dd-5b59-bccb-0afb43a59ce2",
+    "x_slug": "act--omar-haddad--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "8d510d60-0d11-5a8e-b44d-9d78aa4df743",
+    "x_slug": "act--omar-haddad--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "7b41d6fd-2060-527d-9733-72b8db040502",
+    "x_slug": "act--omar-haddad--code-review",
+    "sb_skillid": {
+      "id": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+      "logicalname": "sb_skill",
+      "name": "Code Review"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "1adde5d8-fc88-54b2-9de3-f2f4eb2885ff",
+    "x_slug": "act--omar-haddad--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "90d91070-0956-520e-ba10-c9f7e0f41682",
+    "x_slug": "act--omar-haddad--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "9c4f2e76-cef3-5a3a-96ce-b6c28094e141",
+    "x_slug": "act--omar-haddad--mentoring",
+    "sb_skillid": {
+      "id": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+      "logicalname": "sb_skill",
+      "name": "Mentoring"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "f667dbbd-0d94-5366-b230-15869ddcf0b2",
+    "x_slug": "act--omar-haddad--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_employeeid": {
+      "id": "ae56907e-7c2a-55d3-ab8d-e463179043bd",
+      "logicalname": "contact",
+      "name": "Omar Haddad"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "88f8218e-e3ac-5961-aa9f-01a8e56ba089",
+    "x_slug": "act--priya-nair--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_actualgradeid": {
+      "id": "8f32cca4-284a-5e67-8f5b-ae6be331b5e9",
+      "logicalname": "sb_grade",
+      "name": "5 - Expert"
+    }
+  },
+  {
+    "sb_skilllevelid": "11910db4-0d9a-5b9f-af3f-46e37e5c05c0",
+    "x_slug": "act--priya-nair--data-modeling",
+    "sb_skillid": {
+      "id": "991d45ea-d86d-5d49-9854-6a101ac6c948",
+      "logicalname": "sb_skill",
+      "name": "Data Modeling"
+    },
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "b732646e-19f4-52ff-8dc1-32b584045237",
+    "x_slug": "act--priya-nair--etl-pipelines",
+    "sb_skillid": {
+      "id": "ed388571-c801-54fe-9d90-476f6d73f697",
+      "logicalname": "sb_skill",
+      "name": "ETL Pipelines"
+    },
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "d32b2e26-64c0-5c3c-bcd3-e3292cdfcb0c",
+    "x_slug": "act--priya-nair--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "8f37a7b0-a9a1-5fa0-802c-157b71882fe0",
+    "x_slug": "act--priya-nair--spark",
+    "sb_skillid": {
+      "id": "64051d3f-7f66-5ea7-be92-0f135a5f7728",
+      "logicalname": "sb_skill",
+      "name": "Apache Spark"
+    },
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "929b9caf-771f-556e-adce-f0e6c51170d6",
+    "x_slug": "act--priya-nair--data-quality",
+    "sb_skillid": {
+      "id": "62a62021-2047-5d8c-871e-52cb76e947c2",
+      "logicalname": "sb_skill",
+      "name": "Data Quality"
+    },
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "8b03e3d8-c31c-583d-afd8-a4d54fb7118a",
+    "x_slug": "act--priya-nair--cloud-azure",
+    "sb_skillid": {
+      "id": "1d3c2bd7-3052-59e3-89f4-73bae43f6938",
+      "logicalname": "sb_skill",
+      "name": "Azure Cloud"
+    },
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "b2716753-9797-5eb8-b6d1-6b383aeecce4",
+    "x_slug": "act--priya-nair--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "e71886cc-5280-5613-8ddb-d0d02481d28f",
+      "logicalname": "contact",
+      "name": "Priya Nair"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "795c7314-0b78-56f6-acb7-c4a9900bdcf7",
+    "x_slug": "act--tomas-berg--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "fae2550e-7968-5116-8eb6-d9ce764b5895",
+    "x_slug": "act--tomas-berg--data-modeling",
+    "sb_skillid": {
+      "id": "991d45ea-d86d-5d49-9854-6a101ac6c948",
+      "logicalname": "sb_skill",
+      "name": "Data Modeling"
+    },
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "f409417c-66d8-51fa-b9d0-5097209631f1",
+    "x_slug": "act--tomas-berg--etl-pipelines",
+    "sb_skillid": {
+      "id": "ed388571-c801-54fe-9d90-476f6d73f697",
+      "logicalname": "sb_skill",
+      "name": "ETL Pipelines"
+    },
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "f5b309b3-d1b3-5172-90fb-dd4c0a8982d0",
+    "x_slug": "act--tomas-berg--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "2e0d7731-df33-581f-8943-65d8f27e6b77",
+    "x_slug": "act--tomas-berg--spark",
+    "sb_skillid": {
+      "id": "64051d3f-7f66-5ea7-be92-0f135a5f7728",
+      "logicalname": "sb_skill",
+      "name": "Apache Spark"
+    },
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "de48555e-6111-59a6-bd40-3487b37e44f1",
+    "x_slug": "act--tomas-berg--data-quality",
+    "sb_skillid": {
+      "id": "62a62021-2047-5d8c-871e-52cb76e947c2",
+      "logicalname": "sb_skill",
+      "name": "Data Quality"
+    },
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "fdb74e81-d563-5592-8a75-cb2fdeeede8b",
+    "x_slug": "act--tomas-berg--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "ddaff952-7af5-547b-8c2d-13d038b43a3f",
+      "logicalname": "contact",
+      "name": "Tomas Berg"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "1edb1247-b887-5b6e-8c64-58b8d9046f95",
+    "x_slug": "act--ana-silva--test-design",
+    "sb_skillid": {
+      "id": "63e0ac0b-a04b-56ad-aaff-25d6eb191f3f",
+      "logicalname": "sb_skill",
+      "name": "Test Design"
+    },
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "9cc1465c-3bd3-592b-add9-3fafb4e9dc38",
+    "x_slug": "act--ana-silva--test-automation",
+    "sb_skillid": {
+      "id": "e2dc560c-2e58-5f16-9504-df60162abdc0",
+      "logicalname": "sb_skill",
+      "name": "Test Automation"
+    },
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "01feedbd-0db8-5cc0-886f-31cc56fb81f9",
+    "x_slug": "act--ana-silva--performance-testing",
+    "sb_skillid": {
+      "id": "c9a48074-33a6-5713-a91f-14148105c289",
+      "logicalname": "sb_skill",
+      "name": "Performance Testing"
+    },
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "b36c6f17-071a-5dad-9ac2-73678eb30ced",
+    "x_slug": "act--ana-silva--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "e4ee5e01-0ea2-553a-9e8e-a6ad88007f3c",
+    "x_slug": "act--ana-silva--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "c8df2efa-e823-56f1-a9ea-fb93023db0af",
+    "x_slug": "act--ana-silva--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "e38ba148-36a2-5190-850f-29014a4d6fc6",
+    "x_slug": "act--ana-silva--data-quality",
+    "sb_skillid": {
+      "id": "62a62021-2047-5d8c-871e-52cb76e947c2",
+      "logicalname": "sb_skill",
+      "name": "Data Quality"
+    },
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "6a6bf174-d841-5424-ae6e-210086734625",
+    "x_slug": "act--ana-silva--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_employeeid": {
+      "id": "00c171e4-3873-56d8-83aa-164ebc49d1b7",
+      "logicalname": "contact",
+      "name": "Ana Silva"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "550362e6-8f6e-5083-88a9-caaadca867ce",
+    "x_slug": "act--noah-weber--test-design",
+    "sb_skillid": {
+      "id": "63e0ac0b-a04b-56ad-aaff-25d6eb191f3f",
+      "logicalname": "sb_skill",
+      "name": "Test Design"
+    },
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "69a20839-ad17-5cb2-acfe-91b2380cb99b",
+    "x_slug": "act--noah-weber--test-automation",
+    "sb_skillid": {
+      "id": "e2dc560c-2e58-5f16-9504-df60162abdc0",
+      "logicalname": "sb_skill",
+      "name": "Test Automation"
+    },
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "238e504e-2e1d-5a0d-9269-69626d19fa24",
+    "x_slug": "act--noah-weber--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "287a25b0-834c-57f4-b19e-1b191a6315e5",
+    "x_slug": "act--noah-weber--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_actualgradeid": {
+      "id": "d078842d-c257-542d-bee3-991848c8529d",
+      "logicalname": "sb_grade",
+      "name": "1 - Novice"
+    }
+  },
+  {
+    "sb_skilllevelid": "ff9a7071-879c-559c-a8e1-72df5f7eb658",
+    "x_slug": "act--noah-weber--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_actualgradeid": {
+      "id": "d078842d-c257-542d-bee3-991848c8529d",
+      "logicalname": "sb_grade",
+      "name": "1 - Novice"
+    }
+  },
+  {
+    "sb_skilllevelid": "6e14f0b3-285e-54e3-913a-6d31b2dadec5",
+    "x_slug": "act--noah-weber--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_employeeid": {
+      "id": "7a5cb0d2-071d-57c9-9343-91f07c1813ec",
+      "logicalname": "contact",
+      "name": "Noah Weber"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "393d9813-c6cb-5fe5-981c-9e3e624323b6",
+    "x_slug": "act--kenji-sato--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "502b786a-ea82-5149-9d9c-dd53646757bf",
+    "x_slug": "act--kenji-sato--kubernetes",
+    "sb_skillid": {
+      "id": "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
+      "logicalname": "sb_skill",
+      "name": "Kubernetes"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "8f32cca4-284a-5e67-8f5b-ae6be331b5e9",
+      "logicalname": "sb_grade",
+      "name": "5 - Expert"
+    }
+  },
+  {
+    "sb_skilllevelid": "fd987e8c-4a48-5155-8cb1-23f0df10afc6",
+    "x_slug": "act--kenji-sato--terraform",
+    "sb_skillid": {
+      "id": "ce8d3f8c-4ac2-5b59-9033-f85b37eb338c",
+      "logicalname": "sb_skill",
+      "name": "Terraform"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "8ddcb8d9-d0be-5c6b-bc0a-40b46078ce36",
+    "x_slug": "act--kenji-sato--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "c465caad-2f35-5c15-8a57-1615e22ec682",
+    "x_slug": "act--kenji-sato--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "435baba5-7038-5a76-acd2-326c481fa883",
+    "x_slug": "act--kenji-sato--cloud-azure",
+    "sb_skillid": {
+      "id": "1d3c2bd7-3052-59e3-89f4-73bae43f6938",
+      "logicalname": "sb_skill",
+      "name": "Azure Cloud"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "41b3e01e-1ef7-5153-8754-e412f557ddbb",
+    "x_slug": "act--kenji-sato--cloud-security",
+    "sb_skillid": {
+      "id": "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
+      "logicalname": "sb_skill",
+      "name": "Cloud Security"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "13bcdff4-4abd-57d5-a18a-1d4477435ce5",
+    "x_slug": "act--kenji-sato--incident-response",
+    "sb_skillid": {
+      "id": "8506b1f5-1adc-57a0-86ad-8547a5829909",
+      "logicalname": "sb_skill",
+      "name": "Incident Response"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "c293651c-b363-528e-87db-6757b0a1b3f0",
+    "x_slug": "act--kenji-sato--secrets-management",
+    "sb_skillid": {
+      "id": "f5bf59c6-10bd-566e-a722-b1085b5133fd",
+      "logicalname": "sb_skill",
+      "name": "Secrets Management"
+    },
+    "sb_employeeid": {
+      "id": "aa419f53-5183-503e-9314-f107f4921896",
+      "logicalname": "contact",
+      "name": "Kenji Sato"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "e3f73c5e-38e0-52d3-b469-bd8eca98bd3b",
+    "x_slug": "act--ines-costa--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "96e6bbf7-8b22-50c7-a047-aca80026179c",
+    "x_slug": "act--ines-costa--kubernetes",
+    "sb_skillid": {
+      "id": "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
+      "logicalname": "sb_skill",
+      "name": "Kubernetes"
+    },
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "ced3c571-8b55-55ed-8c65-029651525fb1",
+    "x_slug": "act--ines-costa--terraform",
+    "sb_skillid": {
+      "id": "ce8d3f8c-4ac2-5b59-9033-f85b37eb338c",
+      "logicalname": "sb_skill",
+      "name": "Terraform"
+    },
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "4fc5bbdb-6531-5df4-9b85-2d089d364f6b",
+    "x_slug": "act--ines-costa--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "ce9eb2a8-c6f3-5e29-adcf-e1aca6ee6c9b",
+    "x_slug": "act--ines-costa--cloud-azure",
+    "sb_skillid": {
+      "id": "1d3c2bd7-3052-59e3-89f4-73bae43f6938",
+      "logicalname": "sb_skill",
+      "name": "Azure Cloud"
+    },
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "805e4279-2b8f-5393-8969-d204b19b777c",
+    "x_slug": "act--ines-costa--cloud-security",
+    "sb_skillid": {
+      "id": "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
+      "logicalname": "sb_skill",
+      "name": "Cloud Security"
+    },
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "7383acfb-29b8-543d-b2d6-eafdccf4829d",
+    "x_slug": "act--ines-costa--secrets-management",
+    "sb_skillid": {
+      "id": "f5bf59c6-10bd-566e-a722-b1085b5133fd",
+      "logicalname": "sb_skill",
+      "name": "Secrets Management"
+    },
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "887c031a-b406-5c1b-95b6-1991406e150e",
+    "x_slug": "act--ines-costa--incident-response",
+    "sb_skillid": {
+      "id": "8506b1f5-1adc-57a0-86ad-8547a5829909",
+      "logicalname": "sb_skill",
+      "name": "Incident Response"
+    },
+    "sb_employeeid": {
+      "id": "664fd23f-c249-5f8d-954b-bfc48b242365",
+      "logicalname": "contact",
+      "name": "Ines Costa"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "56503d8d-b000-5945-b03a-a569e092216f",
+    "x_slug": "act--grace-adeyemi--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "3a2af6d2-a4fc-51e6-8f02-b5b7860fbe58",
+    "x_slug": "act--grace-adeyemi--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "599fd393-7258-5a35-bb73-87b49d023e22",
+    "x_slug": "act--grace-adeyemi--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "683b8196-53b5-5339-b318-e000e758c91b",
+    "x_slug": "act--grace-adeyemi--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "d078842d-c257-542d-bee3-991848c8529d",
+      "logicalname": "sb_grade",
+      "name": "1 - Novice"
+    }
+  },
+  {
+    "sb_skilllevelid": "b1ebaadf-07b2-53e4-9c0b-811f613924b3",
+    "x_slug": "act--grace-adeyemi--code-review",
+    "sb_skillid": {
+      "id": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+      "logicalname": "sb_skill",
+      "name": "Code Review"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "119464a9-f229-5ad5-9c14-f2b8cb4bbadf",
+    "x_slug": "act--grace-adeyemi--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "be92883e-3048-50d4-a6af-9699b89a5846",
+    "x_slug": "act--grace-adeyemi--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "67faabbd-c45c-514b-b8af-b9e56c1bcfaa",
+    "x_slug": "act--grace-adeyemi--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "9b4f4036-e0bd-585e-851f-b78b61e3a5b9",
+      "logicalname": "sb_grade",
+      "name": "2 - Beginner"
+    }
+  },
+  {
+    "sb_skilllevelid": "256b31e7-4920-542b-947c-a1c0ba8a930c",
+    "x_slug": "act--grace-adeyemi--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "69e87d8f-f25f-529a-9676-d94a09928472",
+    "x_slug": "act--grace-adeyemi--mentoring",
+    "sb_skillid": {
+      "id": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+      "logicalname": "sb_skill",
+      "name": "Mentoring"
+    },
+    "sb_employeeid": {
+      "id": "e6ef8d6a-fbf8-5918-9088-c228fa8e645f",
+      "logicalname": "contact",
+      "name": "Grace Adeyemi"
+    },
+    "sb_actualgradeid": {
+      "id": "d078842d-c257-542d-bee3-991848c8529d",
+      "logicalname": "sb_grade",
+      "name": "1 - Novice"
+    }
+  },
+  {
+    "sb_skilllevelid": "23fbb8a8-b988-55da-9b3e-e974203c6db2",
+    "x_slug": "course--python-advanced--python",
+    "sb_skillid": {
+      "id": "68c13cef-73b1-56ca-88c2-0af1f940b506",
+      "logicalname": "sb_skill",
+      "name": "Python"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a6a1f98c-0079-5c1f-944f-870da14abb0f",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Python Advanced"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "d1d6ee77-4c50-5a11-b3c0-2271df0dbbe3",
+    "x_slug": "course--distributed-systems-fundamentals--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "05af5f52-c22a-5d15-80ea-4a9ed2476b5e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Distributed Systems Fundamentals"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "f29c8617-2dc0-5afb-ac9b-7e4eb12162f5",
+    "x_slug": "course--api-design-rest--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "2b8e5d1d-d785-5825-8e7d-687de3a95df6",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "REST API Design"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "0e97d634-aaab-5e7a-b3ca-38bd1e23ee92",
+    "x_slug": "course--system-design-basics--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "8c61c04d-5f43-507e-a3a5-c325324413f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "System Design Basics"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "1928a282-0393-52bc-8ee9-85498987dc79",
+    "x_slug": "course--code-review-practices--code-review",
+    "sb_skillid": {
+      "id": "7aab2370-5532-59bb-ae1d-2cbe234c43a4",
+      "logicalname": "sb_skill",
+      "name": "Code Review"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "4fd0dd95-d966-5f05-8840-11f2d8c9122c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Code Review Practices"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "8bd0a45a-6e34-52be-a3c6-49e325aeb6a5",
+    "x_slug": "course--sql-for-analytics--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a8431dda-0853-514e-a727-af0fd40aac46",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "SQL for Analytics"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "b76b29e7-a3d9-5424-85ee-215b241d3a2d",
+    "x_slug": "course--advanced-sql-performance--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a6b01618-12c9-54e7-96be-54c29f5a282c",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Advanced SQL Performance"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "1d994c4e-da99-5e1d-8df2-cbd0ce9701c0",
+    "x_slug": "course--data-modeling-essentials--data-modeling",
+    "sb_skillid": {
+      "id": "991d45ea-d86d-5d49-9854-6a101ac6c948",
+      "logicalname": "sb_skill",
+      "name": "Data Modeling"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a6f06d58-cbdb-5eea-b198-5fd78629c82e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Modeling Essentials"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "a86d0671-a8b9-590d-8831-841f0f61d05d",
+    "x_slug": "course--spark-fundamentals--spark",
+    "sb_skillid": {
+      "id": "64051d3f-7f66-5ea7-be92-0f135a5f7728",
+      "logicalname": "sb_skill",
+      "name": "Apache Spark"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "1a8ac1fc-276e-5788-9668-380b7ef74b32",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Spark Fundamentals"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "6016833c-77e2-542d-9366-986645b46206",
+    "x_slug": "course--data-quality-testing--data-quality",
+    "sb_skillid": {
+      "id": "62a62021-2047-5d8c-871e-52cb76e947c2",
+      "logicalname": "sb_skill",
+      "name": "Data Quality"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "81acf913-4ecf-5199-ae0d-6c6d210cb3c5",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Data Quality Testing"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "9385a342-684e-5027-bfa5-fdf4f01e7195",
+    "x_slug": "course--test-automation-with-pytest--test-automation",
+    "sb_skillid": {
+      "id": "e2dc560c-2e58-5f16-9504-df60162abdc0",
+      "logicalname": "sb_skill",
+      "name": "Test Automation"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "068a2e83-8d60-5a20-902a-252f2a473c95",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Automation with pytest"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "10b8e899-b951-59aa-a627-060b5becfb02",
+    "x_slug": "course--performance-testing-k6--performance-testing",
+    "sb_skillid": {
+      "id": "c9a48074-33a6-5713-a91f-14148105c289",
+      "logicalname": "sb_skill",
+      "name": "Performance Testing"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "7824344c-be5d-546b-930c-c1f98a0eca5b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Performance Testing with k6"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "ab36b8c2-57a2-5246-937d-2c345f57b869",
+    "x_slug": "course--test-design-techniques--test-design",
+    "sb_skillid": {
+      "id": "63e0ac0b-a04b-56ad-aaff-25d6eb191f3f",
+      "logicalname": "sb_skill",
+      "name": "Test Design"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "c3fc9b3b-13ea-579b-ac60-357d8f743690",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Test Design Techniques"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "f87d86ae-21b4-5f66-b03d-c41184d8aebe",
+    "x_slug": "course--docker-essentials--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "63b39e29-784a-59bd-b592-0ff60e70f3f0",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Docker Essentials"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "d97bfb6c-be6e-59dc-91d5-878564427922",
+    "x_slug": "course--kubernetes-administration--kubernetes",
+    "sb_skillid": {
+      "id": "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
+      "logicalname": "sb_skill",
+      "name": "Kubernetes"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "860611c8-14ea-58b4-b51d-fa534bfc20e7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Kubernetes Administration"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "e7aa0cc0-7466-506d-8b3f-7b5adc328cde",
+    "x_slug": "course--terraform-infrastructure-as-code--terraform",
+    "sb_skillid": {
+      "id": "ce8d3f8c-4ac2-5b59-9033-f85b37eb338c",
+      "logicalname": "sb_skill",
+      "name": "Terraform"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "69c82000-2dd7-508e-9f1b-ddc264c154d9",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Terraform Infrastructure as Code"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "b2724642-8c58-5df4-a227-665a405e48ac",
+    "x_slug": "course--ci-cd-pipelines--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "bde4e47e-1926-5429-9fe3-6fd889ff3ea1",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "CI/CD Pipelines"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "2f63ae63-91df-5cbb-93e5-67ff158fbca6",
+    "x_slug": "course--observability-with-opentelemetry--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "2efd694f-4631-59f5-aa67-0b61f010ab62",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Observability with OpenTelemetry"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "b39096a7-fbbc-5c89-a18b-e4d85c89a610",
+    "x_slug": "course--azure-cloud-fundamentals--cloud-azure",
+    "sb_skillid": {
+      "id": "1d3c2bd7-3052-59e3-89f4-73bae43f6938",
+      "logicalname": "sb_skill",
+      "name": "Azure Cloud"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "6dc12dbd-69f6-50c4-a55b-8dd471eb3243",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Azure Cloud Fundamentals"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "a4e57993-1d77-5dd1-b0ca-824001dc9374",
+    "x_slug": "course--cloud-security-basics--cloud-security",
+    "sb_skillid": {
+      "id": "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
+      "logicalname": "sb_skill",
+      "name": "Cloud Security"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "aab5b457-07cc-5c3c-b6fa-1bd1e1976235",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Cloud Security Basics"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "c06d638b-b034-54c4-a171-00bf899311bf",
+    "x_slug": "course--secrets-management--secrets-management",
+    "sb_skillid": {
+      "id": "f5bf59c6-10bd-566e-a722-b1085b5133fd",
+      "logicalname": "sb_skill",
+      "name": "Secrets Management"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "3c35521e-6e7c-57a7-8457-a6617ed341cf",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Secrets Management"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "de06791d-cdf6-50c6-8f0a-d33976d194a1",
+    "x_slug": "course--threat-modeling-workshop--threat-modeling",
+    "sb_skillid": {
+      "id": "c0555e3f-8bfb-5439-8983-6eee42fe683d",
+      "logicalname": "sb_skill",
+      "name": "Threat Modeling"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "a2980f9a-c9da-59a5-bcae-ee34563c27ff",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Threat Modeling Workshop"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "c443bb2b-5fab-56db-b8f6-cd8cd9b91a27",
+    "x_slug": "course--mentoring-skills--mentoring",
+    "sb_skillid": {
+      "id": "323954c7-80d2-5e4f-916b-7a267bcd192e",
+      "logicalname": "sb_skill",
+      "name": "Mentoring"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "5f8510c3-7d73-547f-8399-ed3415ca74c7",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Mentoring Skills"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "84a94147-fb3d-5e0b-a1bf-34dce1a0c227",
+    "x_slug": "course--effective-communication--communication",
+    "sb_skillid": {
+      "id": "a85e4e8b-81bd-5269-bf1f-78d3c2bd7848",
+      "logicalname": "sb_skill",
+      "name": "Communication"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "afec13bb-65f7-5335-9844-c41102b0169b",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Effective Communication"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "f7f20944-5b58-57ec-b767-0beb2ee2f123",
+    "x_slug": "course--incident-response-playbook--incident-response",
+    "sb_skillid": {
+      "id": "8506b1f5-1adc-57a0-86ad-8547a5829909",
+      "logicalname": "sb_skill",
+      "name": "Incident Response"
+    },
+    "sb_learningcoursetemplateid": {
+      "id": "c571fbe4-aeb3-5926-891f-30de3d27831e",
+      "logicalname": "sb_learningcoursetemplate",
+      "name": "Incident Response Playbook"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "a1d83606-45d0-5c10-b874-461ee6d0ba17",
+    "x_slug": "path--backend-architecture-path--distributed-systems",
+    "sb_skillid": {
+      "id": "620bbeb8-a1fa-5809-9293-ff6023ffc459",
+      "logicalname": "sb_skill",
+      "name": "Distributed Systems"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "cb52cb8d-f9e3-5d84-8408-ca73ea129822",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Backend Architecture Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "6d42548a-6e5a-52b7-b4e5-75eb84134024",
+    "x_slug": "path--backend-architecture-path--api-design",
+    "sb_skillid": {
+      "id": "36081fc0-9eed-548a-83ee-2aa3dd9c5505",
+      "logicalname": "sb_skill",
+      "name": "API Design"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "cb52cb8d-f9e3-5d84-8408-ca73ea129822",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Backend Architecture Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "f9687ef7-4c83-5f3a-88d0-05f4f5fc984c",
+    "x_slug": "path--backend-architecture-path--system-design",
+    "sb_skillid": {
+      "id": "cf58c44b-e546-5778-9951-c88d9234d632",
+      "logicalname": "sb_skill",
+      "name": "System Design"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "cb52cb8d-f9e3-5d84-8408-ca73ea129822",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Backend Architecture Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "99f2085a-657b-518f-b20f-dbe8b19eec34",
+    "x_slug": "path--data-engineering-path--sql",
+    "sb_skillid": {
+      "id": "b13f2a62-a491-52f9-8872-633ab315014a",
+      "logicalname": "sb_skill",
+      "name": "SQL"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Data Engineering Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "30da10ab-ca8b-503e-9122-ea3e3fabb2de",
+    "x_slug": "path--data-engineering-path--data-modeling",
+    "sb_skillid": {
+      "id": "991d45ea-d86d-5d49-9854-6a101ac6c948",
+      "logicalname": "sb_skill",
+      "name": "Data Modeling"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Data Engineering Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "1975a8f4-de06-58a1-abd6-a6eeffde2bfa",
+    "x_slug": "path--data-engineering-path--spark",
+    "sb_skillid": {
+      "id": "64051d3f-7f66-5ea7-be92-0f135a5f7728",
+      "logicalname": "sb_skill",
+      "name": "Apache Spark"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "bbef6be2-e2f0-57cf-9eac-ddaae9f7425b",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Data Engineering Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "beec91e6-1f8b-5b44-b992-0dde72eb889f",
+    "x_slug": "path--quality-engineering-path--test-automation",
+    "sb_skillid": {
+      "id": "e2dc560c-2e58-5f16-9504-df60162abdc0",
+      "logicalname": "sb_skill",
+      "name": "Test Automation"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "04abd7bd-7a3e-5c27-880a-f595516b8f4e",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Quality Engineering Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "0be4ac8a-0448-53dc-865c-b38b5df5dda7",
+    "x_slug": "path--quality-engineering-path--performance-testing",
+    "sb_skillid": {
+      "id": "c9a48074-33a6-5713-a91f-14148105c289",
+      "logicalname": "sb_skill",
+      "name": "Performance Testing"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "04abd7bd-7a3e-5c27-880a-f595516b8f4e",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Quality Engineering Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "5679af75-2590-5323-9ad5-1b66c23ece63",
+    "x_slug": "path--quality-engineering-path--test-design",
+    "sb_skillid": {
+      "id": "63e0ac0b-a04b-56ad-aaff-25d6eb191f3f",
+      "logicalname": "sb_skill",
+      "name": "Test Design"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "04abd7bd-7a3e-5c27-880a-f595516b8f4e",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Quality Engineering Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "368b726c-b5da-5c21-a296-76a53033a972",
+      "logicalname": "sb_grade",
+      "name": "4 - Advanced"
+    }
+  },
+  {
+    "sb_skilllevelid": "bb6f8cb2-41e8-5c9c-9046-ce7c1418c400",
+    "x_slug": "path--devops-reliability-path--docker",
+    "sb_skillid": {
+      "id": "a58569d2-2074-59fa-a076-ce616d935d07",
+      "logicalname": "sb_skill",
+      "name": "Docker"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "4f182af4-537b-5789-92e4-ecaad9ba521f",
+    "x_slug": "path--devops-reliability-path--kubernetes",
+    "sb_skillid": {
+      "id": "f0c700f9-7b9d-5720-9beb-bfcf21cb8589",
+      "logicalname": "sb_skill",
+      "name": "Kubernetes"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "e3b03415-a5c6-59a7-9793-255fab54e256",
+    "x_slug": "path--devops-reliability-path--ci-cd",
+    "sb_skillid": {
+      "id": "8bb15ba0-760b-5779-bc64-88ebeb572738",
+      "logicalname": "sb_skill",
+      "name": "CI/CD"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "e36e9b93-40e9-57ed-9858-6346b659718e",
+    "x_slug": "path--devops-reliability-path--observability",
+    "sb_skillid": {
+      "id": "e6e0932d-f76e-5d83-a674-76a4cba55842",
+      "logicalname": "sb_skill",
+      "name": "Observability"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "12d18ab0-f4af-5e53-a18c-2873066cc6d4",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "DevOps Reliability Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "5c22ba96-297d-5db7-9922-80378123c7c0",
+    "x_slug": "path--cloud-security-path--cloud-security",
+    "sb_skillid": {
+      "id": "2b74b9b4-739a-5ad1-8d5d-e5f218bd44ed",
+      "logicalname": "sb_skill",
+      "name": "Cloud Security"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "32a586ea-7a17-5687-8e50-372d7f0833ca",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Cloud Security Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "84df18e3-22ea-55f5-b53a-899c65476d77",
+    "x_slug": "path--cloud-security-path--secrets-management",
+    "sb_skillid": {
+      "id": "f5bf59c6-10bd-566e-a722-b1085b5133fd",
+      "logicalname": "sb_skill",
+      "name": "Secrets Management"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "32a586ea-7a17-5687-8e50-372d7f0833ca",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Cloud Security Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  },
+  {
+    "sb_skilllevelid": "05ce4ed8-ab33-5724-93b8-f652523e3b99",
+    "x_slug": "path--cloud-security-path--threat-modeling",
+    "sb_skillid": {
+      "id": "c0555e3f-8bfb-5439-8983-6eee42fe683d",
+      "logicalname": "sb_skill",
+      "name": "Threat Modeling"
+    },
+    "sb_learningpathtemplateid": {
+      "id": "32a586ea-7a17-5687-8e50-372d7f0833ca",
+      "logicalname": "sb_learningpathtemplate",
+      "name": "Cloud Security Path"
+    },
+    "sb_requiredgradeid": {
+      "id": "5fe605ea-7af7-55e1-80d0-fa07493d65ce",
+      "logicalname": "sb_grade",
+      "name": "3 - Competent"
+    }
+  }
+]
