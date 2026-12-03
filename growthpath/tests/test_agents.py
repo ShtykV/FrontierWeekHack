@@ -1,0 +1,69 @@
+import re
+from pathlib import Path
+
+from growthpath import agents, config
+from growthpath.tools import TOOL_SCHEMAS
+
+NAMES = {"skills-gap-analyst", "learning-curator", "mentor-matcher",
+         "certification-guardian", "pdp-composer"}
+
+
+def test_five_specs_with_expected_names():
+    assert set(agents.AGENT_SPECS) == NAMES
+    for name, spec in agents.AGENT_SPECS.items():
+        assert spec.name == name
+
+
+def test_specs_reference_known_tools():
+    for spec in agents.AGENT_SPECS.values():
+        for tool in spec.tools:
+            assert tool in TOOL_SCHEMAS
+
+
+def test_tool_assignment():
+    s = agents.AGENT_SPECS
+    assert s["skills-gap-analyst"].tools == ["get_employee_profile", "get_skill_gaps", "get_idp_template"]
+    assert s["learning-curator"].tools == ["find_internal_learning", "search_external_catalog"]
+    assert s["learning-curator"].file_search is True
+    assert s["mentor-matcher"].tools == ["find_mentors"]
+    assert s["certification-guardian"].tools == ["get_employee_certificates", "get_certification_requirements"]
+    assert s["pdp-composer"].tools == []
+    assert sum(sp.file_search for sp in s.values()) == 1
+
+
+def test_composer_uses_composer_model():
+    for name, spec in agents.AGENT_SPECS.items():
+        expected = "COMPOSER_MODEL_DEPLOYMENT_NAME" if name == "pdp-composer" else "MODEL_DEPLOYMENT_NAME"
+        assert spec.model_env == expected
+    assert "COMPOSER_MODEL_DEPLOYMENT_NAME" in config.settings()
+
+
+def test_resolve_model_falls_back(monkeypatch):
+    monkeypatch.setattr(agents, "settings", lambda: {"MODEL_DEPLOYMENT_NAME": "m1",
+                                                      "COMPOSER_MODEL_DEPLOYMENT_NAME": None})
+    assert agents.resolve_model(agents.AGENT_SPECS["pdp-composer"]) == "m1"
+    monkeypatch.setattr(agents, "settings", lambda: {"MODEL_DEPLOYMENT_NAME": "m1",
+                                                      "COMPOSER_MODEL_DEPLOYMENT_NAME": "o4"})
+    assert agents.resolve_model(agents.AGENT_SPECS["pdp-composer"]) == "o4"
+    assert agents.resolve_model(agents.AGENT_SPECS["learning-curator"]) == "m1"
+
+
+def test_prompts_exist_and_contain_contract():
+    for spec in agents.AGENT_SPECS.values():
+        text = (agents.PROMPTS_DIR / spec.prompt_file).read_text(encoding="utf-8")
+        assert "Never invent IDs" in text
+        assert re.search(r"```json", text)
+
+
+def test_composer_prompt_rules():
+    text = (agents.PROMPTS_DIR / agents.AGENT_SPECS["pdp-composer"].prompt_file).read_text(encoding="utf-8")
+    for needle in ("x_itemtemplateid", "MODE: UPDATE", "EXISTING_IDP", "2026-12-03", "2027-03-03",
+                   "10%", "sb_developmentmethodid", "statuscode", "sb_individualdevelopmentplanitemid"):
+        assert needle in text
+    assert "sb_individualdevelopmentplanid" in text and "do not" in text.lower()
+
+
+def test_curator_prompt_rules():
+    text = (agents.PROMPTS_DIR / agents.AGENT_SPECS["learning-curator"].prompt_file).read_text(encoding="utf-8")
+    for needle in ("path", "module", "completed", "progress", "citation"):
+        assert needle in text.lower()
