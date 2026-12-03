@@ -16,7 +16,8 @@ class FakeStores:
     def __init__(self, retrieve_exc=None, completed=None):
         self.retrieve_exc, self.completed = retrieve_exc, completed
         self.created, self.deleted = 0, []
-        self.file_batches = NS(upload_and_poll=self._upload)
+        self.uploaded = []
+        self.file_batches = NS(create_and_poll=self._batch)
 
     def retrieve(self, vid):
         if self.retrieve_exc:
@@ -30,9 +31,9 @@ class FakeStores:
     def delete(self, vid):
         self.deleted.append(vid)
 
-    def _upload(self, vector_store_id, files):
-        n = len(files) if self.completed is None else self.completed
-        return NS(file_counts=NS(completed=n, failed=len(files) - n))
+    def _batch(self, vector_store_id, file_ids):
+        n = len(file_ids) if self.completed is None else self.completed
+        return NS(file_counts=NS(completed=n, failed=len(file_ids) - n))
 
 
 @pytest.fixture
@@ -43,7 +44,11 @@ def state(tmp_path, monkeypatch):
 
 
 def _client(stores):
-    return NS(vector_stores=stores)
+    def create(file, purpose):
+        stores.uploaded.append(file)
+        return NS(id=f"file_{len(stores.uploaded)}")
+
+    return NS(vector_stores=stores, files=NS(create=create))
 
 
 def test_reuses_valid_id(state):
@@ -75,3 +80,28 @@ def test_incomplete_upload_deletes_store_and_keeps_state(state):
         knowledge.ensure_vector_store(_client(stores))
     assert stores.deleted == ["vs_new"]
     assert not state.exists()
+
+
+def test_files_uploaded_by_basename(state):
+    stores = FakeStores()
+    knowledge.ensure_vector_store(_client(stores))
+    assert len(stores.uploaded) == 25
+    for name, data in stores.uploaded:
+        assert "/" not in name and "\\" not in name and name.endswith(".md")
+        assert isinstance(data, bytes) and data
+
+
+def test_upload_retries_on_bad_request(monkeypatch, tmp_path):
+    monkeypatch.setattr(knowledge.time, "sleep", lambda s: None)
+    calls = []
+
+    def create(file, purpose):
+        calls.append(file[0])
+        if len(calls) < 3:
+            raise _err(openai.BadRequestError, 400)
+        return NS(id="f1")
+
+    p = tmp_path / "a.md"
+    p.write_text("x")
+    assert knowledge._upload_file(NS(files=NS(create=create)), p) == "f1"
+    assert calls == ["a.md"] * 3

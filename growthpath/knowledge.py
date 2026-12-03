@@ -1,6 +1,7 @@
 """Vector store with the internal learning library (Foundry file search)."""
 
 import json
+import time
 
 import openai
 
@@ -20,6 +21,19 @@ def _write_state(state: dict) -> None:
     STATE_FILE.write_text(json.dumps(state, indent=2), encoding="utf-8")
 
 
+def _upload_file(openai_client, path, attempts: int = 4) -> str:
+    """Upload one file by basename. Data-asset registration fails intermittently with 400, so retry."""
+    for attempt in range(1, attempts + 1):
+        try:
+            return openai_client.files.create(
+                file=(path.name, path.read_bytes()), purpose="assistants"
+            ).id
+        except openai.BadRequestError:
+            if attempt == attempts:
+                raise
+            time.sleep(attempt)
+
+
 def ensure_vector_store(openai_client, rebuild: bool = False) -> str:
     """Return the id of the library vector store, creating and filling it when needed."""
     state = _read_state()
@@ -32,17 +46,15 @@ def ensure_vector_store(openai_client, rebuild: bool = False) -> str:
             pass
     store = openai_client.vector_stores.create(name=VECTOR_STORE_NAME)
     paths = sorted(LIBRARY_DIR.glob("*.md"))
-    handles = [open(p, "rb") for p in paths]
     try:
-        batch = openai_client.vector_stores.file_batches.upload_and_poll(
-            vector_store_id=store.id, files=handles
+        # Sequential uploads by basename: the parallel batch upload is rejected by data-asset registration.
+        file_ids = [_upload_file(openai_client, p) for p in paths]
+        batch = openai_client.vector_stores.file_batches.create_and_poll(
+            vector_store_id=store.id, file_ids=file_ids
         )
     except BaseException:
         openai_client.vector_stores.delete(store.id)
         raise
-    finally:
-        for h in handles:
-            h.close()
     completed = batch.file_counts.completed
     if completed != len(paths):
         openai_client.vector_stores.delete(store.id)
