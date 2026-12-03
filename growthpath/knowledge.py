@@ -2,6 +2,8 @@
 
 import json
 
+import openai
+
 from growthpath.config import LIBRARY_DIR, STATE_FILE, settings
 
 VECTOR_STORE_NAME = "contoso-learning-library"
@@ -26,18 +28,28 @@ def ensure_vector_store(openai_client, rebuild: bool = False) -> str:
         try:
             openai_client.vector_stores.retrieve(stored)
             return stored
-        except Exception:  # store was deleted or is unreachable: create a new one
+        except openai.NotFoundError:  # store was deleted: create a new one
             pass
     store = openai_client.vector_stores.create(name=VECTOR_STORE_NAME)
     paths = sorted(LIBRARY_DIR.glob("*.md"))
     handles = [open(p, "rb") for p in paths]
     try:
-        openai_client.vector_stores.file_batches.upload_and_poll(
+        batch = openai_client.vector_stores.file_batches.upload_and_poll(
             vector_store_id=store.id, files=handles
         )
+    except BaseException:
+        openai_client.vector_stores.delete(store.id)
+        raise
     finally:
         for h in handles:
             h.close()
+    completed = batch.file_counts.completed
+    if completed != len(paths):
+        openai_client.vector_stores.delete(store.id)
+        raise RuntimeError(
+            f"vector store upload incomplete: {completed}/{len(paths)} files completed "
+            f"(failed={batch.file_counts.failed})"
+        )
     state["vector_store_id"] = store.id
     _write_state(state)
     return store.id
