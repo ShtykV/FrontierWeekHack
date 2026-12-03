@@ -44,6 +44,29 @@ def extract_json(text: str) -> dict:
     return data
 
 
+INCLUDE = ["file_search_call.results"]
+
+
+def _record_file_search(response, tool_calls: list[dict], citations: list[dict]) -> None:
+    seen = {c.get("file_id") for c in citations}
+    for item in getattr(response, "output", None) or []:
+        if getattr(item, "type", None) != "file_search_call":
+            continue
+        output = []
+        for r in getattr(item, "results", None) or []:
+            text = getattr(r, "text", None) or ""
+            file_id = getattr(r, "file_id", None)
+            filename = getattr(r, "filename", None)
+            output.append({"file_id": file_id, "filename": filename,
+                           "score": getattr(r, "score", None), "text": text[:300]})
+            if file_id not in seen:
+                seen.add(file_id)
+                citations.append({"file_id": file_id, "filename": filename, "quote": text[:200]})
+        tool_calls.append({"name": "file_search",
+                           "arguments": {"queries": list(getattr(item, "queries", None) or [])},
+                           "output": output})
+
+
 def _collect_citations(response, citations: list[dict]) -> None:
     for item in getattr(response, "output", None) or []:
         if getattr(item, "type", None) != "message":
@@ -71,10 +94,12 @@ def run_agent(openai_client, agent_name: str, input_text: str, tools: dict[str, 
         """One model turn, plus the function-call loop until no calls remain."""
         nonlocal tokens
         response = openai_client.responses.create(
-            input=payload, conversation=conversation.id, extra_body=extra)
+            input=payload, conversation=conversation.id, extra_body=extra,
+            include=INCLUDE)
         while True:
             tokens += getattr(getattr(response, "usage", None), "total_tokens", 0) or 0
             _collect_citations(response, citations)
+            _record_file_search(response, tool_calls, citations)
             calls = [i for i in response.output if getattr(i, "type", None) == "function_call"]
             if not calls:
                 return response.output_text
@@ -95,7 +120,8 @@ def run_agent(openai_client, agent_name: str, input_text: str, tools: dict[str, 
                 tool_calls.append({"name": item.name, "arguments": args, "output": result})
                 outputs.append({"type": "function_call_output", "call_id": item.call_id, "output": result})
             response = openai_client.responses.create(
-                input=outputs, conversation=conversation.id, extra_body=extra)
+                input=outputs, conversation=conversation.id, extra_body=extra,
+            include=INCLUDE)
 
     try:
         text = turn(input_text)

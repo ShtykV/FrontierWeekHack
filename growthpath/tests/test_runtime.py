@@ -90,3 +90,40 @@ def test_run_agent_retries_once_then_raises():
     assert exc.value.stage == "x"
     assert len(client.calls) == 2
     assert client.deleted == ["conv1"]
+
+
+def fs_item(results, queries=("q1",)):
+    return NS(type="file_search_call", queries=list(queries), results=results)
+
+
+def test_file_search_call_recorded_and_cited():
+    res = [
+        NS(file_id="f1", filename="a.md", score=0.9, text="x" * 500),
+        NS(file_id="f1", filename="a.md", score=0.8, text="dup"),
+        NS(file_id="f2", filename="b.md", score=0.5, text="bbb"),
+    ]
+    client = FakeClient([resp([fs_item(res)], '{"a": 1}')])
+    run = run_agent(client, "x", "go", {})
+    fs = [c for c in run.tool_calls if c["name"] == "file_search"]
+    assert len(fs) == 1
+    assert fs[0]["arguments"] == {"queries": ["q1"]}
+    assert len(fs[0]["output"]) == 3
+    assert fs[0]["output"][0]["score"] == 0.9
+    assert len(fs[0]["output"][0]["text"]) == 300
+    assert [c["file_id"] for c in run.citations] == ["f1", "f2"]
+    assert len(run.citations[0]["quote"]) == 200
+
+
+def test_file_search_call_results_none():
+    client = FakeClient([resp([fs_item(None)], '{"a": 1}')])
+    run = run_agent(client, "x", "go", {})
+    assert run.tool_calls == [{"name": "file_search", "arguments": {"queries": ["q1"]}, "output": []}]
+    assert run.citations == []
+
+
+def test_include_param_passed_on_every_call():
+    call = NS(type="function_call", name="echo", arguments="{}", call_id="c1")
+    client = FakeClient([resp([call]), resp([], "bad"), resp([], '{"a": 1}')])
+    run_agent(client, "x", "go", {"echo": lambda: "e"})
+    assert len(client.calls) == 3
+    assert all(c["include"] == ["file_search_call.results"] for c in client.calls)
