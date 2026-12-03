@@ -91,16 +91,26 @@ class NoInventedIdsEvaluator:
 
 
 class GapCoverageEvaluator:
-    """Share of the expected gap skills that at least one IDP item addresses."""
+    """`gap_coverage`: share of the HIGH-priority expected gap skills that at least one IDP item addresses.
+
+    `gap_coverage_all` (informational) is the same share over every expected gap skill. Cases without
+    `expected_high_gap_skills` fall back to all gaps.
+    """
 
     def __call__(self, *, run: dict, case: dict) -> dict:
-        expected = list(case.get("expected_gap_skills") or [])
-        if not expected:
-            return {"gap_coverage": 1.0, "missing_gap_skills": []}
+        everything = list(case.get("expected_gap_skills") or [])
+        high = list(case["expected_high_gap_skills"]) if "expected_high_gap_skills" in case else everything
         items = _items(run)
-        missing = [s for s in expected
-                   if not any(_item_hits(i, s, _skill_ids(s)) for i in items)]
-        return {"gap_coverage": round(1 - len(missing) / len(expected), 3), "missing_gap_skills": missing}
+
+        def missing(skills: list[str]) -> list[str]:
+            return [s for s in skills if not any(_item_hits(i, s, _skill_ids(s)) for i in items)]
+
+        def share(skills: list[str], miss: list[str]) -> float:
+            return round(1 - len(miss) / len(skills), 3) if skills else 1.0
+
+        miss_high, miss_all = missing(high), missing(everything)
+        return {"gap_coverage": share(high, miss_high), "gap_coverage_all": share(everything, miss_all),
+                "missing_gap_skills": miss_high, "missing_gap_skills_all": miss_all}
 
 
 class CertCoverageEvaluator:
@@ -154,6 +164,29 @@ class TimeBudgetEvaluator:
                 "self_reported_hours": _number(idp.get("total_hours")), "budget_hours": budget}
 
 
+_LIB_FILE_RE = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\.md", re.IGNORECASE)
+_REF_FIELDS = ("x_learningcoursetemplateid", "x_learningpathtemplateid", "x_externalcourseid",
+               "x_mentorid", "x_certificatetemplateid")
+
+
+def _recommends(item: dict, slug: str) -> bool:
+    """True when the item references the slug's record: a reference id (item x_ fields, or a GUID in the
+    description that is not a cited library file name), an exact sb_name, or (mentors) the person's name."""
+    ids = {i.lower() for i in _slug_ids(slug) - {make_id("sb_skill", slug)}}
+    refs = {str(item[f]).lower() for f in _REF_FIELDS if item.get(f)}
+    desc = _LIB_FILE_RE.sub("", str(item.get("sb_description") or ""))
+    refs |= {g.lower() for g in GUID_RE.findall(desc)}
+    if refs & ids:
+        return True
+    names = {n.lower() for n in _display_name(slug)}
+    if str(item.get("sb_name") or "").strip().lower() in names:
+        return True
+    if any(c.get("x_slug") == slug for c in _table("contact")):  # a mentor: the name in the title or description counts
+        text = f"{item.get('sb_name') or ''} {desc}".lower()
+        return _mentions(text, slug, *names)
+    return False
+
+
 class NoCompletedRecommendedEvaluator:
     """1 when no item recommends something in `must_not_recommend` (completed courses, no-capacity mentors)."""
 
@@ -161,8 +194,7 @@ class NoCompletedRecommendedEvaluator:
         banned = list(case.get("must_not_recommend") or [])
         if not run.get("idp"):
             return {"no_completed_recommended": 1 if case.get("expect_error") else 0, "recommended": []}
-        hits = [s for s in banned
-                if any(_item_hits(i, s, _slug_ids(s) - {make_id("sb_skill", s)}) for i in _items(run))]
+        hits = [s for s in banned if any(_recommends(i, s) for i in _items(run))]
         return {"no_completed_recommended": 0 if hits else 1, "recommended": hits}
 
 

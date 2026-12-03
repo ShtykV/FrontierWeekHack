@@ -165,26 +165,41 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict]) -> tuple[d
         gap = str(i.get("gap_skill")).lower()
         pos = seen_in_gap[gap] = seen_in_gap.get(gap, -1) + 1
         keyed.append(((rank.get(gap, 2), pos, n), i))
-    kept_ids: list[str] = []
+    ordered = [i for _, i in sorted(keyed, key=lambda k: k[0])]
     kept_items: list[dict] = []
+    kept_ids: list[str] = []
+    # Pass 1: every high-priority gap keeps its shortest item, even over budget (coverage wins).
+    for gap in dict.fromkeys(str(i.get("gap_skill")).lower() for i in ordered):
+        if rank.get(gap, 2) != 0:
+            continue
+        options = [i for i in ordered if str(i.get("gap_skill")).lower() == gap]
+        best = min(options, key=lambda i: budget.item_hours(i.get("item_id")))
+        kept_items.append(best)
+        kept_ids.append(best.get("item_id"))
+    # Pass 2: fill the remaining budget in priority order.
     dropped_over: list[str] = []
-    for _, i in sorted(keyed, key=lambda k: k[0]):
+    for i in ordered:
+        if any(i is k for k in kept_items):
+            continue
         iid = i.get("item_id")
         if budget.plan_hours(kept_ids + [iid]) <= limit:
-            kept_ids.append(iid)
             kept_items.append(i)
+            kept_ids.append(iid)
         else:
             dropped_over.append(iid)
+    kept_items.sort(key=lambda i: next(n for n, o in enumerate(ordered) if o is i))
+    kept_hours = budget.plan_hours(kept_ids)
     out = {**(learning or {}), "items": kept_items}
     report = {"dropped_completed": dropped_completed, "dropped_over_budget": dropped_over,
-              "kept_hours": budget.plan_hours(kept_ids), "budget_hours": limit}
+              "kept_hours": kept_hours, "budget_hours": limit, "over_budget": kept_hours > limit}
     return out, report
 
 
 def _guard_attrs(report: dict) -> dict:
     return {"dropped_completed": len(report["dropped_completed"]),
             "dropped_over_budget": len(report["dropped_over_budget"]),
-            "kept_hours": report["kept_hours"], "budget_hours": report["budget_hours"]}
+            "kept_hours": report["kept_hours"], "budget_hours": report["budget_hours"],
+            "over_budget": report["over_budget"]}
 
 
 def _openai_client():
@@ -263,7 +278,7 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
         ]
         if run.errors:
             parts.append(_block("STAGE_ERRORS", dict(run.errors)))
-        composed = stage(COMPOSER, "\n".join(parts))
+        composed = stage(COMPOSER, "\n".join(parts), **_guard_attrs(guard))
         if composed is None:
             return run
 

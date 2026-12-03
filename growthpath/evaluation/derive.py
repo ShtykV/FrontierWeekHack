@@ -38,7 +38,9 @@ def derive_expectations(employee: str, target: str | None) -> dict:
             actions[t["slug"]] = "renew"
     completed = [r["x_slug"].split("--")[1] for r in tools._load("sb_learningcourse")
                  if r["sb_employeeid"]["id"] == contact["contactid"] and r["statuscode"] == 108550005]
+    # priority follows the gap analyst rule: a gap of 2 levels or more is high
     return {"expected_gap_skills": [g["skill_slug"] for g in gaps["gaps"]],
+            "expected_high_gap_skills": [g["skill_slug"] for g in gaps["gaps"] if g["delta"] >= 2],
             "expected_cert_actions": actions, "completed_courses": completed}
 
 
@@ -82,10 +84,11 @@ def build_dataset() -> list[dict]:
         d = derive_expectations(emp, target)
         rows.append({"case_id": case_id, "employee": emp, "target_job_profile": target,
                      "expected_gap_skills": d["expected_gap_skills"],
+                     "expected_high_gap_skills": d["expected_high_gap_skills"],
                      "expected_cert_actions": d["expected_cert_actions"],
                      "must_not_recommend": d["completed_courses"] + extra, "notes": notes})
     rows.append({"case_id": "edge-unknown-employee", "employee": "sofia-novek", "target_job_profile": None,
-                 "expected_gap_skills": [], "expected_cert_actions": {}, "must_not_recommend": [],
+                 "expected_gap_skills": [], "expected_high_gap_skills": [], "expected_cert_actions": {}, "must_not_recommend": [],
                  "expect_error": True,
                  "notes": "Edge: typo in the slug; expect 'employee not found' with the valid slugs, no agent called"})
     return rows

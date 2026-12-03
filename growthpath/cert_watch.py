@@ -79,7 +79,7 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
         ]
         if run.errors:
             parts.append(_block("STAGE_ERRORS", dict(run.errors)))
-        composed = stage(COMPOSER, "\n".join(parts))
+        composed = stage(COMPOSER, "\n".join(parts), **_guard_attrs(guard))
         if composed is not None:
             run.idp = normalize_idp(composed.data, existing=existing)
             have = {i.get(ITEM_ID) for i in run.idp.get("items") or [] if isinstance(i, dict)}

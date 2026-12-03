@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from functools import lru_cache
+
 from growthpath import config
 from growthpath.tools import _load, resolve_contact
 
@@ -9,7 +11,21 @@ HORIZON_WEEKS = 13
 _COURSES, _PATHS = "sb_learningcoursetemplate", "sb_learningpathtemplate"
 
 
+def _stamp() -> tuple:
+    return tuple((config.DATA_DIR / f"{t}.json").stat().st_mtime_ns
+                 for t in (_COURSES, _PATHS, "x_external_catalog"))
+
+
 def _hours() -> dict[str, float]:
+    return _hours_for(_stamp(), str(config.DATA_DIR))
+
+
+def _parent_path() -> dict[str, str]:
+    return _parent_for(_stamp(), str(config.DATA_DIR))
+
+
+@lru_cache(maxsize=4)
+def _hours_for(_stamp, _dir) -> dict[str, float]:
     """GUID (lower case) -> hours for course templates, path templates (minutes / 60) and external courses."""
     hours: dict[str, float] = {}
     for table in (_COURSES, _PATHS):
@@ -20,7 +36,8 @@ def _hours() -> dict[str, float]:
     return hours
 
 
-def _parent_path() -> dict[str, str]:
+@lru_cache(maxsize=4)
+def _parent_for(_stamp, _dir) -> dict[str, str]:
     """Course template GUID -> path template GUID (lower case), for courses that belong to a path."""
     return {r[f"{_COURSES}id"].lower(): r["sb_learningpathtemplateid"]["id"].lower()
             for r in _load(_COURSES) if r.get("sb_learningpathtemplateid")}
