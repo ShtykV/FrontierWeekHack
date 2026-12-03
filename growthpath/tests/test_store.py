@@ -32,11 +32,39 @@ def test_save_load_roundtrip(out):
     assert store.load_idp("cid-1") == {"items": []}
 
 
-def test_save_without_idp(out):
-    store.save_run(_run())
-    assert not (out / "pdp").exists()
+def test_save_without_idp_writes_failed_file_only(out):
+    path = store.save_run(_run())
+    assert path == out / "runs" / "cid-1.failed.json"
+    assert not (out / "pdp").exists() and not (out / "runs" / "cid-1.json").exists()
     assert store.load_idp("cid-1") is None
-    assert store.load_run("cid-1").idp is None
+
+
+def test_failed_run_keeps_last_good_run_and_pdp(out):
+    good = _run(idp={"items": [1]})
+    store.save_run(good)
+    store.save_run(_run())  # failed live attempt
+    assert store.load_run("cid-1") == good
+    assert store.load_idp("cid-1") == {"items": [1]}
+    assert (out / "pdp" / "cid-1.md").read_text(encoding="utf-8") == "# Plan ü"
+    assert (out / "runs" / "cid-1.failed.json").exists()
+    store.save_run(good)  # a later success clears the stale failure
+    assert not (out / "runs" / "cid-1.failed.json").exists()
+
+
+def test_write_is_atomic_no_temp_left(out, monkeypatch):
+    store.save_run(_run(idp={"items": []}))
+    assert not list(out.rglob("*.tmp"))
+    real = store.os.replace
+    calls = []
+    monkeypatch.setattr(store.os, "replace", lambda a, b: (calls.append((str(a), str(b))), real(a, b))[1])
+    store.save_run(_run(idp={"items": []}))
+    assert calls and all(a.endswith(".tmp") for a, _ in calls)
+
+
+def test_load_idp_corrupt_returns_none(out):
+    (out / "pdp").mkdir()
+    (out / "pdp" / "cid-1.json").write_text("{oops", encoding="utf-8")
+    assert store.load_idp("cid-1") is None
 
 
 def test_replay_missing_run():
@@ -45,7 +73,7 @@ def test_replay_missing_run():
 
 
 def _raw(out, cid, mutate):
-    store.save_run(_run())
+    store.save_run(_run(idp={"items": []}))
     p = out / "runs" / f"{cid}.json"
     d = json.loads(p.read_text(encoding="utf-8"))
     mutate(d)

@@ -88,7 +88,7 @@ Run all commands from the repo root. You need Python 3.12 and an Azure login (`a
 
 ## Demo
 
-Live runs call Azure. Each run is saved to `growthpath/output/runs/`.
+Live runs call Azure. Each successful run is saved to `growthpath/output/runs/`. A failed run goes to `<contact_id>.failed.json` and keeps the last good run for Replay.
 
 ```bash
 # Persona 1: gaps toward a senior role, completed course must not be recommended
@@ -131,7 +131,7 @@ Built-in (judge model): groundedness, relevance, coherence, task adherence, tool
 # Live run of all cases, built-ins included, results logged to the Foundry project
 .venv/Scripts/python -m growthpath.evaluation.run_eval
 
-# Replay saved runs, no agent calls
+# Replay saved runs from output/eval/runs, no agent calls
 .venv/Scripts/python -m growthpath.evaluation.run_eval --replay
 
 # Custom evaluators only, no Azure (this is the CI command)
@@ -141,6 +141,7 @@ Built-in (judge model): groundedness, relevance, coherence, task adherence, tool
   --fail-below no_invented_ids=1.0 --fail-below gap_coverage=0.8
 ```
 
+Live evaluation saves its runs to `growthpath/output/eval/runs/<case_id>.json`, never to `output/runs/`, so it does not overwrite the demo runs. Replay reads the same folder (or `--runs-dir`) and reports a run whose target profile differs from the case as a stale run.
 Results go to `growthpath/output/eval/` (`results.json`, `summary.md`).
 Results before and after the guardrails: [submission/eval-before-after.md](../submission/eval-before-after.md).
 
@@ -150,7 +151,7 @@ The workflow `.github/workflows/growthpath-eval.yml` runs on pull requests that 
 It runs the unit tests and then the custom-only replay above.
 `growthpath/output/` is git-ignored, so CI replays the saved runs in `growthpath/evaluation/fixtures/runs/`.
 The gate fails when the mean of `no_invented_ids` is below 1.0 or the mean of `gap_coverage` is below 0.8.
-After a prompt or agent change, run the personas live and copy the new `output/runs/<contact_id>.json` files into the fixtures folder.
+After a prompt or agent change, run the personas live and copy the new `output/runs/<contact_id>.json` files into the fixtures folder as `persona-maya-chen.json`, `persona-daniel-okafor.json` and `persona-sofia-novak.json` (the case ids).
 
 ## Observability
 

@@ -69,7 +69,7 @@ def test_watch_generates_when_no_idp(monkeypatch):
 
     def fake_generate(employee, target=None, *, runner, openai_client=None, **kw):
         seen.append(employee)
-        return PdpRun(contact_id=SOFIA, target_job_profile_id=None)
+        return PdpRun(contact_id=SOFIA, target_job_profile_id=None, idp={"items": []})
 
     monkeypatch.setattr(cert_watch, "generate_pdp", fake_generate)
     runs = cert_watch.watch(runner=Fake(), openai_client=object())
@@ -90,3 +90,34 @@ def test_watch_reinserts_dropped_items_and_uses_renewal_label(out):
     assert "1 existing" in runs[0].errors["cert-watch-merge"]
     assert "RENEWAL_JSON" in f.inputs["learning-curator"]
     assert "GAPS_JSON" not in f.inputs["certification-guardian"]
+
+
+def test_update_forces_contact_id_when_composer_drops_it():
+    sofia = resolve_contact("sofia-novak")["contactid"]
+
+    def runner(client, agent, text, tools):
+        if agent == "pdp-composer":
+            d = {"sb_individualdevelopmentplan": {"statuscode": 1}, "items": list(EXISTING["items"])}
+            return AgentRun(agent, "```json\n" + json.dumps(d) + "\n```", d)
+        return AgentRun(agent, "{}", {"items": []})
+
+    run = cert_watch._update(sofia, EXISTING, [{"contact_id": sofia, "cert_id": "x", "name": "c",
+                                                "status": "expired"}], runner, object())
+    assert run.idp["sb_individualdevelopmentplan"]["sb_contactid"]["id"] == sofia
+    assert not any("sb_contactid" in e for e in run.validation_errors)
+
+
+def test_main_missing_project_string_exit_2(monkeypatch, capsys):
+    monkeypatch.setattr(config, "settings", lambda: {"PROJECT_CONNECTION_STRING": None})
+    monkeypatch.setattr(cert_watch, "_openai_client", lambda: pytest.fail("must not reach Azure"))
+    assert cert_watch.main() == 2
+    assert "PROJECT_CONNECTION_STRING" in capsys.readouterr().out
+
+
+def test_watch_corrupt_pdp_warns_and_generates(out, monkeypatch, capsys):
+    (out / "pdp").mkdir()
+    (out / "pdp" / f"{SOFIA}.json").write_text("{oops", encoding="utf-8")
+    monkeypatch.setattr(cert_watch, "generate_pdp",
+                        lambda *a, **k: PdpRun(contact_id=SOFIA, target_job_profile_id=None, idp={"items": []}))
+    runs = cert_watch.watch(runner=Fake(), openai_client=object())
+    assert len(runs) == 1 and "unreadable" in capsys.readouterr().err

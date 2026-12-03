@@ -2,18 +2,18 @@
 
 import json
 import sys
+from pathlib import Path
 from datetime import date, datetime, timezone
 
 from growthpath import config
-from growthpath.orchestrator import (COMPOSER, CURATOR, GUARDIAN, STAGE_SPANS, PdpRun, _block,
-                                     _markdown, _openai_client, _set_stage_attrs, _tools_for,
+from growthpath.orchestrator import (COMPOSER, CURATOR, GUARDIAN, PdpRun, _block,
+                                     _markdown, _openai_client, _validate,
                                      generate_pdp, guard_learning, normalize_idp, _guard_attrs,
-                                     budget_check, make_stage)
+                                     budget_check, make_stage, missing_env_message)
 from growthpath import budget
 from growthpath.runtime import run_agent
 from growthpath.tools import _load, get_employee_certificates, get_idp_template, resolve_contact
 from growthpath.tracing import current_trace_id, setup_tracing, stage_span
-from growthpath.validation import validate_idp_draft
 
 
 ITEM_ID = "sb_individualdevelopmentplanitemid"
@@ -28,7 +28,7 @@ def scan(as_of: date = config.AS_OF_DATE) -> list[dict]:
             if not cert.get("expires"):
                 continue
             days = (date.fromisoformat(cert["expires"]) - as_of).days
-            if days < 0 or days <= config.EXPIRY_WINDOW_DAYS:
+            if days <= config.EXPIRY_WINDOW_DAYS:
                 rows.append({"contact_id": c["contactid"], "slug": c["x_slug"],
                              "cert_id": cert["certificate_id"], "name": cert["name"],
                              "issuer": cert.get("issuer"), "expires_on": cert["expires"],
@@ -74,7 +74,7 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
             parts.append(_block("STAGE_ERRORS", dict(run.errors)))
         composed = stage(COMPOSER, "\n".join(parts), **_guard_attrs(guard))
         if composed is not None:
-            run.idp = normalize_idp(composed.data, existing=existing)
+            run.idp = normalize_idp(composed.data, existing=existing, contact=contact)
             have = {i.get(ITEM_ID) for i in run.idp.get("items") or [] if isinstance(i, dict)}
             lost = [i for i in existing.get("items") or [] if i.get(ITEM_ID) not in have]
             if lost:  # code-level guarantee: existing items always survive an update
@@ -84,7 +84,7 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
             budget_check(run, guard)
             root.set_attribute("growthpath.merged_items", len(lost))
             run.markdown = _markdown(composed.text)
-            run.validation_errors = validate_idp_draft(run.idp, cid)
+            run.validation_errors = _validate(run.idp, cid)
             root.set_attribute("growthpath.validation_error_count", len(run.validation_errors))
     return run
 
@@ -96,6 +96,8 @@ def watch(runner=run_agent, openai_client=None) -> list[PdpRun]:
     runs = []
     for cid in dict.fromkeys(r["contact_id"] for r in rows):
         existing = store.load_idp(cid)
+        if existing is None and (Path(config.OUTPUT_DIR) / "pdp" / f"{cid}.json").exists():
+            print(f"WARNING: saved plan for {cid} is unreadable; generating a new plan.", file=sys.stderr)
         if existing is None:
             run = generate_pdp(cid, runner=runner, openai_client=client)
         else:
@@ -108,12 +110,20 @@ def watch(runner=run_agent, openai_client=None) -> list[PdpRun]:
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    problem = missing_env_message()
+    if problem:
+        print(f"ERROR: {problem}")
+        return 2
     setup_tracing()
     rows = scan()
     print(f"Certificate scan as of {config.AS_OF_DATE} (window {config.EXPIRY_WINDOW_DAYS} days)")
     for r in rows:
         print(f"- {r['slug']:<14} {r['name']:<28} {r['status']:<9} days_left={r['days_left']}")
-    runs = watch()
+    try:
+        runs = watch()
+    except Exception as exc:
+        print(f"ERROR: {type(exc).__name__}: {exc}")
+        return 1
     for run in runs:
         slug = resolve_contact(run.contact_id)["x_slug"]
         if run.idp is None:

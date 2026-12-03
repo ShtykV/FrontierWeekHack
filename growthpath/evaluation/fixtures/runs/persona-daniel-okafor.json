@@ -1,6 +1,6 @@
 {
   "contact_id": "b8b18b85-37e1-5348-9a3c-d0a47a1533fd",
-  "target_job_profile_id": null,
+  "target_job_profile_id": "data-engineer",
   "stages": {
     "skills-gap-analyst": {
       "agent": "skills-gap-analyst",

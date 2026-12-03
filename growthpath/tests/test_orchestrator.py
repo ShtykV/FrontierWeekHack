@@ -290,3 +290,54 @@ def test_guardrail_json_reaches_composer():
     f = Fake()
     generate_pdp("maya-chen", runner=f, parallel=False, openai_client=object())
     assert "GUARDRAIL_JSON" in f.inputs["pdp-composer"]
+
+
+NO_ENV = {"PROJECT_CONNECTION_STRING": None, "APPLICATIONINSIGHTS_CONNECTION_STRING": None}
+
+
+def test_cli_missing_project_string_exit_2(monkeypatch, capsys):
+    from growthpath import config
+    monkeypatch.setattr(config, "settings", lambda: NO_ENV)
+    monkeypatch.setattr(orchestrator, "_openai_client", lambda: pytest.fail("must not reach Azure"))
+    assert orchestrator.main(["--employee", "maya-chen"]) == 2
+    assert "PROJECT_CONNECTION_STRING" in capsys.readouterr().out
+
+
+def test_cli_unexpected_error_is_message_not_traceback(monkeypatch, capsys):
+    from growthpath import config
+    monkeypatch.setattr(config, "settings", lambda: {**NO_ENV, "PROJECT_CONNECTION_STRING": "x"})
+    monkeypatch.setattr(orchestrator, "setup_tracing", lambda: None)
+
+    def boom(*a, **k):
+        raise RuntimeError("auth expired")
+    monkeypatch.setattr(orchestrator, "generate_pdp", boom)
+    assert orchestrator.main(["--employee", "maya-chen"]) == 1
+    assert "ERROR: RuntimeError: auth expired" in capsys.readouterr().out
+
+
+def test_gap_output_with_unexpected_shape_is_a_stage_error():
+    f = Fake(gap={"gaps": ["system design", "sql"]})
+    run = generate_pdp("maya-chen", runner=f, parallel=False, openai_client=object())
+    assert "skills-gap-analyst" in run.errors and "unexpected output shape" in run.errors["skills-gap-analyst"]
+    assert run.idp is None and f.calls == ["skills-gap-analyst"]
+
+
+def test_non_dict_curator_items_do_not_crash():
+    class F(Fake):
+        def __call__(self, client, agent, text, tools):
+            if agent == "learning-curator":
+                return AgentRun(agent, "{}", {"items": ["junk", 5]})
+            return super().__call__(client, agent, text, tools)
+    run = generate_pdp("maya-chen", runner=F(), parallel=False, openai_client=object())
+    assert run.idp is not None
+
+
+def test_normalize_forces_contact_id_with_contact_param():
+    contact = resolve_contact("maya-chen")
+    draft = {"sb_individualdevelopmentplan": {}, "items": []}
+    out = orchestrator.normalize_idp(draft, contact=contact)
+    ref = out["sb_individualdevelopmentplan"]["sb_contactid"]
+    assert ref["id"] == contact["contactid"] and ref["logicalname"] == "contact"
+    draft = {"sb_individualdevelopmentplan": {"sb_contactid": {"id": "wrong"}}, "items": []}
+    out = orchestrator.normalize_idp(draft, contact=contact)
+    assert out["sb_individualdevelopmentplan"]["sb_contactid"]["id"] == contact["contactid"]

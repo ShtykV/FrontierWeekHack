@@ -1,6 +1,7 @@
 """Run persistence: save live PdpRuns to output/ and load them back for replay."""
 
 import json
+import os
 from dataclasses import asdict, fields
 from pathlib import Path
 
@@ -11,19 +12,30 @@ from growthpath.tools import resolve_contact
 
 
 def _write(path: Path, text: str) -> None:
+    """Atomic write: temp file in the same folder, then os.replace."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8")
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
 
 
 def save_run(run: PdpRun) -> Path:
-    """Write output/runs/<id>.json (always) and output/pdp/<id>.json + .md (when idp exists)."""
+    """Save a run. A run with a plan writes output/runs/<id>.json and output/pdp/<id>.json + .md.
+
+    A failed run (no idp) goes to output/runs/<id>.failed.json only: the last good run and the plan
+    stay untouched, so Replay keeps working after a failed live attempt.
+    """
     out = Path(config.OUTPUT_DIR)
+    text = json.dumps(asdict(run), ensure_ascii=False, indent=2)
+    if run.idp is None:
+        path = out / "runs" / f"{run.contact_id}.failed.json"
+        _write(path, text)
+        return path
     path = out / "runs" / f"{run.contact_id}.json"
-    _write(path, json.dumps(asdict(run), ensure_ascii=False, indent=2))
-    if run.idp is not None:
-        _write(out / "pdp" / f"{run.contact_id}.json",
-               json.dumps(run.idp, ensure_ascii=False, indent=2))
-        _write(out / "pdp" / f"{run.contact_id}.md", run.markdown)
+    _write(out / "pdp" / f"{run.contact_id}.json", json.dumps(run.idp, ensure_ascii=False, indent=2))
+    _write(out / "pdp" / f"{run.contact_id}.md", run.markdown)
+    _write(path, text)
+    (out / "runs" / f"{run.contact_id}.failed.json").unlink(missing_ok=True)
     return path
 
 
@@ -56,4 +68,10 @@ def load_run(contact_id: str) -> PdpRun:
 
 def load_idp(contact_id: str) -> dict | None:
     path = Path(config.OUTPUT_DIR) / "pdp" / f"{contact_id}.json"
-    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return None  # corrupt plan file: the caller warns and starts a fresh plan
+    return data if isinstance(data, dict) else None

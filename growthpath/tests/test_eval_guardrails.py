@@ -233,7 +233,24 @@ def test_guard_dedupes_shared_shortest_and_skips_unknown_ids():
     p = _cid("sb_learningpathtemplate", "data-engineering-path")
     ghost = "00000000-0000-4000-8000-0000000000aa"
     gaps = [{"skill": "g1", "priority": "high"}, {"skill": "g2", "priority": "high"}]
-    learning, _ = orchestrator.guard_learning(
+    learning, report = orchestrator.guard_learning(
         cid, {"items": [_item("g1", p), _item("g2", p), _item("g2", ghost)]}, gaps)
     assert [i["item_id"] for i in learning["items"]].count(p) == 1
-    assert ghost not in [i["item_id"] for i in learning["items"][:1]]
+    assert ghost not in [i["item_id"] for i in learning["items"]]
+    assert report["dropped_unknown"] == [ghost]
+
+
+def test_guard_drops_unknown_id_even_when_it_is_the_only_option():
+    cid = resolve_contact("maya-chen")["contactid"]
+    ghost = "00000000-0000-4000-8000-0000000000aa"
+    learning, report = orchestrator.guard_learning(
+        cid, {"items": [_item("g1", ghost)]}, [{"skill": "g1", "priority": "high"}])
+    assert learning["items"] == []
+    assert report["dropped_unknown"] == [ghost]
+
+
+def test_guard_survives_odd_shapes():
+    cid = resolve_contact("maya-chen")["contactid"]
+    learning, report = orchestrator.guard_learning(cid, {"items": ["x", 3, None]}, ["not-a-dict"])
+    assert learning["items"] == [] and report["dropped_unknown"] == []
+    assert orchestrator.guard_learning(cid, "junk", [])[0]["items"] == []

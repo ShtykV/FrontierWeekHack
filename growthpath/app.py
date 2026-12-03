@@ -28,8 +28,11 @@ def _tracing() -> bool:
 
 
 def _generate_live(employee: str, target: str | None):
-    from growthpath.orchestrator import generate_pdp
+    from growthpath.orchestrator import generate_pdp, missing_env_message
     from growthpath.store import save_run
+    problem = missing_env_message()
+    if problem:
+        raise ValueError(problem)  # shown with st.error by the caller
     _tracing()
     with st.spinner("Running 5 agents (" + " → ".join(STAGE_ORDER) + "). This takes 1-2 minutes..."):
         run = generate_pdp(employee, target)
@@ -112,11 +115,12 @@ def _watch_tab(live: bool) -> None:
     if st.button("Run watch", key="run_watch", disabled=not rows or not live, help=WATCH_HELP):
         with st.spinner("Updating IDPs for affected employees..."):
             try:
+                from growthpath.orchestrator import missing_env_message
+                problem = missing_env_message()
+                if problem:
+                    raise ValueError(problem)
                 _tracing()
-                from growthpath.store import save_run
                 runs = cert_watch.watch()
-                for r in runs:
-                    save_run(r)
                 st.session_state["watch_runs"] = runs
             except Exception as exc:
                 st.error(f"Watch failed: {exc}")

@@ -2,8 +2,9 @@
 
     python -m growthpath.evaluation.run_eval [--replay] [--cases id,id | --limit N]
 
-Live mode runs the five-agent pipeline per dataset row (and saves each run); --replay reads the
-saved runs (no agent calls). Results go to output/eval/results.json and output/eval/summary.md and,
+Live mode runs the five-agent pipeline per dataset row and saves each run to
+output/eval/runs/<case_id>.json (never to output/runs, which holds the demo runs); --replay reads those
+runs (or --runs-dir) without agent calls. A saved run for a different target profile is reported as stale. Results go to output/eval/results.json and output/eval/summary.md and,
 when possible, to the Foundry project so they show in the portal.
 """
 
@@ -13,6 +14,7 @@ import argparse
 import dataclasses
 import json
 import math
+import os
 import sys
 from pathlib import Path
 from urllib.parse import urlparse
@@ -28,39 +30,52 @@ BINARY = {"no_invented_ids", "within_time_budget", "no_completed_recommended", "
 
 
 # ---------------------------------------------------------------- runs
+def default_runs_dir() -> Path:
+    return Path(config.OUTPUT_DIR) / "eval" / "runs"
+
+
+def _target(value) -> str | None:
+    return str(value) if value else None
+
+
 def run_case(case: dict, *, replay: bool, runs_dir: Path | None = None) -> dict:
     """Return the PdpRun for a case as a dict, or {"idp": None, "error": ...} when it failed.
 
-    With runs_dir (replay only) the saved run is read from <runs_dir>/<contact_id>.json."""
+    Runs live in <runs_dir>/<case_id>.json (default output/eval/runs). Live mode writes there; replay
+    reads from there. A saved run whose target profile differs from the case is a stale run:
+    it comes back as an error row with "stale": True and is never scored as a pass."""
     from growthpath.tools import resolve_contact
 
+    runs_dir = Path(runs_dir) if runs_dir is not None else default_runs_dir()
+    path = runs_dir / f"{case['case_id']}.json"
     try:
         contact_id = resolve_contact(case["employee"])["contactid"]  # no agent call for unknown employees
-        if replay and runs_dir is not None:
-            path = Path(runs_dir) / f"{contact_id}.json"
+        if replay:
             if not path.exists():
-                raise FileNotFoundError(f"No saved run for {contact_id} in {runs_dir}")
+                raise FileNotFoundError(f"No saved run for case {case['case_id']} in {runs_dir}. Run live first.")
             out = json.loads(path.read_text(encoding="utf-8"))
+            want, got = _target(case.get("target_job_profile")), _target(out.get("target_job_profile_id"))
+            if want != got:
+                return {"idp": None, "stale": True,
+                        "error": f"stale run: saved target {got!r} differs from case target {want!r}"}
             out["error"] = None
             return out
-        if replay:
-            from growthpath.store import load_run  # lazy: store.py is a separate module
-            run = load_run(contact_id)
-        else:
-            from growthpath.orchestrator import generate_pdp
-            run = generate_pdp(case["employee"], case.get("target_job_profile"))
-            try:
-                from growthpath.store import save_run
-                save_run(run)
-            except Exception as exc:  # saving is a convenience for --replay
-                print(f"  (could not save run: {exc})", file=sys.stderr)
+        from growthpath.orchestrator import generate_pdp
+        run = generate_pdp(case["employee"], case.get("target_job_profile"))
+        out = dataclasses.asdict(run)
+        try:
+            runs_dir.mkdir(parents=True, exist_ok=True)
+            tmp = path.with_name(path.name + ".tmp")
+            tmp.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+            os.replace(tmp, path)
+        except Exception as exc:  # saving is a convenience for --replay
+            print(f"  (could not save run: {exc})", file=sys.stderr)
+        out["error"] = None
+        return out
     except (LookupError, FileNotFoundError) as exc:
         return {"idp": None, "error": str(exc)}
     except Exception as exc:
         return {"idp": None, "error": f"{type(exc).__name__}: {exc}"}
-    out = dataclasses.asdict(run)
-    out["error"] = None
-    return out
 
 
 def _stage(run: dict, name: str) -> dict:
@@ -189,7 +204,7 @@ def failures(per_case: dict[str, dict]) -> dict[str, list[str]]:
             v = _num(r.get(m))
             if v is None:
                 continue
-            if (m in BINARY and v < 1) or (m not in BINARY and v < 1):
+            if v < 1:
                 extra = {"no_invented_ids": "unknown_ids", "gap_coverage": "missing_gap_skills",
                          "cert_coverage": "missing_cert_actions", "no_completed_recommended": "recommended"}.get(m)
                 detail = f" {r.get(extra)}" if extra and r.get(extra) else ""
@@ -251,7 +266,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--replay", action="store_true", help="use saved runs instead of running live")
     ap.add_argument("--cases", help="comma-separated case_ids to run")
     ap.add_argument("--limit", type=int, help="run only the first N dataset rows")
-    ap.add_argument("--runs-dir", type=Path, help="replay saved runs from this folder (default: output/runs)")
+    ap.add_argument("--runs-dir", type=Path, help="read/write runs in this folder (default: output/eval/runs)")
     ap.add_argument("--custom-only", action="store_true",
                     help="run only the code evaluators (no Azure, no judge model)")
     ap.add_argument("--fail-below", action="append", default=[], metavar="METRIC=MIN",
@@ -270,15 +285,24 @@ def main(argv: list[str] | None = None) -> int:
     cases = select(load_dataset(), args.cases, args.limit)
     out_dir = config.OUTPUT_DIR / "eval"
     out_dir.mkdir(parents=True, exist_ok=True)
-    rows = []
+    if not args.replay and not args.custom_only:
+        from growthpath.tracing import setup_tracing
+        setup_tracing()  # live eval runs carry a trace id like the demo runs
+    rows, stale = [], []
     for case in cases:
         print(f"[{case['case_id']}] {'replay' if args.replay else 'live'} ...", flush=True)
-        rows.append(build_row(case, run_case(case, replay=args.replay, runs_dir=args.runs_dir)))
+        run = run_case(case, replay=args.replay, runs_dir=args.runs_dir)
+        if run.get("stale"):
+            stale.append(case["case_id"])
+            print(f"  STALE: {run['error']}", file=sys.stderr)
+        rows.append(build_row(case, run))
     data_path = out_dir / "eval_input.jsonl"
     data_path.write_text("\n".join(json.dumps(r, ensure_ascii=False, default=str) for r in rows) + "\n",
                          encoding="utf-8")
 
     notes: list[str] = []
+    if stale:
+        notes.append(f"Stale runs (target differs from the case, scored as failed): {', '.join(stale)}")
     if args.custom_only:
         custom = {n: cls() for n, cls in CUSTOM_EVALUATORS.items()}
         result = {"rows": [{"inputs.case_id": r["case_id"],
@@ -292,7 +316,7 @@ def main(argv: list[str] | None = None) -> int:
     mean, bad = means(per_case), failures(per_case)
     (out_dir / "results.json").write_text(json.dumps(
         {"mode": "replay" if args.replay else "live", "cases": [c["case_id"] for c in cases], "means": mean,
-         "failed_cases": bad, "per_case": per_case, "metrics": result.get("metrics"),
+         "failed_cases": bad, "stale_cases": stale, "per_case": per_case, "metrics": result.get("metrics"),
          "studio_url": result.get("studio_url"), "notes": notes}, ensure_ascii=False, indent=2, default=str),
         encoding="utf-8")
     write_summary(out_dir / "summary.md", mean, bad, len(cases), notes)

@@ -1,5 +1,6 @@
 """Tracing helpers: Azure Monitor export plus per-stage spans."""
 
+import sys
 from contextlib import contextmanager
 
 from opentelemetry import trace
@@ -18,6 +19,10 @@ def setup_tracing(enable_azure: bool = True) -> None:
     if _configured or not enable_azure:
         return
     conn = settings()["APPLICATIONINSIGHTS_CONNECTION_STRING"]
+    if not conn:
+        print("WARNING: APPLICATIONINSIGHTS_CONNECTION_STRING is not set (see growthpath/.env). "
+              "Azure Monitor export is off; local spans still work.", file=sys.stderr)
+        return
     from azure.ai.projects.telemetry import AIProjectInstrumentor
 
     AIProjectInstrumentor().instrument()

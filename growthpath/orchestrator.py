@@ -74,8 +74,11 @@ def _set_stage_attrs(span, run: AgentRun) -> None:
 PLAN_ID, ITEM_ID = "sb_individualdevelopmentplanid", "sb_individualdevelopmentplanitemid"
 
 
-def normalize_idp(idp: dict, *, existing: dict | None = None, _count: list | None = None) -> dict:
-    """Return a copy of an IDP draft where dates, ids and status codes are owned by code."""
+def normalize_idp(idp: dict, *, existing: dict | None = None, contact: dict | None = None,
+                  _count: list | None = None) -> dict:
+    """Return a copy of an IDP draft where dates, ids, status codes and the contact lookup are owned by code.
+
+    With contact (the resolved contact row) sb_contactid.id is forced to that contact."""
     out = copy.deepcopy(idp)
     changed = 0
 
@@ -104,6 +107,13 @@ def normalize_idp(idp: dict, *, existing: dict | None = None, _count: list | Non
         put(plan, PLAN_ID, old_plan[PLAN_ID])
     elif not usable(plan.get(PLAN_ID)):
         put(plan, PLAN_ID, str(uuid.uuid4()))
+
+    if contact is not None:
+        ref = plan.get("sb_contactid")
+        if not isinstance(ref, dict):
+            ref = plan["sb_contactid"] = {"logicalname": "contact", "name": contact.get("fullname")}
+            changed += 1
+        put(ref, "id", contact["contactid"])
 
     existing_status = {i.get(ITEM_ID): i.get("statuscode")
                        for i in (existing or {}).get("items") or [] if isinstance(i, dict)}
@@ -150,7 +160,13 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict],
     plan (cert watch): their hours count against the budget. Returns (filtered learning, report).
     """
     base = [str(b).lower() for b in base_ids or []]
-    items = [i for i in (learning or {}).get("items") or [] if isinstance(i, dict)]
+    learning = learning if isinstance(learning, dict) else {}
+    gaps = [g for g in gaps or [] if isinstance(g, dict)]
+    raw = learning.get("items") if isinstance(learning.get("items"), list) else []
+    known = {k.lower() for k in known_ids()}
+    dropped_unknown = [i.get("item_id") for i in raw
+                       if isinstance(i, dict) and str(i.get("item_id")).lower() not in known]
+    items = [i for i in raw if isinstance(i, dict) and str(i.get("item_id")).lower() in known]
     limit = budget.horizon_budget(contact_id)
     done = {h["template_id"].lower() for h in _history(resolve_contact(contact_id))
             if h["status"] == "Completed"}
@@ -158,7 +174,7 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict],
     live = [i for i in items if str(i.get("item_id")).lower() not in done]
 
     rank: dict[str, int] = {}
-    for g in gaps or []:
+    for g in gaps:
         for key in (g.get("skill"), g.get("skill_id")):
             if key:
                 rank.setdefault(str(key).lower(), _PRIORITY_RANK.get(g.get("priority"), 2))
@@ -177,8 +193,7 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict],
         if rank.get(gap, 2) != 0:
             continue
         options = [i for i in ordered if str(i.get("gap_skill")).lower() == gap]
-        known = [i for i in options if budget.item_hours(i.get("item_id")) > 0]  # unknown id = 0 h: last resort
-        best = min(known or options, key=lambda i: budget.item_hours(i.get("item_id")))
+        best = min(options, key=lambda i: budget.item_hours(i.get("item_id")))
         if str(best.get("item_id")).lower() in {str(k).lower() for k in kept_ids}:
             continue  # already kept for another high gap
         kept_items.append(best)
@@ -198,8 +213,9 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict],
             dropped_over.append(iid)
     kept_items.sort(key=lambda i: next(n for n, o in enumerate(ordered) if o is i))
     total = budget.plan_hours(base + kept_ids)
-    out = {**(learning or {}), "items": kept_items}
-    report = {"dropped_completed": dropped_completed, "dropped_over_budget": dropped_over,
+    out = {**learning, "items": kept_items}
+    report = {"dropped_completed": dropped_completed, "dropped_unknown": dropped_unknown,
+              "dropped_over_budget": dropped_over,
               "kept_hours": round(total - base_hours, 1), "budget_hours": max(0.0, round(limit - base_hours, 1)),
               "over_budget": total > limit}
     if base:
@@ -209,6 +225,7 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict],
 
 def _guard_attrs(report: dict) -> dict:
     return {"dropped_completed": len(report["dropped_completed"]),
+            "dropped_unknown": len(report["dropped_unknown"]),
             "dropped_over_budget": len(report["dropped_over_budget"]),
             "kept_hours": report["kept_hours"], "budget_hours": report["budget_hours"],
             "over_budget": report["over_budget"]}
@@ -238,6 +255,33 @@ def make_stage(run: PdpRun, runner, client, cid: str):
             return result
 
     return stage
+
+
+def _validate(idp: dict, cid: str) -> list[str]:
+    """validate_idp_draft that reports an unexpected draft shape as a validation error, not a traceback."""
+    try:
+        return validate_idp_draft(idp, cid)
+    except Exception as exc:
+        return [f"validation could not run: unexpected plan shape ({type(exc).__name__}: {exc})"]
+
+
+def check_gap_data(run: PdpRun, name: str, data) -> list[dict] | None:
+    """The gap list of the analyst output, or None (stage error recorded) when the shape is unexpected."""
+    gaps = data.get("gaps") if isinstance(data, dict) else None
+    gaps = [] if gaps is None else gaps
+    if not isinstance(gaps, list) or not all(isinstance(g, dict) for g in gaps):
+        run.errors[name] = f"Stage '{name}' failed: unexpected output shape (gaps must be a list of objects)"
+        run.stages[name] = None
+        return None
+    return gaps
+
+
+def missing_env_message() -> str | None:
+    """A clear message when PROJECT_CONNECTION_STRING is not set, else None."""
+    if config.settings().get("PROJECT_CONNECTION_STRING"):
+        return None
+    return ("PROJECT_CONNECTION_STRING is not set. Set it in growthpath/.env, "
+            "or use --replay / Replay mode (no Azure).")
 
 
 def budget_check(run: PdpRun, guard: dict) -> None:
@@ -276,7 +320,9 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
         gap = stage(GAP, "\n".join(base))
         if gap is None:
             return run
-        gaps = gap.data.get("gaps") or []
+        gaps = check_gap_data(run, GAP, gap.data)
+        if gaps is None:
+            return run
         root.set_attribute("growthpath.gap_count", len(gaps))
         with_gaps = "\n".join(base + [_block("GAPS_JSON", gap.data)])
 
@@ -316,18 +362,10 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
             return run
 
         counter: list[int] = []
-        run.idp = normalize_idp(composed.data, _count=counter)
-        plan = run.idp["sb_individualdevelopmentplan"]
-        contact_ref = plan.get("sb_contactid")
-        if not isinstance(contact_ref, dict):
-            contact_ref = plan["sb_contactid"] = {"logicalname": "contact", "name": contact.get("fullname")}
-            counter[0] += 1
-        if contact_ref.get("id") != cid:
-            contact_ref["id"] = cid
-            counter[0] += 1
+        run.idp = normalize_idp(composed.data, contact=contact, _count=counter)
         root.set_attribute("growthpath.normalized_fields", counter[0])
         run.markdown = _markdown(composed.text)
-        run.validation_errors = validate_idp_draft(run.idp, cid)
+        run.validation_errors = _validate(run.idp, cid)
         budget_check(run, guard)
         root.set_attribute("growthpath.item_count", len(run.idp.get("items") or []))
         root.set_attribute("growthpath.validation_error_count", len(run.validation_errors))
@@ -390,9 +428,19 @@ def main(argv: list[str] | None = None) -> int:
             print(exc)
             return 2
     else:
-        setup_tracing()
-        run = generate_pdp(args.employee, args.target, parallel=not args.sequential)
-        store.save_run(run)
+        problem = missing_env_message()
+        if problem:
+            print(f"ERROR: {problem}")
+            return 2
+        try:
+            setup_tracing()
+            run = generate_pdp(args.employee, args.target, parallel=not args.sequential)
+        except Exception as exc:
+            print(f"ERROR: {type(exc).__name__}: {exc}")
+            return 1
+        path = store.save_run(run)
+        if run.idp is None:
+            print(f"Failed run saved to {path}. The last good run is unchanged.")
     _print_run(run)
     return 0 if run.idp is not None else 1
 

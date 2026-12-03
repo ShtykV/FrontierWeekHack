@@ -1,6 +1,6 @@
 {
   "contact_id": "1c8edd8a-fca3-56fe-baa4-8c25164d19d8",
-  "target_job_profile_id": null,
+  "target_job_profile_id": "senior-backend-engineer",
   "stages": {
     "skills-gap-analyst": {
       "agent": "skills-gap-analyst",
