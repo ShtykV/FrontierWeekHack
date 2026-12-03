@@ -1,0 +1,126 @@
+"""Proactive flow: certificates that expire within the window (or already expired) update the IDP."""
+
+import json
+import sys
+from datetime import date, datetime, timezone
+
+from growthpath import config
+from growthpath.orchestrator import (COMPOSER, CURATOR, GUARDIAN, STAGE_SPANS, PdpRun, _block,
+                                     _markdown, _openai_client, _set_stage_attrs, _tools_for,
+                                     generate_pdp)
+from growthpath.runtime import StageError, run_agent
+from growthpath.tools import _load, get_employee_certificates, get_idp_template, resolve_contact
+from growthpath.tracing import current_trace_id, setup_tracing, stage_span
+from growthpath.validation import validate_idp_draft
+
+
+def scan(as_of: date = config.AS_OF_DATE) -> list[dict]:
+    """Expiring (0..window days) or expired certificates of every employee."""
+    rows = []
+    for c in _load("contact"):
+        certs = json.loads(get_employee_certificates(c["x_slug"])).get("certificates", [])
+        for cert in certs:
+            if not cert.get("expires"):
+                continue
+            days = (date.fromisoformat(cert["expires"]) - as_of).days
+            if days < 0 or days <= config.EXPIRY_WINDOW_DAYS:
+                rows.append({"contact_id": c["contactid"], "slug": c["x_slug"],
+                             "cert_id": cert["certificate_id"], "name": cert["name"],
+                             "status": "expired" if days < 0 else "expiring", "days_left": days})
+    return rows
+
+
+def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRun:
+    contact = resolve_contact(cid)
+    run = PdpRun(contact_id=cid, target_job_profile_id=None,
+                 created_at=datetime.now(timezone.utc).isoformat())
+
+    def stage(name: str, text: str):
+        with stage_span(STAGE_SPANS[name], employee=cid) as span:
+            try:
+                result = runner(client, name, text, _tools_for(name))
+            except StageError as exc:
+                run.errors[name] = str(exc)
+                result = None
+            except Exception as exc:
+                run.errors[name] = f"Stage '{name}' failed: {type(exc).__name__}: {exc}"
+                result = None
+            if result is None:
+                span.set_attribute("growthpath.error", run.errors[name])
+            else:
+                _set_stage_attrs(span, result)
+            run.stages[name] = result
+            return result
+
+    with stage_span("cert_watch", employee=cid, certificates=len(rows)) as root:
+        run.trace_id = current_trace_id()
+        base = [_block("EMPLOYEE_ID", cid), _block("TARGET_JOB_PROFILE_ID", "none")]
+        guardian = stage(GUARDIAN, "\n".join(base))
+        names = sorted({r.get("name") or r["cert_id"] for r in rows})
+        curator = stage(CURATOR, "\n".join(base + [
+            _block("GAPS_JSON", {"gaps": [], "renewal_certificates": rows}),
+            "TASK: no skill gaps. Use file search on the learning library to find preparation "
+            f"material for these certificate renewals: {', '.join(names)}. Return an empty "
+            "items list when the library has nothing."]))
+        profile_id = (contact.get("sb_jobprofileid") or {}).get("id")
+        template = get_idp_template(profile_id) if profile_id else json.dumps(
+            {"error": "no job profile for template"})
+        parts = base + [
+            "MODE: UPDATE",
+            _block("EXISTING_IDP", existing),
+            _block("CERTIFICATIONS_JSON", guardian.data if guardian else {}),
+            _block("LEARNING_JSON", curator.data if curator else {}),
+            _block("IDP_TEMPLATE_JSON", template),
+            _block("AS_OF_DATE", config.AS_OF_DATE.isoformat()),
+            "RULE: keep every existing item unchanged; add or update only certification-renewal items.",
+        ]
+        if run.errors:
+            parts.append(_block("STAGE_ERRORS", dict(run.errors)))
+        composed = stage(COMPOSER, "\n".join(parts))
+        if composed is not None:
+            run.idp = composed.data
+            run.markdown = _markdown(composed.text)
+            run.validation_errors = validate_idp_draft(composed.data, cid)
+            root.set_attribute("growthpath.validation_error_count", len(run.validation_errors))
+    return run
+
+
+def watch(runner=run_agent, openai_client=None) -> list[PdpRun]:
+    from growthpath import store  # late import: store imports PdpRun from orchestrator
+    rows = scan()
+    client = openai_client if openai_client is not None else (_openai_client() if rows else None)
+    runs = []
+    for cid in dict.fromkeys(r["contact_id"] for r in rows):
+        existing = store.load_idp(cid)
+        if existing is None:
+            run = generate_pdp(cid, runner=runner, openai_client=client)
+        else:
+            run = _update(cid, existing, [r for r in rows if r["contact_id"] == cid], runner, client)
+        store.save_run(run)
+        runs.append(run)
+    return runs
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    setup_tracing()
+    rows = scan()
+    print(f"Certificate scan as of {config.AS_OF_DATE} (window {config.EXPIRY_WINDOW_DAYS} days)")
+    for r in rows:
+        print(f"- {r['slug']:<14} {r['name']:<28} {r['status']:<9} days_left={r['days_left']}")
+    runs = watch()
+    for run in runs:
+        slug = resolve_contact(run.contact_id)["x_slug"]
+        if run.idp is None:
+            state = "no plan produced"
+        else:
+            state = "FAILED: " + "; ".join(run.validation_errors) if run.validation_errors else "OK"
+        print(f"{slug}: validation {state} | trace {run.trace_id}")
+        for n, e in run.errors.items():
+            print(f"  ERROR {n}: {e}")
+    return 0 if all(r.idp is not None for r in runs) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
