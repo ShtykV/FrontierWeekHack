@@ -99,11 +99,22 @@ def test_cli_unknown_employee_exit_2(capsys):
     assert "employee not found" in capsys.readouterr().out
 
 
-def test_parallel_stages_share_trace(monkeypatch):
+def _local_tracer(monkeypatch):
     from opentelemetry import trace
     from opentelemetry.sdk.trace import TracerProvider
+    from opentelemetry.sdk.trace.export import SimpleSpanProcessor
+    from opentelemetry.sdk.trace.export.in_memory_span_exporter import InMemorySpanExporter
+    exporter = InMemorySpanExporter()
+    provider = TracerProvider()
+    provider.add_span_processor(SimpleSpanProcessor(exporter))
+    monkeypatch.setattr(trace, "get_tracer", lambda *a, **k: provider.get_tracer("test"))
+    return exporter
+
+
+def test_parallel_stages_share_trace(monkeypatch):
+    from opentelemetry import trace
+    exporter = _local_tracer(monkeypatch)
     seen = {}
-    trace.set_tracer_provider(TracerProvider())
 
     def runner(client, agent, text, tools):
         seen[agent] = trace.get_current_span().get_span_context().trace_id
@@ -112,3 +123,12 @@ def test_parallel_stages_share_trace(monkeypatch):
     generate_pdp("maya-chen", runner=runner, openai_client=object())
     assert len({seen[a] for a in ("learning-curator", "mentor-matcher", "certification-guardian")}) == 1
     assert seen["learning-curator"] == seen["skills-gap-analyst"] != 0
+    assert {s.context.trace_id for s in exporter.get_finished_spans()} == {seen["learning-curator"]}
+
+
+def test_stage_span_names(monkeypatch):
+    exporter = _local_tracer(monkeypatch)
+    generate_pdp("maya-chen", runner=Fake(), openai_client=object())
+    names = {s.name for s in exporter.get_finished_spans()}
+    assert names == {"pdp.generate", "pdp.gap_analysis", "pdp.curation", "pdp.mentor_match",
+                     "pdp.cert_check", "pdp.compose"}

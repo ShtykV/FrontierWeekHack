@@ -27,6 +27,8 @@ AGENT_TOOLS = {
     GUARDIAN: ("get_employee_certificates", "get_certification_requirements"),
     COMPOSER: (),
 }
+STAGE_SPANS = {GAP: "gap_analysis", CURATOR: "curation", MENTOR: "mentor_match",
+               GUARDIAN: "cert_check", COMPOSER: "compose"}
 _FENCE_RE = re.compile(r"```json\s*.*?```", re.DOTALL | re.IGNORECASE)
 
 
@@ -84,7 +86,7 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
     client = openai_client if openai_client is not None else _openai_client()
 
     def stage(name: str, input_text: str, **attrs) -> AgentRun | None:
-        with stage_span(name, employee=cid, **attrs) as span:
+        with stage_span(STAGE_SPANS[name], employee=cid, **attrs) as span:
             try:
                 result = runner(client, name, input_text, _tools_for(name))
             except StageError as exc:
