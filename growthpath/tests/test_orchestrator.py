@@ -182,3 +182,64 @@ def test_cli_replay_corrupt_run_exit_2(monkeypatch, tmp_path, capsys):
     (tmp_path / "runs" / f"{cid}.json").write_text("{bad", encoding="utf-8")
     assert orchestrator.main(["--employee", "maya-chen", "--replay"]) == 2
     assert "run live again" in capsys.readouterr().out
+
+
+# ---- normalize_idp
+
+def _draft(cid, items=None, end="2027-03-01"):
+    return {"sb_individualdevelopmentplan": {
+        "statuscode": 2, "sb_startdate": "2026-12-03", "sb_enddate": end,
+        "sb_contactid": {"id": cid, "logicalname": "contact", "name": "X"}},
+        "items": items if items is not None else [], "citations": [], "total_hours": 1}
+
+
+def test_normalize_fixes_89_day_draft_and_validates():
+    from growthpath.validation import validate_idp_draft
+    cid = resolve_contact("maya-chen")["contactid"]
+    d = _draft(cid, end="2027-03-01")
+    d["items"] = [{"statuscode": 3}]
+    assert any("days" in e for e in validate_idp_draft(d, cid))
+    n = orchestrator.normalize_idp(d)
+    plan = n["sb_individualdevelopmentplan"]
+    assert plan["sb_startdate"] == "2026-12-03" and plan["sb_enddate"] == "2027-03-03"
+    assert plan["statuscode"] == 1 and n["items"][0]["statuscode"] == 1
+    assert not [e for e in validate_idp_draft(n, cid) if "days" in e or "statuscode" in e]
+    assert d["sb_individualdevelopmentplan"]["statuscode"] == 2  # input untouched
+
+
+def test_normalize_replaces_malformed_and_duplicate_item_ids():
+    import uuid
+    good = str(uuid.uuid4())
+    items = [{"sb_individualdevelopmentplanitemid": good}, {"sb_individualdevelopmentplanitemid": good},
+             {"sb_individualdevelopmentplanitemid": "abc"}, {}]
+    n = orchestrator.normalize_idp(_draft("c", items))
+    ids = [i["sb_individualdevelopmentplanitemid"] for i in n["items"]]
+    assert ids[0] == good and len(set(ids)) == 4
+    assert all(uuid.UUID(i) for i in ids)
+
+
+def test_normalize_keeps_existing_ids_and_status():
+    existing = {"sb_individualdevelopmentplan": {"sb_individualdevelopmentplanid": "11111111-1111-4111-8111-111111111111"},
+                "items": [{"sb_individualdevelopmentplanitemid": "22222222-2222-4222-8222-222222222222", "statuscode": 2}]}
+    items = [{"sb_individualdevelopmentplanitemid": "22222222-2222-4222-8222-222222222222", "statuscode": 1},
+             {"sb_individualdevelopmentplanitemid": "33333333-3333-4333-8333-333333333333", "statuscode": 5}]
+    n = orchestrator.normalize_idp(_draft("c", items), existing=existing)
+    assert n["sb_individualdevelopmentplan"]["sb_individualdevelopmentplanid"] == "11111111-1111-4111-8111-111111111111"
+    assert n["items"][0]["statuscode"] == 2 and n["items"][1]["statuscode"] == 1
+
+
+def test_normalize_removes_parent_lookup_and_clamps_dates():
+    items = [{"sb_individualdevelopmentplanid": {"id": "x"}, "sb_startdate": "2026-01-01",
+              "sb_enddate": "2030-01-01"}]
+    n = orchestrator.normalize_idp(_draft("c", items))
+    assert "sb_individualdevelopmentplanid" not in n["items"][0]
+    assert n["items"][0]["sb_startdate"] == "2026-12-03" and n["items"][0]["sb_enddate"] == "2027-03-03"
+
+
+def test_generate_corrects_contact_id_and_dates():
+    cid = resolve_contact("maya-chen")["contactid"]
+    d = _draft("00000000-0000-0000-0000-00000000dead", [{"statuscode": 1}], end="2027-03-01")
+    run = generate_pdp("maya-chen", runner=Fake(draft=d), parallel=False, openai_client=object())
+    plan = run.idp["sb_individualdevelopmentplan"]
+    assert plan["sb_contactid"]["id"] == cid and plan["sb_contactid"]["name"] == "X"
+    assert plan["sb_enddate"] == "2027-03-03"

@@ -3,17 +3,20 @@
 import argparse
 import contextvars
 import json
+import copy
 import re
 import sys
+import uuid
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from growthpath import config
+from growthpath.ids import GUID_RE
 from growthpath.runtime import AgentRun, StageError, run_agent
 from growthpath.tools import TOOLS, get_idp_template, resolve_contact
 from growthpath.tracing import current_trace_id, setup_tracing, stage_span
-from growthpath.validation import validate_idp_draft
+from growthpath.validation import known_ids, validate_idp_draft
 
 GAP, CURATOR, MENTOR, GUARDIAN, COMPOSER = (
     "skills-gap-analyst", "learning-curator", "mentor-matcher",
@@ -67,6 +70,72 @@ def _set_stage_attrs(span, run: AgentRun) -> None:
     span.set_attribute("growthpath.json_retry", run.json_retry)
     span.set_attribute("growthpath.tool_call_count", len(run.tool_calls))
     span.set_attribute("growthpath.citation_count", len(run.citations))
+
+PLAN_ID, ITEM_ID = "sb_individualdevelopmentplanid", "sb_individualdevelopmentplanitemid"
+
+
+def normalize_idp(idp: dict, *, existing: dict | None = None, _count: list | None = None) -> dict:
+    """Return a copy of an IDP draft where dates, ids and status codes are owned by code."""
+    out = copy.deepcopy(idp)
+    changed = 0
+
+    def put(obj: dict, key: str, value) -> None:
+        nonlocal changed
+        if obj.get(key) != value:
+            changed += 1
+        obj[key] = value
+
+    known = {i.lower() for i in known_ids()}
+
+    def usable(value) -> bool:
+        return isinstance(value, str) and bool(GUID_RE.fullmatch(value)) and value.lower() not in known
+
+    plan = out.get("sb_individualdevelopmentplan")
+    if not isinstance(plan, dict):
+        plan = out["sb_individualdevelopmentplan"] = {}
+        changed += 1
+    start = config.AS_OF_DATE
+    end = start + timedelta(days=config.HORIZON_DAYS)
+    put(plan, "sb_startdate", start.isoformat())
+    put(plan, "sb_enddate", end.isoformat())
+    put(plan, "statuscode", 1)
+    old_plan = (existing or {}).get("sb_individualdevelopmentplan") or {}
+    if existing is not None and old_plan.get(PLAN_ID):
+        put(plan, PLAN_ID, old_plan[PLAN_ID])
+    elif not usable(plan.get(PLAN_ID)):
+        put(plan, PLAN_ID, str(uuid.uuid4()))
+
+    existing_status = {i.get(ITEM_ID): i.get("statuscode")
+                       for i in (existing or {}).get("items") or [] if isinstance(i, dict)}
+    items = out.get("items")
+    if not isinstance(items, list):
+        items = out["items"] = []
+    seen: set[str] = set()
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        iid = item.get(ITEM_ID)
+        if existing_status.get(iid) is not None and iid.lower() not in seen:
+            put(item, "statuscode", existing_status[iid])
+        else:
+            if not usable(iid) or iid.lower() in seen:
+                put(item, ITEM_ID, str(uuid.uuid4()))
+            put(item, "statuscode", 1)
+        seen.add(item[ITEM_ID].lower())
+        if PLAN_ID in item:
+            del item[PLAN_ID]
+            changed += 1
+        for key in ("sb_startdate", "sb_enddate"):
+            val = item.get(key)
+            if isinstance(val, str):
+                try:
+                    d = date.fromisoformat(val[:10])
+                except ValueError:
+                    continue
+                put(item, key, min(max(d, start), end).isoformat())
+    if _count is not None:
+        _count.append(changed)
+    return out
 
 
 def _openai_client():
@@ -146,10 +215,20 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
         if composed is None:
             return run
 
-        run.idp = composed.data
+        counter: list[int] = []
+        run.idp = normalize_idp(composed.data, _count=counter)
+        plan = run.idp["sb_individualdevelopmentplan"]
+        contact_ref = plan.get("sb_contactid")
+        if not isinstance(contact_ref, dict):
+            contact_ref = plan["sb_contactid"] = {"logicalname": "contact", "name": contact.get("fullname")}
+            counter[0] += 1
+        if contact_ref.get("id") != cid:
+            contact_ref["id"] = cid
+            counter[0] += 1
+        root.set_attribute("growthpath.normalized_fields", counter[0])
         run.markdown = _markdown(composed.text)
-        run.validation_errors = validate_idp_draft(composed.data, cid)
-        root.set_attribute("growthpath.item_count", len(composed.data.get("items") or []))
+        run.validation_errors = validate_idp_draft(run.idp, cid)
+        root.set_attribute("growthpath.item_count", len(run.idp.get("items") or []))
         root.set_attribute("growthpath.validation_error_count", len(run.validation_errors))
     return run
 
