@@ -57,7 +57,7 @@ def test_prompts_exist_and_contain_contract():
 
 def test_composer_prompt_rules():
     text = (agents.PROMPTS_DIR / agents.AGENT_SPECS["pdp-composer"].prompt_file).read_text(encoding="utf-8")
-    for needle in ("x_itemtemplateid", "MODE: UPDATE", "EXISTING_IDP", "2026-12-03", "2027-03-03",
+    for needle in ("x_itemtemplateid", "MODE: UPDATE", "EXISTING_IDP", "AS_OF_DATE + 90 days",
                    "10%", "sb_developmentmethodid", "statuscode", "sb_individualdevelopmentplanitemid"):
         assert needle in text
     assert "sb_individualdevelopmentplanid" in text and "do not" in text.lower()
@@ -89,3 +89,13 @@ def test_composer_prompt_pacing_and_readable_markdown():
     text = (agents.PROMPTS_DIR / "pdp_composer.md").read_text(encoding="utf-8")
     for needle in ("Pacing", "weeks 4, 8 and 12", "Never show a raw GUID", "Sources", "full name"):
         assert needle in text
+
+
+def test_name_source_and_budget_fields():
+    gap = (agents.PROMPTS_DIR / "skills_gap_analyst.md").read_text(encoding="utf-8")
+    assert "employee_name" in gap and "current_role" in gap
+    cur = (agents.PROMPTS_DIR / "learning_curator.md").read_text(encoding="utf-8")
+    assert "source_file" in cur
+    comp = (agents.PROMPTS_DIR / "pdp_composer.md").read_text(encoding="utf-8")
+    assert "GAPS_JSON.employee_name" in comp and "source_file" in comp and "x 13 weeks" in comp
+    assert "2027-03-03" not in comp and "2026-12-03" not in comp

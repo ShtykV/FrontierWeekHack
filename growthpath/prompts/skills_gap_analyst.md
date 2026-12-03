@@ -16,6 +16,8 @@ Return one fenced JSON block and nothing else. Contract:
 ```json
 {
   "employee_id": "<contact GUID>",
+  "employee_name": "<full name of the employee, from get_employee_profile>",
+  "current_role": "<current job profile name>",
   "target_role": "<target job profile name>",
   "target_job_profile_id": "<job profile GUID used for the gaps>",
   "current_job_profile_id": "<current job profile GUID of the employee>",

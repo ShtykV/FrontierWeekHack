@@ -13,7 +13,7 @@ Rules (internal learning):
 - Mention a single module only for a narrow gap (say "take only module X" in the title).
 - Use the learning history. Do not recommend anything that is completed (exclude=true). If a course is in progress, keep it and show the progress percent in the title (for example "Continue: <course> (40% done)"). Flag overdue or expired assignments in the title.
 - Prefer internal learning. Use external items only for gaps that no internal item covers.
-- Fields: gap_skill = skill slug; source = "internal" or "external"; item_id = the template GUID (internal) or the external course GUID (external) from tool output; provider = "Contoso" for internal items, else the provider from the tool; duration_hours from the tool; citation = the library file name or a short quote from file search, or "" when there is none.
+- Fields: gap_skill = skill slug; source = "internal" or "external"; item_id = the template GUID (internal) or the external course GUID (external) from tool output; provider = "Contoso" for internal items, else the provider from the tool; duration_hours from the tool; source_file = the library file name from file search for internal items (otherwise ""); citation = a short quote from file search, or "" when there is none.
 
 Return one fenced JSON block and nothing else. Contract:
 
@@ -27,7 +27,8 @@ Return one fenced JSON block and nothing else. Contract:
       "title": "<title>",
       "provider": "<provider>",
       "duration_hours": 12,
-      "citation": "<library file or quote>"
+      "source_file": "<library file name, internal items only>",
+      "citation": "<short quote or empty>"
     }
   ]
 }
