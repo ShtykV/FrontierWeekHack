@@ -83,3 +83,9 @@ def test_prompts_name_every_orchestrator_label():
 def test_gap_prompt_carries_current_profile():
     text = (agents.PROMPTS_DIR / "skills_gap_analyst.md").read_text(encoding="utf-8")
     assert "current_job_profile_id" in text and '"none"' in text
+
+
+def test_composer_prompt_pacing_and_readable_markdown():
+    text = (agents.PROMPTS_DIR / "pdp_composer.md").read_text(encoding="utf-8")
+    for needle in ("Pacing", "weeks 4, 8 and 12", "Never show a raw GUID", "Sources", "full name"):
+        assert needle in text

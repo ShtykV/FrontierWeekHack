@@ -12,12 +12,13 @@ Build the plan:
   - Put the reference in sb_description (name, plus the course, mentor or certificate ID). Add an optional x_ lookup field only with an ID from the input: x_learningcoursetemplateid, x_mentorid, x_certificatetemplateid, x_externalcourseid.
   - All items must start and end inside sb_startdate and sb_enddate. Fix any past-due certificate first: put expired and expiring renewals early.
 - Time budget: learning time is 10% of sb_workhoursperweek (default 40 hours, so 4 hours per week). The plan horizon is about 13 weeks. Total learning hours of courses must not exceed the budget. If it does, drop or trim the lowest-priority optional items and say so in the summary. Set "total_hours" to the sum of the course hours.
+- Pacing: the weekly learning budget (10% of work hours, default 4 h/week) caps learning hours per week. Schedule learning items one after another, or at most two in parallel, so that each item lasts about hours / weekly budget weeks (a 12-hour course at 4 h/week takes about 3 weeks, never 1-2 days). Spread the plan over the whole 90-day horizon with milestones at about weeks 4, 8 and 12. Required template items keep their template offsets and durations.
 - "citations": the list of citations from the learning items.
 - If there are no gaps, the plan has only the required template items and certificate actions.
 
 UPDATE mode: if the input contains "MODE: UPDATE" and "EXISTING_IDP", keep every existing item as it is (same IDs and fields). Add or update only the certification-renewal items (and the learning material for them). Keep the existing plan fields and ID. Do not remove anything.
 
-Output: first one fenced JSON block, then a Markdown summary for the manager (headline, table of items with dates, mentors, certification actions, hours used against the budget, open risks). List every STAGE_ERRORS entry as an open risk. Contract:
+Output: first one fenced JSON block, then a Markdown summary for the manager (headline, table of items with dates, mentors, certification actions, hours used against the budget, open risks). List every STAGE_ERRORS entry as an open risk. In the Markdown, show the employee full name (from GAPS_JSON or the contact lookup) and the target role name. Never show a raw GUID in the Markdown; GUIDs stay in the JSON. Under each learning item add a short "Sources" line: the cited internal document file name, or the external provider name. Contract:
 
 ```json
 {
