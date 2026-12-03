@@ -7,11 +7,14 @@ from datetime import date, datetime, timezone
 from growthpath import config
 from growthpath.orchestrator import (COMPOSER, CURATOR, GUARDIAN, STAGE_SPANS, PdpRun, _block,
                                      _markdown, _openai_client, _set_stage_attrs, _tools_for,
-                                     generate_pdp)
+                                     generate_pdp, normalize_idp)
 from growthpath.runtime import StageError, run_agent
 from growthpath.tools import _load, get_employee_certificates, get_idp_template, resolve_contact
 from growthpath.tracing import current_trace_id, setup_tracing, stage_span
 from growthpath.validation import validate_idp_draft
+
+
+ITEM_ID = "sb_individualdevelopmentplanitemid"
 
 
 def scan(as_of: date = config.AS_OF_DATE) -> list[dict]:
@@ -26,6 +29,7 @@ def scan(as_of: date = config.AS_OF_DATE) -> list[dict]:
             if days < 0 or days <= config.EXPIRY_WINDOW_DAYS:
                 rows.append({"contact_id": c["contactid"], "slug": c["x_slug"],
                              "cert_id": cert["certificate_id"], "name": cert["name"],
+                             "issuer": cert.get("issuer"), "expires_on": cert["expires"],
                              "status": "expired" if days < 0 else "expiring", "days_left": days})
     return rows
 
@@ -56,12 +60,9 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
         run.trace_id = current_trace_id()
         base = [_block("EMPLOYEE_ID", cid), _block("TARGET_JOB_PROFILE_ID", "none")]
         guardian = stage(GUARDIAN, "\n".join(base))
-        names = sorted({r.get("name") or r["cert_id"] for r in rows})
-        curator = stage(CURATOR, "\n".join(base + [
-            _block("GAPS_JSON", {"gaps": [], "renewal_certificates": rows}),
-            "TASK: no skill gaps. Use file search on the learning library to find preparation "
-            f"material for these certificate renewals: {', '.join(names)}. Return an empty "
-            "items list when the library has nothing."]))
+        renewal = [{"name": r.get("name") or r["cert_id"], "issuer": r.get("issuer"),
+                    "expires_on": r.get("expires_on"), "status": r["status"]} for r in rows]
+        curator = stage(CURATOR, "\n".join(base + [_block("RENEWAL_JSON", renewal)]))
         profile_id = (contact.get("sb_jobprofileid") or {}).get("id")
         template = get_idp_template(profile_id) if profile_id else json.dumps(
             {"error": "no job profile for template"})
@@ -78,9 +79,16 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
             parts.append(_block("STAGE_ERRORS", dict(run.errors)))
         composed = stage(COMPOSER, "\n".join(parts))
         if composed is not None:
-            run.idp = composed.data
+            run.idp = normalize_idp(composed.data, existing=existing)
+            have = {i.get(ITEM_ID) for i in run.idp.get("items") or [] if isinstance(i, dict)}
+            lost = [i for i in existing.get("items") or [] if i.get(ITEM_ID) not in have]
+            if lost:  # code-level guarantee: existing items always survive an update
+                run.idp.setdefault("items", []).extend(lost)
+                run.errors["cert-watch-merge"] = (
+                    f"Composer dropped {len(lost)} existing item(s); re-inserted unchanged.")
+            root.set_attribute("growthpath.merged_items", len(lost))
             run.markdown = _markdown(composed.text)
-            run.validation_errors = validate_idp_draft(composed.data, cid)
+            run.validation_errors = validate_idp_draft(run.idp, cid)
             root.set_attribute("growthpath.validation_error_count", len(run.validation_errors))
     return run
 
