@@ -54,7 +54,7 @@ def _by_id(table: str) -> dict[str, dict]:
 def resolve_contact(ref: str) -> dict:
     """Resolve a contact by slug, GUID or full name. Raises LookupError listing valid slugs."""
     contacts = _load("contact")
-    r = (ref or "").strip().lower()
+    r = ("" if ref is None else str(ref)).strip().lower()
     for c in contacts:
         if r in (c["x_slug"].lower(), c[_pk("contact")].lower(), c["fullname"].lower()):
             return c
@@ -75,8 +75,10 @@ def _safe(fn):
     def wrapper(*a, **kw):
         try:
             return _ok(fn(*a, **kw))
-        except (LookupError, ValueError, TypeError, KeyError) as e:
+        except LookupError as e:
             return _err(e.args[0] if e.args else repr(e))
+        except Exception as e:  # never raise into the agent runtime
+            return _err(f"{type(e).__name__}: {e}")
     wrapper.__name__, wrapper.__doc__ = fn.__name__, fn.__doc__
     wrapper.__signature__ = inspect.signature(fn)
     return wrapper
@@ -257,12 +259,16 @@ def search_external_catalog(skill_slugs: list[str], max_results: int = 5) -> dic
 
 
 @_safe
-def find_mentors(employee: str, skill_ids: list[str]) -> dict:
+def find_mentors(employee: str, skill_ids: list[str], target_job_profile_id: str | None = None) -> dict:
     c = resolve_contact(employee)
     me = c[_pk("contact")]
     skills = _by_id("sb_skill")
-    profile_lk = c.get("x_targetjobprofileid") or c.get("sb_jobprofileid")
-    required = _required(profile_lk["id"]) if profile_lk else {}
+    if target_job_profile_id:
+        profile_id = _profile_ref(target_job_profile_id)[_pk("sb_jobprofile")]
+    else:
+        lk = c.get("x_targetjobprofileid") or c.get("sb_jobprofileid")
+        profile_id = lk["id"] if lk else None
+    required = _required(profile_id) if profile_id else {}
     mentors = []
     for sk_ref in skill_ids:
         sk = _skill_ref(sk_ref)[_pk("sb_skill")]
@@ -346,7 +352,9 @@ TOOL_SCHEMAS: dict[str, dict] = {
     "search_external_catalog": _schema({
         "skill_slugs": {"type": "array", "items": {"type": "string"}, "description": "Skill slugs"},
         "max_results": {"type": "integer", "description": "Maximum results (default 5)"}}, ["skill_slugs"]),
-    "find_mentors": _schema({"employee": _EMP, "skill_ids": _SKILLS}, ["employee", "skill_ids"]),
+    "find_mentors": _schema({"employee": _EMP, "skill_ids": _SKILLS, "target_job_profile_id": {
+        **_JP, "description": "Optional target job profile; defaults to the employee target, else current profile"}},
+        ["employee", "skill_ids"]),
     "get_employee_certificates": _schema({"employee": _EMP}, ["employee"]),
     "get_certification_requirements": _schema({"job_profile_id": _JP}, ["job_profile_id"]),
 }

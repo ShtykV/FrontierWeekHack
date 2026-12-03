@@ -90,6 +90,7 @@ def test_mentors_skip_zero_capacity():
     names = {m["slug"] for m in res}
     assert "liam-park" not in names and "maya-chen" not in names
     assert len(res) >= 2
+    assert all(m["level"] >= m["required_level"] for m in res)
     levels = [m["level"] for m in res]
     assert levels == sorted(levels, reverse=True)
 
@@ -140,3 +141,23 @@ def test_tools_return_error_json_for_unknown_employee():
         assert "error" in res and "maya-chen" in res["error"]
     assert "error" in call("get_idp_template", job_profile_id="nope")
     assert "error" in call("get_certification_requirements", job_profile_id="nope")
+
+
+def test_non_string_employee_returns_error():
+    res = json.loads(tools.TOOLS["get_employee_profile"](employee=123))
+    assert "error" in res
+
+
+def test_unexpected_exception_returns_error(monkeypatch):
+    def boom(table):
+        raise OSError("disk gone")
+    monkeypatch.setattr(tools, "_load", boom)
+    res = json.loads(tools.TOOLS["get_idp_template"](job_profile_id="devops-engineer"))
+    assert res["error"].startswith("OSError: disk gone")
+
+
+def test_mentors_explicit_target_profile():
+    t = make_id("sb_jobprofile", "senior-backend-engineer")
+    res = call("find_mentors", employee="daniel-okafor", skill_ids=[sid("system-design")],
+               target_job_profile_id=t)["mentors"]
+    assert res and all(m["required_level"] == 4 for m in res)
