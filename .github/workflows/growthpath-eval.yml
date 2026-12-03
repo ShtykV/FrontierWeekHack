@@ -1,0 +1,36 @@
+name: GrowthPath evaluation gate
+
+on:
+  pull_request:
+    paths:
+      - "growthpath/**"
+      - ".github/workflows/growthpath-eval.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r growthpath/requirements.txt
+
+      - name: Unit tests
+        run: pytest growthpath/tests -q
+
+      # Replays committed fixture runs. No Azure calls, no judge model.
+      - name: Evaluation gate (custom evaluators)
+        run: >
+          python -m growthpath.evaluation.run_eval --replay --custom-only
+          --runs-dir growthpath/evaluation/fixtures/runs
+          --cases persona-maya-chen,persona-daniel-okafor,persona-sofia-novak
+          --no-foundry
+          --fail-below no_invented_ids=1.0
+          --fail-below gap_coverage=0.8

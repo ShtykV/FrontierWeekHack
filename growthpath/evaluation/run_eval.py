@@ -14,6 +14,7 @@ import dataclasses
 import json
 import math
 import sys
+from pathlib import Path
 from urllib.parse import urlparse
 
 from growthpath import config
@@ -27,12 +28,21 @@ BINARY = {"no_invented_ids", "within_time_budget", "no_completed_recommended", "
 
 
 # ---------------------------------------------------------------- runs
-def run_case(case: dict, *, replay: bool) -> dict:
-    """Return the PdpRun for a case as a dict, or {"idp": None, "error": ...} when it failed."""
+def run_case(case: dict, *, replay: bool, runs_dir: Path | None = None) -> dict:
+    """Return the PdpRun for a case as a dict, or {"idp": None, "error": ...} when it failed.
+
+    With runs_dir (replay only) the saved run is read from <runs_dir>/<contact_id>.json."""
     from growthpath.tools import resolve_contact
 
     try:
         contact_id = resolve_contact(case["employee"])["contactid"]  # no agent call for unknown employees
+        if replay and runs_dir is not None:
+            path = Path(runs_dir) / f"{contact_id}.json"
+            if not path.exists():
+                raise FileNotFoundError(f"No saved run for {contact_id} in {runs_dir}")
+            out = json.loads(path.read_text(encoding="utf-8"))
+            out["error"] = None
+            return out
         if replay:
             from growthpath.store import load_run  # lazy: store.py is a separate module
             run = load_run(contact_id)
@@ -214,29 +224,11 @@ def select(cases: list[dict], names: str | None, limit: int | None) -> list[dict
     return cases[:limit] if limit else cases
 
 
-def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(prog="python -m growthpath.evaluation.run_eval")
-    ap.add_argument("--replay", action="store_true", help="use saved runs instead of running live")
-    ap.add_argument("--cases", help="comma-separated case_ids to run")
-    ap.add_argument("--limit", type=int, help="run only the first N dataset rows")
-    ap.add_argument("--no-foundry", action="store_true", help="do not send results to the Foundry project")
-    args = ap.parse_args(argv)
-
-    cases = select(load_dataset(), args.cases, args.limit)
-    out_dir = config.OUTPUT_DIR / "eval"
-    out_dir.mkdir(parents=True, exist_ok=True)
-    rows = []
-    for case in cases:
-        print(f"[{case['case_id']}] {'replay' if args.replay else 'live'} ...", flush=True)
-        rows.append(build_row(case, run_case(case, replay=args.replay)))
-    data_path = out_dir / "eval_input.jsonl"
-    data_path.write_text("\n".join(json.dumps(r, ensure_ascii=False, default=str) for r in rows) + "\n",
-                         encoding="utf-8")
-
+def _evaluate_all(args, data_path, out_dir, notes: list[str]) -> dict:
+    """Custom evaluators plus the Azure AI Evaluation built-ins (judge model), optionally logged to Foundry."""
     from azure.ai.evaluation import evaluate
     settings = config.settings()
     evaluators, mapping = build_evaluators(settings)
-    notes: list[str] = []
     kwargs = dict(data=str(data_path), evaluators=evaluators, evaluator_config=mapping,
                   evaluation_name="growthpath-pdp-eval")
     project = settings["PROJECT_CONNECTION_STRING"]
@@ -251,6 +243,50 @@ def main(argv: list[str] | None = None) -> int:
         result = evaluate(**kwargs, output_path=str(out_dir / "evaluate_raw.json"))
     if result.get("studio_url"):
         notes.append(f"Foundry portal: {result['studio_url']}")
+    return result
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="python -m growthpath.evaluation.run_eval")
+    ap.add_argument("--replay", action="store_true", help="use saved runs instead of running live")
+    ap.add_argument("--cases", help="comma-separated case_ids to run")
+    ap.add_argument("--limit", type=int, help="run only the first N dataset rows")
+    ap.add_argument("--runs-dir", type=Path, help="replay saved runs from this folder (default: output/runs)")
+    ap.add_argument("--custom-only", action="store_true",
+                    help="run only the code evaluators (no Azure, no judge model)")
+    ap.add_argument("--fail-below", action="append", default=[], metavar="METRIC=MIN",
+                    help="exit 1 when the mean of METRIC is below MIN (repeatable)")
+    ap.add_argument("--no-foundry", action="store_true", help="do not send results to the Foundry project")
+    args = ap.parse_args(argv)
+    if args.runs_dir and not args.replay:
+        ap.error("--runs-dir needs --replay")
+    gates = {}
+    for spec in args.fail_below:
+        name, _, minimum = spec.partition("=")
+        if name not in CUSTOM_METRICS + BUILTIN_METRICS or not minimum:
+            ap.error(f"bad --fail-below {spec!r}; use METRIC=MIN with a known metric")
+        gates[name] = float(minimum)
+
+    cases = select(load_dataset(), args.cases, args.limit)
+    out_dir = config.OUTPUT_DIR / "eval"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for case in cases:
+        print(f"[{case['case_id']}] {'replay' if args.replay else 'live'} ...", flush=True)
+        rows.append(build_row(case, run_case(case, replay=args.replay, runs_dir=args.runs_dir)))
+    data_path = out_dir / "eval_input.jsonl"
+    data_path.write_text("\n".join(json.dumps(r, ensure_ascii=False, default=str) for r in rows) + "\n",
+                         encoding="utf-8")
+
+    notes: list[str] = []
+    if args.custom_only:
+        custom = {n: cls() for n, cls in CUSTOM_EVALUATORS.items()}
+        result = {"rows": [{"inputs.case_id": r["case_id"],
+                            **{f"outputs.{n}.{k}": v for n, ev in custom.items()
+                               for k, v in ev(run=r["run"], case=r["case"]).items()}} for r in rows]}
+        notes.append("Custom evaluators only (no judge model).")
+    else:
+        result = _evaluate_all(args, data_path, out_dir, notes)
 
     per_case = collect(result.get("rows") or [])
     mean, bad = means(per_case), failures(per_case)
@@ -261,7 +297,11 @@ def main(argv: list[str] | None = None) -> int:
         encoding="utf-8")
     write_summary(out_dir / "summary.md", mean, bad, len(cases), notes)
     print((out_dir / "summary.md").read_text(encoding="utf-8"))
-    return 0
+    low = {m: (mean.get(m), minimum) for m, minimum in gates.items()
+           if mean.get(m) is None or mean[m] < minimum}
+    for m, (got, minimum) in low.items():
+        print(f"GATE FAILED: {m} mean {got} is below {minimum}", file=sys.stderr)
+    return 1 if low else 0
 
 
 if __name__ == "__main__":
