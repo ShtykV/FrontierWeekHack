@@ -7,8 +7,10 @@ from datetime import date, datetime, timezone
 from growthpath import config
 from growthpath.orchestrator import (COMPOSER, CURATOR, GUARDIAN, STAGE_SPANS, PdpRun, _block,
                                      _markdown, _openai_client, _set_stage_attrs, _tools_for,
-                                     generate_pdp, guard_learning, normalize_idp, _guard_attrs)
-from growthpath.runtime import StageError, run_agent
+                                     generate_pdp, guard_learning, normalize_idp, _guard_attrs,
+                                     budget_check, make_stage)
+from growthpath import budget
+from growthpath.runtime import run_agent
 from growthpath.tools import _load, get_employee_certificates, get_idp_template, resolve_contact
 from growthpath.tracing import current_trace_id, setup_tracing, stage_span
 from growthpath.validation import validate_idp_draft
@@ -39,26 +41,14 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
     run = PdpRun(contact_id=cid, target_job_profile_id=None,
                  created_at=datetime.now(timezone.utc).isoformat())
 
-    def stage(name: str, text: str, **attrs):
-        with stage_span(STAGE_SPANS[name], employee=cid, **attrs) as span:
-            try:
-                result = runner(client, name, text, _tools_for(name))
-            except StageError as exc:
-                run.errors[name] = str(exc)
-                result = None
-            except Exception as exc:
-                run.errors[name] = f"Stage '{name}' failed: {type(exc).__name__}: {exc}"
-                result = None
-            if result is None:
-                span.set_attribute("growthpath.error", run.errors[name])
-            else:
-                _set_stage_attrs(span, result)
-            run.stages[name] = result
-            return result
+    stage = make_stage(run, runner, client, cid)
 
     with stage_span("cert_watch", employee=cid, certificates=len(rows)) as root:
         run.trace_id = current_trace_id()
-        base = [_block("EMPLOYEE_ID", cid), _block("TARGET_JOB_PROFILE_ID", "none")]
+        # Requirements profile for the guardian: the target profile when set, else the current one (GUIDs).
+        requirements = ((contact.get("x_targetjobprofileid") or {}).get("id")
+                        or (contact.get("sb_jobprofileid") or {}).get("id") or "none")
+        base = [_block("EMPLOYEE_ID", cid), _block("TARGET_JOB_PROFILE_ID", requirements)]
         guardian = stage(GUARDIAN, "\n".join(base))
         renewal = [{"name": r.get("name") or r["cert_id"], "issuer": r.get("issuer"),
                     "expires_on": r.get("expires_on"), "status": r["status"]} for r in rows]
@@ -66,7 +56,10 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
         profile_id = (contact.get("sb_jobprofileid") or {}).get("id")
         template = get_idp_template(profile_id) if profile_id else json.dumps(
             {"error": "no job profile for template"})
-        learning, guard = guard_learning(cid, curator.data if curator else {}, [])
+        # Renewal items behave like high-priority gaps; hours already in the IDP use up the budget.
+        gaps = [{"skill": r["name"], "priority": "high"} for r in renewal]
+        learning, guard = guard_learning(cid, curator.data if curator else {}, gaps,
+                                         base_ids=budget.idp_ref_ids(existing))
         parts = base + [
             "MODE: UPDATE",
             _block("EXISTING_IDP", existing),
@@ -88,6 +81,7 @@ def _update(cid: str, existing: dict, rows: list[dict], runner, client) -> PdpRu
                 run.idp.setdefault("items", []).extend(lost)
                 run.errors["cert-watch-merge"] = (
                     f"Composer dropped {len(lost)} existing item(s); re-inserted unchanged.")
+            budget_check(run, guard)
             root.set_attribute("growthpath.merged_items", len(lost))
             run.markdown = _markdown(composed.text)
             run.validation_errors = validate_idp_draft(run.idp, cid)

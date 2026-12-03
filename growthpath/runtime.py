@@ -19,6 +19,15 @@ class StageError(Exception):
         self.reason = reason
 
 
+def stage_error(stage: str, data: dict) -> str | None:
+    """Error text when an agent returned a bare {"error": ...} object (no contract keys), else None."""
+    if not isinstance(data, dict) or "error" not in data:
+        return None
+    if any(isinstance(v, (list, dict)) for k, v in data.items() if k != "error"):
+        return None
+    return f"Stage '{stage}' failed: agent returned an error: {data['error']}"
+
+
 @dataclass
 class AgentRun:
     agent: str

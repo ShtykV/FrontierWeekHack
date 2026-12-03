@@ -4,7 +4,10 @@ from __future__ import annotations
 
 from functools import lru_cache
 
+import json
+
 from growthpath import config
+from growthpath.ids import GUID_RE
 from growthpath.tools import _load, resolve_contact
 
 HORIZON_WEEKS = 13
@@ -54,6 +57,12 @@ def plan_hours(ref_ids: list[str]) -> float:
     parent = _parent_path()
     total = sum(item_hours(i) for i in ids if parent.get(i) not in ids)
     return round(total, 1)
+
+
+def idp_ref_ids(idp: dict | None) -> list[str]:
+    """Every GUID referenced by the IDP items (same rule as the time-budget evaluator)."""
+    items = [i for i in (idp or {}).get("items") or [] if isinstance(i, dict)]
+    return sorted({g.lower() for i in items for g in GUID_RE.findall(json.dumps(i, ensure_ascii=False))})
 
 
 def weekly_budget(contact_id: str) -> float:

@@ -97,3 +97,119 @@ def test_dataset_has_high_gap_skills_subset():
         assert set(row["expected_high_gap_skills"]) <= set(row["expected_gap_skills"])
     maya = next(r for r in load_dataset() if r["case_id"] == "persona-maya-chen")
     assert "system-design" in maya["expected_high_gap_skills"]
+
+
+# ---- F2: error stages, budget check, remaining budget, guardian profile ----
+
+from growthpath import budget  # noqa: E402
+from growthpath.runtime import AgentRun  # noqa: E402
+
+_PATHS = [("sb_learningpathtemplate", s) for s in
+          ("data-engineering-path", "devops-reliability-path", "quality-engineering-path")]
+
+
+def _over_draft():
+    ids = [_cid(t, s) for t, s in _PATHS]
+    assert budget.plan_hours(ids) > 52
+    return {"sb_individualdevelopmentplan": {}, "citations": [], "total_hours": 1,
+            "items": [{"sb_name": f"p{n}", "x_learningpathtemplateid": {"id": i}} for n, i in enumerate(ids)]}
+
+
+def test_generate_error_key_is_stage_error():
+    err = {"error": "Valid job profiles are: x"}
+
+    def runner(client, agent, text, tools):
+        if agent == "certification-guardian":
+            return AgentRun(agent, json.dumps(err), err)
+        return Fake()(client, agent, text, tools)
+
+    run = orchestrator.generate_pdp("maya-chen", runner=runner, parallel=False, openai_client=object())
+    assert "Valid job profiles" in run.errors["certification-guardian"]
+    assert run.stages["certification-guardian"] is None
+
+
+def test_error_key_with_contract_keys_is_not_error():
+    from growthpath.runtime import stage_error
+    assert stage_error("a", {"error": "x"}) is not None
+    assert stage_error("a", {"error": "x", "items": []}) is None
+    assert stage_error("a", {"items": []}) is None
+
+
+def test_generate_budget_check_recorded():
+    run = orchestrator.generate_pdp("maya-chen", runner=Fake(draft=_over_draft()), parallel=False,
+                                    openai_client=object())
+    msg = run.errors["budget-check"]
+    assert "h planned, budget 52.0 h" in msg
+
+
+def test_generate_budget_check_skipped_when_guard_flagged(monkeypatch):
+    real = orchestrator.guard_learning
+
+    def flagged(*a, **k):
+        learning, report = real(*a, **k)
+        return learning, {**report, "over_budget": True}
+
+    monkeypatch.setattr(orchestrator, "guard_learning", flagged)
+    run = orchestrator.generate_pdp("maya-chen", runner=Fake(draft=_over_draft()), parallel=False,
+                                    openai_client=object())
+    assert "budget-check" not in run.errors
+
+
+def test_guard_base_hours_reduce_budget_and_renewals_always_kept():
+    cid = resolve_contact("maya-chen")["contactid"]  # 52 h
+    existing = [_cid("sb_learningpathtemplate", "data-engineering-path")]
+    base_h = budget.plan_hours(existing)
+    fit = _cid("sb_learningcoursetemplate", "code-review-practices")  # 6 h
+    big = _cid("sb_learningpathtemplate", "devops-reliability-path")
+    renew = _cid("sb_learningpathtemplate", "quality-engineering-path")
+    gaps = [{"skill": "Cert A", "priority": "high"}]
+    items = [_item("Cert A", renew), _item("other", big), _item("other2", fit)]
+    learning, report = orchestrator.guard_learning(cid, {"items": items}, gaps, base_ids=existing)
+    kept = [i["item_id"] for i in learning["items"]]
+    assert renew in kept and big not in kept
+    assert report["budget_hours"] == round(52 - base_h, 1)
+    assert report["over_budget"] == (budget.plan_hours(existing + kept) > 52)
+
+
+def test_guard_duplicate_item_id_is_not_dropped_when_kept():
+    cid = resolve_contact("maya-chen")["contactid"]
+    p = _cid("sb_learningpathtemplate", "data-engineering-path")
+    q = _cid("sb_learningpathtemplate", "devops-reliability-path")
+    gaps = [{"skill": "g1", "priority": "high"}, {"skill": "g2", "priority": "high"},
+            {"skill": "g3", "priority": "medium"}]
+    learning, report = orchestrator.guard_learning(
+        cid, {"items": [_item("g1", p), _item("g2", q), _item("g3", p)]}, gaps)
+    assert p not in report["dropped_over_budget"]
+    assert [i["item_id"] for i in learning["items"]].count(p) == 1
+
+
+def test_cert_watch_guardian_gets_profile_guid():
+    sofia = resolve_contact("sofia-novak")
+    f = Fake()
+    existing = {"sb_individualdevelopmentplan": {"sb_individualdevelopmentplanid":
+                "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"}, "items": []}
+    cert_watch._update(sofia["contactid"], existing,
+                       [{"contact_id": sofia["contactid"], "cert_id": "x", "name": "c", "status": "expired"}],
+                       f, object())
+    assert f"TARGET_JOB_PROFILE_ID: {sofia['sb_jobprofileid']['id']}" in f.inputs["certification-guardian"]
+
+
+def test_cert_watch_error_stage_and_budget_check():
+    sofia = resolve_contact("sofia-novak")["contactid"]
+    err = {"error": "no profile"}
+
+    def runner(client, agent, text, tools):
+        if agent == "certification-guardian":
+            return AgentRun(agent, "{}", err)
+        if agent == "pdp-composer":
+            d = _over_draft()
+            return AgentRun(agent, "```json\n" + json.dumps(d) + "\n```", d)
+        return Fake()(client, agent, text, tools)
+
+    existing = {"sb_individualdevelopmentplan": {"sb_individualdevelopmentplanid":
+                "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"}, "items": []}
+    run = cert_watch._update(sofia, existing,
+                             [{"contact_id": sofia, "cert_id": "x", "name": "c", "status": "expired"}],
+                             runner, object())
+    assert "no profile" in run.errors["certification-guardian"]
+    assert "h planned, budget" in run.errors["budget-check"]

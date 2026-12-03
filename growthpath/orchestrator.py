@@ -13,7 +13,7 @@ from datetime import date, datetime, timedelta, timezone
 
 from growthpath import budget, config
 from growthpath.ids import GUID_RE
-from growthpath.runtime import AgentRun, StageError, run_agent
+from growthpath.runtime import AgentRun, StageError, run_agent, stage_error
 from growthpath.tools import TOOLS, _history, get_idp_template, resolve_contact
 from growthpath.tracing import current_trace_id, setup_tracing, stage_span
 from growthpath.validation import known_ids, validate_idp_draft
@@ -141,12 +141,15 @@ def normalize_idp(idp: dict, *, existing: dict | None = None, _count: list | Non
 _PRIORITY_RANK = {"high": 0, "medium": 1, "low": 2}
 
 
-def guard_learning(contact_id: str, learning: dict, gaps: list[dict]) -> tuple[dict, dict]:
+def guard_learning(contact_id: str, learning: dict, gaps: list[dict],
+                   base_ids: list[str] | None = None) -> tuple[dict, dict]:
     """Deterministic guardrail on the curator output: drop completed items, cap hours at the budget.
 
     Items are kept in gap priority order (high, medium, low; the first item of each gap goes first)
-    while the hours of the kept set stay within the horizon budget. Returns (filtered learning, report).
+    while the hours of the kept set stay within the horizon budget. base_ids are references already in the
+    plan (cert watch): their hours count against the budget. Returns (filtered learning, report).
     """
+    base = [str(b).lower() for b in base_ids or []]
     items = [i for i in (learning or {}).get("items") or [] if isinstance(i, dict)]
     limit = budget.horizon_budget(contact_id)
     done = {h["template_id"].lower() for h in _history(resolve_contact(contact_id))
@@ -168,6 +171,7 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict]) -> tuple[d
     ordered = [i for _, i in sorted(keyed, key=lambda k: k[0])]
     kept_items: list[dict] = []
     kept_ids: list[str] = []
+    base_hours = budget.plan_hours(base)
     # Pass 1: every high-priority gap keeps its shortest item, even over budget (coverage wins).
     for gap in dict.fromkeys(str(i.get("gap_skill")).lower() for i in ordered):
         if rank.get(gap, 2) != 0:
@@ -182,16 +186,21 @@ def guard_learning(contact_id: str, learning: dict, gaps: list[dict]) -> tuple[d
         if any(i is k for k in kept_items):
             continue
         iid = i.get("item_id")
-        if budget.plan_hours(kept_ids + [iid]) <= limit:
+        if str(iid).lower() in {str(k).lower() for k in kept_ids}:
+            continue  # same item already kept for another gap: not a drop
+        if budget.plan_hours(base + kept_ids + [iid]) <= limit:
             kept_items.append(i)
             kept_ids.append(iid)
         else:
             dropped_over.append(iid)
     kept_items.sort(key=lambda i: next(n for n, o in enumerate(ordered) if o is i))
-    kept_hours = budget.plan_hours(kept_ids)
+    total = budget.plan_hours(base + kept_ids)
     out = {**(learning or {}), "items": kept_items}
     report = {"dropped_completed": dropped_completed, "dropped_over_budget": dropped_over,
-              "kept_hours": kept_hours, "budget_hours": limit, "over_budget": kept_hours > limit}
+              "kept_hours": round(total - base_hours, 1), "budget_hours": round(limit - base_hours, 1),
+              "over_budget": total > limit}
+    if base:
+        report["existing_hours"] = base_hours
     return out, report
 
 
@@ -200,6 +209,42 @@ def _guard_attrs(report: dict) -> dict:
             "dropped_over_budget": len(report["dropped_over_budget"]),
             "kept_hours": report["kept_hours"], "budget_hours": report["budget_hours"],
             "over_budget": report["over_budget"]}
+
+
+def make_stage(run: PdpRun, runner, client, cid: str):
+    """The stage() helper shared by generate_pdp and cert_watch: span, error capture, error-key check."""
+    def stage(name: str, input_text: str, **attrs) -> AgentRun | None:  # attrs become span attributes
+        with stage_span(STAGE_SPANS[name], employee=cid, **attrs) as span:
+            try:
+                result = runner(client, name, input_text, _tools_for(name))
+                message = stage_error(name, result.data) if result is not None else None
+                if message:
+                    run.errors[name] = message
+                    result = None
+            except StageError as exc:
+                run.errors[name] = str(exc)
+                result = None
+            except Exception as exc:  # a stage must never take the whole run down
+                run.errors[name] = f"Stage '{name}' failed: {type(exc).__name__}: {exc}"
+                result = None
+            if result is None:
+                span.set_attribute("growthpath.error", run.errors[name])
+            else:
+                _set_stage_attrs(span, result)
+            run.stages[name] = result
+            return result
+
+    return stage
+
+
+def budget_check(run: PdpRun, guard: dict, existing: dict | None = None) -> None:
+    """Record run.errors['budget-check'] when the composed plan exceeds the horizon budget unflagged."""
+    if run.idp is None or guard.get("over_budget"):
+        return
+    hours = budget.plan_hours(budget.idp_ref_ids(run.idp))
+    limit = budget.horizon_budget(run.contact_id)
+    if hours > limit:
+        run.errors["budget-check"] = f"{hours} h planned, budget {limit} h"
 
 
 def _openai_client():
@@ -218,22 +263,7 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
                  created_at=datetime.now(timezone.utc).isoformat())
     client = openai_client if openai_client is not None else _openai_client()
 
-    def stage(name: str, input_text: str, **attrs) -> AgentRun | None:  # attrs become span attributes
-        with stage_span(STAGE_SPANS[name], employee=cid, **attrs) as span:
-            try:
-                result = runner(client, name, input_text, _tools_for(name))
-            except StageError as exc:
-                run.errors[name] = str(exc)
-                result = None
-            except Exception as exc:  # a stage must never take the whole run down
-                run.errors[name] = f"Stage '{name}' failed: {type(exc).__name__}: {exc}"
-                result = None
-            if result is None:
-                span.set_attribute("growthpath.error", run.errors[name])
-            else:
-                _set_stage_attrs(span, result)
-            run.stages[name] = result
-            return result
+    stage = make_stage(run, runner, client, cid)
 
     with stage_span("generate", employee=cid, parallel=parallel) as root:
         run.trace_id = current_trace_id()
@@ -295,6 +325,7 @@ def generate_pdp(employee: str, target_job_profile_id: str | None = None, *,
         root.set_attribute("growthpath.normalized_fields", counter[0])
         run.markdown = _markdown(composed.text)
         run.validation_errors = validate_idp_draft(run.idp, cid)
+        budget_check(run, guard)
         root.set_attribute("growthpath.item_count", len(run.idp.get("items") or []))
         root.set_attribute("growthpath.validation_error_count", len(run.validation_errors))
     return run
